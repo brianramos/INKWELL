@@ -1,0 +1,39 @@
+nib 0
+# std/marks.nib -- small reusable marks.   include "std/marks.nib"
+# Every macro draws with the current tool (load it first with dip/refill).
+
+# a dot: the pen lands, dwells, lifts
+macro dot(x, y, F=0.4N, dwell=0.12s) {
+  stroke interp=linear { @0 x=$x y=$y F=0.02  @($dwell / 2) x=$x y=$y F=$F  @$dwell x=($x + 0.02mm) y=$y F=0.02 }
+}
+
+# a short tick of length len at angle (0 = to the right, 90deg = down)
+macro tick(x, y, len=3mm, angle=0deg, F=0.5N, dur=0.12s) {
+  stroke { @0 x=$x y=$y F=0.05
+           @$dur x=($x + $len * cos($angle)) y=($y + $len * sin($angle)) F=$F }
+}
+
+# n parallel tapered lines of length len, stacked perpendicular to angle
+macro hatch(x, y, len, n=8, spacing=1.2mm, angle=0deg, F=0.5N, dur=0.2s) {
+  repeat $n as i {
+    let ox = $x - $i * $spacing * sin($angle)
+    let oy = $y + $i * $spacing * cos($angle)
+    stroke { @0 x=$ox y=$oy F=0.05
+             @($dur * 0.3) x=($ox + 0.3 * $len * cos($angle)) y=($oy + 0.3 * $len * sin($angle)) F=$F
+             @$dur x=($ox + $len * cos($angle)) y=($oy + $len * sin($angle)) F=0.03 }
+  }
+}
+
+# two hatch layers at right angles, with a drying pause between them
+macro crosshatch(x, y, len, n=8, spacing=1.2mm, angle=45deg, F=0.5N, dry=1s) {
+  call hatch($x, $y, $len, n=$n, spacing=$spacing, angle=$angle, F=$F)
+  wait $dry
+  call hatch($x, $y, $len, n=$n, spacing=$spacing, angle=($angle + 90deg), F=$F)
+}
+
+# n dots scattered over a w x h box (seeded by the page seed: same file, same dots)
+macro stipple(x, y, w, h, n=40, F=0.35N) {
+  repeat $n {
+    call dot(($x + rand(0mm, $w)), ($y + rand(0mm, $h)), F=$F)
+  }
+}

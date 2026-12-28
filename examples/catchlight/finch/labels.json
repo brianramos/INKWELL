@@ -1,0 +1,29 @@
+[
+  {
+    "title": "Night Fishing",
+    "plates": ["night_fishing"],
+    "label": "The keepers never say who got the lamp going again. Between their two lines of testimony, a heron fishes a second sun out of the bay. A few red drops are still falling as the beam finds the boat.",
+    "process": "Final wet render with entropy on Bristol vellum. A goat brush leaves a broken grey mist above the permanent black silhouettes. The bill, feathers and red reflection use varying pressure. Both captions are drawn stroke by stroke.",
+    "install": "",
+    "widths_mm": [110],
+    "gap_mm": 0
+  },
+  {
+    "title": "In the Lee of Nothing",
+    "plates": ["lee"],
+    "label": "From the doorway the sail looks like a flame sheltered in a cupped hand. Walk the length of the wave and the hand opens. The longest blue strokes nearly complete a turn before running out beside the mast.",
+    "process": "Final wet render with entropy. Pressure varies along four families of blue strokes on hot-pressed paper. A fine pen scatters spray above the curl. After a drying interval, two banks of vermilion hatching raise the sails.",
+    "install": "Print one matte panel at 2,020 × 960 mm, ten times the 202 × 96 mm sheet, giving 60 ppi. Mount flush on a rigid backing with a concealed cleat. Level the lower edge 980 mm above the floor. Keep 600 mm of bare wall on either side. Approach from 3 m, then move along the wave from left to right.",
+    "widths_mm": [2020],
+    "gap_mm": 0
+  },
+  {
+    "title": "The Shortcut",
+    "plates": ["the_shortcut"],
+    "label": "The driver has crossed the centre line. The telephone wires have gone slack. Up ahead, the last of the white dashes disappears into the crease of a tongue. There is still room to turn around.",
+    "process": "Final wet render with entropy on pink hot-pressed paper. Close passes of coral ink make the road. The pen lifts for the teeth, lane markings and windows. Dense diagonal hatching darkens the lower lip and distant hills.",
+    "install": "",
+    "widths_mm": [116],
+    "gap_mm": 0
+  }
+]

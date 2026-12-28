@@ -1,0 +1,13 @@
+nib 0
+page size=(27mm,14mm) dpi=400 seed=312 title="Drift / still" settle=60s
+paper sheet = bristol-smooth
+ink line = india { waterfast=0 binder=gum-arabic dye_fraction=0.8 dye_affinity=0.1 }
+ink rain = india { pigment_load=0.0001 binder_load=0.002 optical_density=0.15 od_per_um=0.09 viscosity=2.2 surface_tension=64 tack=0.03 binder=gum-arabic }
+tool g = sable-2
+tool w = sable-6 { carry=0 }
+hand tilt=23deg az=25deg lift=0.01s
+dip g line depth=7mm dwell=0.52s wipe=0.1
+path "M 13.5 2 L 13.5 12" speed=60mm/s F=0.28N
+wait 0.02s
+dip w rain depth=6mm dwell=0.4s wipe=0.69
+path "M 3 7 L 24 7" speed=124mm/s F=0.68N

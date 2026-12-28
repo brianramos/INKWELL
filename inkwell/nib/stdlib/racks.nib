@@ -1,0 +1,15 @@
+nib 0
+# std/racks.nib -- a comic inker's desk.   include "std/racks.nib"
+# Names avoid tool-type names, so 'tool x = brush' still means the type.
+ink black      = india
+ink sumi-black = sumi
+ink gall       = iron-gall
+
+tool g-pen    = nikko-g        # pointed nib: swelling contour lines
+tool maru-pen = maru           # stiff fine nib: detail and hatching
+tool crow     = hunt-102       # crowquill: hairlines
+tool round    = sable-2        # round brush: spotting blacks, feathering
+tool big      = sable-6        # bigger round brush
+tool liner    = fineliner-03   # felt fineliner (refill, do not dip)
+tool liner-05 = fineliner-005
+tool tech     = rapido-035     # technical pen: panel borders with a ruler

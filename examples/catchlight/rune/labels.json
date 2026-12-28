@@ -1,0 +1,41 @@
+[
+  {
+    "title": "Warm",
+    "plates": [
+      "warm"
+    ],
+    "label": "A girl asks for the moon. Her father goes after its reflection. One tug, a long heave, and she learns something no one on the shore could tell her.",
+    "process": "Wet entropy impression at 360 dpi. A technical pen letters the balloons. Changes in felt pressure bend the rod and open the figures’ hands. Two dips of the small sable leave broken blue strokes across the lake.",
+    "install": "",
+    "widths_mm": [
+      120
+    ],
+    "gap_mm": 0
+  },
+  {
+    "title": "Updraft",
+    "plates": [
+      "updraft"
+    ],
+    "label": "From across the room, one red throat answers the sun. Follow the smaller birds past the hot disc and the whole wall begins to turn. Up close, the thumbprints in the red are the places where a pen landed twice.",
+    "process": "The felt closes eleven overlapping circles. A flexible brush pen draws the leading swift feather by feather. The second wet entropy impression, rendered with --dpi 635, keeps a fleck of paper between beak and throat.",
+    "install": "Print the entire 192 × 96 mm sheet at 12.5× on one matte panel, 2400 × 1200 mm. The 4800 × 2400 px impression gives 50.8 ppi. Keep the large swift on the left. Centre the panel on a clear wall at least 3200 mm wide. Use a concealed level cleat with the lower edge 850 mm above the floor. Leave 400 mm clear at either side and allow a 3 m sightline.",
+    "widths_mm": [
+      2400
+    ],
+    "gap_mm": 0
+  },
+  {
+    "title": "Housefly",
+    "plates": [
+      "housefly"
+    ],
+    "label": "The front door stands open. By the time you notice that the house can see you, the steps have lifted off the ground. The last stair has sharpened to a point.",
+    "process": "Wet entropy impression at 355 dpi. Pale felt strokes accumulate across the wing membranes. The darker ribs follow the folds. A gap between short horizontal strokes holds the glint in the attic eye.",
+    "install": "",
+    "widths_mm": [
+      152
+    ],
+    "gap_mm": 0
+  }
+]

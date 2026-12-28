@@ -1,0 +1,26 @@
+nib 0
+page size=(62mm,38mm) dpi=400 seed=201 title="Simulated providence" settle=60s
+paper sheet = watercolor-cold
+ink carbon = india
+tool reeds = nikko-g
+tool tide = sable-6
+hand tilt=35deg az=25deg
+dip tide carbon depth=8mm dwell=0.4s wipe=0.65
+path "M 3 26 C 18 21, 33 33, 59 26" duration=0.58s F=[0:0.03 0.3:0.42 0.85:0.25 1:0.01]
+path "M 3 30 C 15 26, 42 36, 57 29" duration=0.50s F=0.22N
+path "M 4 34 L 58 34" duration=0.45s F=0.14N
+wait 60s
+dip reeds carbon depth=3mm dwell=0.5s
+repeat 16 {
+  # Place roots on the first cubic. Each stem has its own height and tilt.
+  let t = rand(0.06, 0.94)
+  let x = (3mm + 45mm * $t + 11mm * $t * $t * $t)
+  let bank = (26mm - 15mm * $t + 51mm * $t * $t - 36mm * $t * $t * $t)
+  let h = rand(5mm, 20mm)
+  let bend = rand(-4mm, 4mm)
+  stroke {
+    @0 x=$x y=$bank F=0.5N
+    @0.12 x=($x + $bend * 0.2) y=($bank - $h * 0.6) F=0.22N
+    @0.24 x=($x + $bend) y=($bank - $h) F=0.01N
+  }
+}

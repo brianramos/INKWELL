@@ -1,0 +1,7 @@
+Hershey vector fonts (Dr. A. V. Hershey, U.S. National Bureau of Standards).
+Public domain, distributed in the "jhf" text format (not the NTIS format).
+Extracted from the Hershey-Fonts 2.1.0 package (MIT, (c) 2020 apshu), which
+embeds the same public-domain glyph tables. Each line after the optional
+'#{json}' header is one glyph: 5-char id, 3-char vertex count, left and right
+bearings, then coordinate pairs relative to 'R'; ' R' separates pen strokes.
+Glyph order is ASCII starting at 32 (space).

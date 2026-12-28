@@ -1,0 +1,24 @@
+nib 0
+page size=(48mm,24mm) dpi=400 seed=291 title="Bristol / cured" settle=60s
+paper sheet = bristol-smooth
+ink fixedline = india { waterfast=1 }
+ink soluble = india { waterfast=0 binder=gum-arabic dye_fraction=0.8 dye_affinity=0.35 }
+ink rain = india { pigment_load=0.012 binder_load=0.009 optical_density=0.30 od_per_um=0.25 viscosity=2.2 surface_tension=64 tack=0.15 binder=shellac }
+tool g = nikko-g
+tool w = goat-large { carry=0 }
+hand tilt=25deg az=30deg lift=0.05s
+dip g fixedline depth=3mm dwell=0.8s wipe=0.1
+path "M 9 3 L 9 21" speed=65mm/s F=0.62N
+dip g fixedline depth=3mm dwell=0.8s wipe=0.1
+path "M 13 3 L 13 21" speed=65mm/s F=0.62N
+dip g fixedline depth=3mm dwell=0.8s wipe=0.1
+path "M 17 3 L 17 21" speed=65mm/s F=0.62N
+dip g soluble depth=3mm dwell=0.8s wipe=0.1
+path "M 29 3 L 29 21" speed=65mm/s F=0.62N
+dip g soluble depth=3mm dwell=0.8s wipe=0.1
+path "M 33 3 L 33 21" speed=65mm/s F=0.62N
+dip g soluble depth=3mm dwell=0.8s wipe=0.1
+path "M 37 3 L 37 21" speed=65mm/s F=0.62N
+wait 120s
+dip w rain depth=7mm dwell=0.9s wipe=0.45
+path "M 4 12 L 44 12" speed=62mm/s F=0.5N

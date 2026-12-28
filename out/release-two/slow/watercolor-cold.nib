@@ -1,0 +1,47 @@
+nib 0
+page size=(62mm,92mm) dpi=400 seed=188 title="Paper study / watercolor-cold" settle=90s
+paper sheet = watercolor-cold
+ink fast = india { waterfast=1 }
+ink soluble = india { waterfast=0 binder=gum-arabic dye_fraction=0.8 dye_affinity=0.35 }
+ink wash = india { pigment_load=0.016 binder_load=0.009 optical_density=0.30 od_per_um=0.25 viscosity=2.2 surface_tension=64 tack=0.15 binder=shellac }
+tool g = nikko-g
+tool w = goat-large
+tool b = sable-6
+hand tilt=25deg az=30deg lift=0.2s
+# Two waterproof lines followed by two water-soluble lines.
+dip g fast depth=3mm dwell=0.8s wipe=0.1
+path "M 12 1 L 12 45" speed=65mm/s F=0.27N
+dip g fast depth=3mm dwell=0.8s wipe=0.1
+path "M 23 1 L 23 45" speed=65mm/s F=0.5N
+dip g soluble depth=3mm dwell=0.8s wipe=0.1
+path "M 35 1 L 35 45" speed=65mm/s F=0.27N
+dip g soluble depth=3mm dwell=0.8s wipe=0.1
+path "M 46 1 L 46 45" speed=65mm/s F=0.5N
+wait 120s
+# Three bands. Allow each coat to dry before returning.
+dip w wash depth=7mm dwell=0.9s wipe=0.45
+path "M 5 9 L 56 9" speed=40mm/s F=0.5N
+dip w wash depth=7mm dwell=0.9s wipe=0.45
+path "M 5 23 L 56 23" speed=40mm/s F=0.5N
+dip w wash depth=7mm dwell=0.9s wipe=0.45
+path "M 5 37 L 56 37" speed=40mm/s F=0.5N
+wait 120s
+dip w wash depth=7mm dwell=0.9s wipe=0.45
+path "M 5 23 L 56 23" speed=40mm/s F=0.5N
+dip w wash depth=7mm dwell=0.9s wipe=0.45
+path "M 5 37 L 56 37" speed=40mm/s F=0.5N
+wait 120s
+dip w wash depth=7mm dwell=0.9s wipe=0.45
+path "M 5 37 L 56 37" speed=40mm/s F=0.5N
+wait 120s
+# Six pulls with a single load, no re-dip.
+dip b fast depth=8mm dwell=0.4s wipe=0.6
+path "M 6 50 L 48 50" speed=110mm/s F=0.35N tilt=55deg az=20deg
+path "M 6 55 L 48 55" speed=110mm/s F=0.35N tilt=55deg az=20deg
+path "M 6 60 L 48 60" speed=110mm/s F=0.35N tilt=55deg az=20deg
+path "M 6 65 L 48 65" speed=110mm/s F=0.35N tilt=55deg az=20deg
+path "M 6 70 L 48 70" speed=110mm/s F=0.35N tilt=55deg az=20deg
+path "M 6 75 L 48 75" speed=110mm/s F=0.35N tilt=55deg az=20deg
+# One pressure swell, returning to a hairline.
+dip g fast depth=3mm dwell=0.8s wipe=0.1
+path "M 5 85 L 57 85" duration=0.95s F=[0:0.03 0.5:1.15 1:0.03] tilt=40deg

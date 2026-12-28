@@ -1,0 +1,1560 @@
+nib 0
+page size=(152,148) dpi=355 title="Housefly" author="Rune" seed=83887 settle=4s
+paper linen = bristol-vellum { tone=#fff5de grain=18deg specks=0.25 }
+ink coal=india { waterfast=1 drying_rate=84 tint_r=1.06 tint_g=.9 tint_b=.75 od_per_um=1.1 }
+ink blood=india { waterfast=1 drying_rate=84 tint_r=.034 tint_g=.68 tint_b=.89 od_per_um=1.1 }
+ink pale=india { waterfast=1 drying_rate=72 tint_r=.254 tint_g=.108 tint_b=.065 od_per_um=.3 }
+ink pearl=india { waterfast=1 drying_rate=75 tint_r=.061 tint_g=.036 tint_b=.02 od_per_um=.2 }
+hand tilt=6 speed=166 lift=.045 travel=.12
+tool pearl183 = fineliner-03 { tip_shape=needle tip_diameter=1.61 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool pale70 = fineliner-03 { tip_shape=needle tip_diameter=0.616 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coalquill = brush-pen { tip_diameter=12 compression=1.5 wear=.001 reservoir=640 capillary_feed=40 felt_capacity=5 saturation_recovery=.04 }
+tool coal24 = fineliner-03 { tip_shape=needle tip_diameter=0.211 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal21 = fineliner-03 { tip_shape=needle tip_diameter=0.185 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal16 = fineliner-03 { tip_shape=needle tip_diameter=0.141 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal15 = fineliner-03 { tip_shape=needle tip_diameter=0.132 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal14 = fineliner-03 { tip_shape=needle tip_diameter=0.123 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal28 = fineliner-03 { tip_shape=needle tip_diameter=0.246 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal26 = fineliner-03 { tip_shape=needle tip_diameter=0.229 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal70 = fineliner-03 { tip_shape=needle tip_diameter=0.616 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal84 = fineliner-03 { tip_shape=needle tip_diameter=0.739 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal98 = fineliner-03 { tip_shape=needle tip_diameter=0.862 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal112 = fineliner-03 { tip_shape=needle tip_diameter=0.986 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal126 = fineliner-03 { tip_shape=needle tip_diameter=1.109 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal78 = fineliner-03 { tip_shape=needle tip_diameter=0.686 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal157 = fineliner-03 { tip_shape=needle tip_diameter=1.382 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal52 = fineliner-03 { tip_shape=needle tip_diameter=0.458 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal53 = fineliner-03 { tip_shape=needle tip_diameter=0.466 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal13 = fineliner-03 { tip_shape=needle tip_diameter=0.114 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal18 = fineliner-03 { tip_shape=needle tip_diameter=0.161 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal22 = fineliner-03 { tip_shape=needle tip_diameter=0.19 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal25 = fineliner-03 { tip_shape=needle tip_diameter=0.219 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal32 = fineliner-03 { tip_shape=needle tip_diameter=0.277 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal35 = fineliner-03 { tip_shape=needle tip_diameter=0.306 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal38 = fineliner-03 { tip_shape=needle tip_diameter=0.335 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal19 = fineliner-03 { tip_shape=needle tip_diameter=0.167 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal80 = fineliner-03 { tip_shape=needle tip_diameter=0.704 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal180 = fineliner-03 { tip_shape=needle tip_diameter=1.584 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal55 = fineliner-03 { tip_shape=needle tip_diameter=0.484 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool blood148 = fineliner-03 { tip_shape=needle tip_diameter=1.302 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal290 = fineliner-03 { tip_shape=needle tip_diameter=2.552 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal51 = fineliner-03 { tip_shape=needle tip_diameter=0.449 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal275 = fineliner-03 { tip_shape=needle tip_diameter=2.42 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal33 = fineliner-03 { tip_shape=needle tip_diameter=0.29 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool blood200 = fineliner-03 { tip_shape=needle tip_diameter=1.76 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal110 = fineliner-03 { tip_shape=needle tip_diameter=0.968 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal60 = fineliner-03 { tip_shape=needle tip_diameter=0.528 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal220 = fineliner-03 { tip_shape=needle tip_diameter=1.936 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal145 = fineliner-03 { tip_shape=needle tip_diameter=1.276 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal42 = fineliner-03 { tip_shape=needle tip_diameter=0.37 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal41 = fineliner-03 { tip_shape=needle tip_diameter=0.361 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal74 = fineliner-03 { tip_shape=needle tip_diameter=0.651 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal44 = fineliner-03 { tip_shape=needle tip_diameter=0.387 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal148 = fineliner-03 { tip_shape=needle tip_diameter=1.302 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal150 = fineliner-03 { tip_shape=needle tip_diameter=1.32 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal34 = fineliner-03 { tip_shape=needle tip_diameter=0.299 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal54 = fineliner-03 { tip_shape=needle tip_diameter=0.475 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal75 = fineliner-03 { tip_shape=needle tip_diameter=0.66 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal116 = fineliner-03 { tip_shape=needle tip_diameter=1.021 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal17 = fineliner-03 { tip_shape=needle tip_diameter=0.15 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool pale20 = fineliner-03 { tip_shape=needle tip_diameter=0.176 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+
+# Glass wing, folded fan spars, hooked leading edges.
+refill pearl183 pearl dwell=.5
+path "M60.345 59.535 59.086 56.76 57.783 53.95 56.437 51.116 55.051 48.271 53.626 45.427 52.166 42.595 50.671 39.788 49.144 37.017 47.588 34.296 46.003 31.636 44.393 29.049 42.759 26.548 41.103 24.144 39.427 21.849 37.733 19.677 36.024 17.638 34.302 15.745 32.568 14.009 30.825 12.444 29.074 11.062 27.318 9.873 25.558 8.891 23.798 8.128 22.038 7.595 20.281 7.305 18.53 7.27 16.785 7.502 15.049 8.013" tool=pearl183 ink=pearl
+path "M60.166 60.522 58.688 57.724 57.168 54.889 55.61 52.03 54.018 49.16 52.396 46.292 50.748 43.438 49.079 40.61 47.391 37.822 45.689 35.084 43.976 32.41 42.256 29.812 40.532 27.301 38.808 24.888 37.087 22.587 35.371 20.408 33.663 18.363 31.966 16.462 30.283 14.717 28.616 13.139 26.967 11.738 25.338 10.526 23.732 9.512 22.15 8.707 20.594 8.122 19.065 7.767 17.566 7.651 16.098 7.785 14.663 8.179" tool=pearl183 ink=pearl
+path "M59.989 61.512 58.298 58.694 56.566 55.839 54.8 52.96 53.007 50.07 51.191 47.182 49.36 44.309 47.519 41.465 45.673 38.661 43.828 35.91 41.989 33.225 40.162 30.616 38.35 28.097 36.558 25.678 34.791 23.37 33.052 21.184 31.345 19.132 29.674 17.223 28.04 15.466 26.447 13.873 24.897 12.452 23.393 11.213 21.937 10.164 20.529 9.315 19.173 8.673 17.869 8.248 16.618 8.047 15.422 8.079 14.282 8.352" tool=pearl183 ink=pearl
+path "M59.817 62.507 57.921 59.679 55.987 56.813 54.023 53.922 52.036 51.02 50.035 48.121 48.028 45.237 46.021 42.383 44.024 39.57 42.042 36.811 40.082 34.118 38.15 31.504 36.253 28.979 34.396 26.554 32.584 24.241 30.822 22.049 29.115 19.988 27.466 18.068 25.878 16.297 24.355 14.685 22.9 13.239 21.515 11.967 20.202 10.877 18.962 9.975 17.798 9.27 16.71 8.767 15.699 8.472 14.766 8.393 13.912 8.535" tool=pearl183 ink=pearl
+path "M59.652 63.51 57.566 60.685 55.442 57.821 53.292 54.931 51.124 52.03 48.949 49.13 46.777 46.247 44.616 43.392 42.475 40.579 40.364 37.82 38.289 35.127 36.259 32.512 34.28 29.985 32.361 27.558 30.505 25.24 28.72 23.041 27.011 20.97 25.381 19.036 23.835 17.247 22.377 15.609 21.009 14.131 19.735 12.818 18.555 11.677 17.474 10.714 16.49 9.933 15.606 9.34 14.823 8.94 14.14 8.736 13.559 8.734" tool=pearl183 ink=pearl
+path "M59.497 64.521 57.236 61.717 54.94 58.871 52.62 55.999 50.287 53.114 47.954 50.23 45.63 47.36 43.327 44.518 41.055 41.716 38.823 38.967 36.642 36.282 34.52 33.672 32.466 31.149 30.486 28.723 28.589 26.402 26.781 24.196 25.067 22.113 23.452 20.161 21.943 18.347 20.542 16.677 19.252 15.158 18.078 13.794 17.021 12.591 16.084 11.552 15.267 10.682 14.572 9.984 14 9.461 13.551 9.117 13.226 8.954" tool=pearl183 ink=pearl
+path "M59.352 65.544 56.938 62.78 54.489 59.973 52.018 57.137 49.539 54.287 47.064 51.436 44.605 48.596 42.175 45.781 39.785 43.004 37.445 40.276 35.168 37.609 32.962 35.013 30.837 32.499 28.802 30.077 26.865 27.755 25.032 25.542 23.311 23.445 21.708 21.47 20.228 19.625 18.875 17.914 17.654 16.343 16.568 14.916 15.619 13.636 14.811 12.506 14.144 11.53 13.62 10.709 13.241 10.046 13.006 9.542 12.917 9.198" tool=pearl183 ink=pearl
+path "M59.22 66.578 56.674 63.877 54.094 61.131 51.495 58.354 48.889 55.558 46.292 52.759 43.716 49.967 41.175 47.196 38.682 44.459 36.248 41.765 33.885 39.127 31.604 36.554 29.415 34.056 27.329 31.643 25.353 29.322 23.496 27.1 21.766 24.986 20.169 22.984 18.71 21.1 17.397 19.339 16.232 17.704 15.22 16.2 14.364 14.828 13.667 13.59 13.132 12.49 12.759 11.526 12.552 10.702 12.51 10.016 12.634 9.469" tool=pearl183 ink=pearl
+path "M59.1 67.625 56.447 65.011 53.76 62.349 51.053 59.652 48.344 56.934 45.645 54.207 42.971 51.482 40.337 48.773 37.756 46.091 35.241 43.445 32.804 40.848 30.458 38.307 28.213 35.833 26.079 33.432 24.067 31.114 22.186 28.884 20.443 26.75 18.846 24.715 17.402 22.784 16.117 20.962 14.996 19.252 14.044 17.656 13.264 16.175 12.661 14.812 12.238 13.567 11.996 12.44 11.938 11.432 12.065 10.541 12.38 9.768" tool=pearl183 ink=pearl
+path "M58.993 68.686 56.257 66.182 53.486 63.628 50.696 61.035 47.904 58.416 45.125 55.782 42.373 53.145 39.664 50.515 37.011 47.904 34.429 45.321 31.931 42.776 29.528 40.277 27.234 37.832 25.058 35.45 23.012 33.137 21.106 30.899 19.347 28.74 17.745 26.667 16.307 24.682 15.041 22.789 13.951 20.99 13.043 19.287 12.324 17.682 11.796 16.174 11.464 14.765 11.331 13.453 11.4 12.238 11.674 11.12 12.155 10.096" tool=pearl183 ink=pearl
+path "M58.899 69.759 56.103 67.39 53.272 64.967 50.422 62.5 47.569 60.002 44.73 57.482 41.919 54.951 39.152 52.419 36.444 49.894 33.809 47.388 31.26 44.906 28.811 42.458 26.474 40.052 24.261 37.692 22.183 35.386 20.251 33.138 18.474 30.954 16.861 28.836 15.422 26.789 14.163 24.815 13.092 22.915 12.215 21.091 11.539 19.344 11.068 17.674 10.808 16.08 10.763 14.562 10.937 13.119 11.334 11.75 11.958 10.452" tool=pearl183 ink=pearl
+path "M58.817 70.844 55.984 68.632 53.114 66.362 50.225 64.043 47.332 61.686 44.452 59.3 41.601 56.893 38.793 54.474 36.044 52.052 33.369 49.634 30.781 47.228 28.294 44.84 25.921 42.477 23.675 40.145 21.567 37.848 19.609 35.59 17.81 33.377 16.182 31.21 14.734 29.093 13.473 27.028 12.409 25.016 11.549 23.057 10.901 21.153 10.47 19.303 10.263 17.507 10.286 15.763 10.544 14.071 11.043 12.429 11.788 10.835" tool=pearl183 ink=pearl
+path "M58.746 71.94 55.896 69.905 53.007 67.808 50.098 65.656 47.184 63.459 44.281 61.224 41.405 58.957 38.571 56.667 35.795 54.36 33.091 52.043 30.473 49.722 27.957 47.402 25.554 45.089 23.278 42.787 21.142 40.501 19.158 38.234 17.336 35.989 15.687 33.769 14.223 31.575 12.952 29.41 11.885 27.275 11.029 25.169 10.394 23.094 9.988 21.049 9.818 19.033 9.891 17.046 10.215 15.086 10.796 13.152 11.642 11.242" tool=pearl183 ink=pearl
+path "M58.684 73.045 55.834 71.204 52.944 69.297 50.031 67.329 47.111 65.307 44.199 63.237 41.312 61.125 38.465 58.976 35.673 56.796 32.95 54.59 30.312 52.362 27.772 50.117 25.345 47.859 23.043 45.591 20.881 43.317 18.869 41.04 17.021 38.761 15.349 36.483 13.863 34.208 12.575 31.936 11.495 29.668 10.633 27.406 10 25.148 9.605 22.894 9.458 20.645 9.566 18.399 9.94 16.155 10.587 13.912 11.516 11.669" tool=pearl183 ink=pearl
+path "M58.629 74.157 55.792 72.524 52.914 70.82 50.01 69.048 47.097 67.214 44.189 65.322 41.302 63.375 38.451 61.377 35.652 59.333 32.918 57.245 30.266 55.117 27.709 52.952 25.26 50.753 22.935 48.522 20.747 46.262 18.708 43.973 16.833 41.659 15.133 39.321 13.621 36.959 12.31 34.574 11.211 32.168 10.335 29.739 9.695 27.289 9.301 24.817 9.164 22.323 9.296 19.806 9.707 17.266 10.407 14.702 11.407 12.113" tool=pearl183 ink=pearl
+path "M58.58 75.274 55.765 73.858 52.908 72.366 50.022 70.8 47.123 69.162 44.227 67.455 41.347 65.681 38.5 63.841 35.7 61.939 32.961 59.975 30.299 57.951 27.727 55.87 25.261 53.733 22.915 51.54 20.701 49.294 18.636 46.995 16.732 44.645 15.002 42.243 13.462 39.792 12.123 37.291 10.999 34.74 10.104 32.14 9.45 29.492 9.05 26.794 8.917 24.048 9.064 21.252 9.503 18.407 10.247 15.512 11.308 12.567" tool=pearl183 ink=pearl
+path "M58.533 76.394 55.746 75.2 52.913 73.924 50.05 72.568 47.171 71.131 44.29 69.613 41.422 68.015 38.581 66.337 35.783 64.58 33.042 62.743 30.372 60.826 27.789 58.831 25.306 56.756 22.938 54.603 20.701 52.372 18.608 50.062 16.675 47.674 14.915 45.209 13.344 42.666 11.975 40.046 10.825 37.349 9.907 34.575 9.236 31.725 8.827 28.798 8.693 25.795 8.851 22.717 9.314 19.562 10.097 16.332 11.215 13.027" tool=pearl183 ink=pearl
+refill pale70 pale dwell=.5
+path "M33.372 50.092 31.653 48.516 29.975 46.946 28.343 45.383 26.76 43.829 25.23 42.287 23.757 40.757 22.343 39.24 20.992 37.739 19.707 36.254 18.492 34.786 17.348 33.337 16.28 31.907 15.289 30.496 14.378 29.105 13.55 27.736 12.807 26.387 12.152 25.061 11.586 23.755 11.112 22.472 10.732 21.21 10.447 19.97 10.26 18.752 10.172 17.555 10.184 16.379 10.3 15.223 10.519 14.088 10.845 12.973 11.277 11.877" tool=pale70 ink=pale
+path "M34.216 46.192 32.546 44.528 30.916 42.88 29.33 41.252 27.791 39.645 26.303 38.061 24.869 36.503 23.491 34.971 22.174 33.469 20.919 31.996 19.729 30.556 18.607 29.148 17.555 27.774 16.575 26.436 15.67 25.133 14.842 23.868 14.091 22.64 13.421 21.449 12.832 20.297 12.327 19.184 11.906 18.109 11.571 17.073 11.323 16.076 11.164 15.118 11.093 14.198 11.113 13.316 11.224 12.473 11.428 11.667 11.724 10.899" tool=pale70 ink=pale
+path "M34.518 45.3 32.864 43.618 31.249 41.954 29.677 40.312 28.152 38.694 26.676 37.102 25.253 35.538 23.886 34.003 22.577 32.501 21.329 31.031 20.145 29.597 19.027 28.198 17.978 26.837 16.999 25.515 16.093 24.232 15.261 22.989 14.505 21.787 13.827 20.627 13.228 19.509 12.71 18.434 12.273 17.401 11.92 16.41 11.651 15.463 11.467 14.559 11.37 13.697 11.359 12.878 11.436 12.101 11.601 11.366 11.856 10.672" tool=pale70 ink=pale
+path "M33.001 58.954 31.24 57.602 29.517 56.228 27.836 54.833 26.201 53.417 24.615 51.98 23.084 50.525 21.611 49.05 20.2 47.556 18.854 46.043 17.578 44.513 16.376 42.965 15.251 41.4 14.207 39.817 13.247 38.217 12.376 36.6 11.596 34.967 10.912 33.317 10.327 31.65 9.845 29.967 9.469 28.267 9.202 26.55 9.048 24.817 9.011 23.067 9.094 21.3 9.3 19.517 9.632 17.716 10.094 15.898 10.69 14.062" tool=pale70 ink=pale
+path "M34.356 45.762 32.693 44.089 31.07 42.434 29.49 40.799 27.958 39.186 26.475 37.598 25.046 36.037 23.674 34.504 22.36 33.001 21.109 31.53 19.922 30.093 18.802 28.689 17.751 27.322 16.772 25.991 15.867 24.698 15.037 23.444 14.284 22.228 13.61 21.052 13.017 19.917 12.505 18.822 12.078 17.767 11.734 16.753 11.476 15.78 11.306 14.848 11.223 13.956 11.228 13.105 11.324 12.294 11.509 11.522 11.786 10.79" tool=pale70 ink=pale
+refill coalquill coal dwell=.5
+path "M61 61 C49 34 30 -1 13 9" tool=coalquill ink=coal F=[0:1.019 0.25:0.732 0.5:0.664 0.75:0.993 1:0.939]
+path "M60 77 C33 66 -4 43 13 9" tool=coalquill ink=coal F=[0:0.855 0.25:0.451 0.5:0.699 0.75:0.485 1:0.993]
+refill coal24 coal dwell=.5
+path "M59.846 60.014 58.29 57.106 56.69 54.163 55.051 51.198 53.378 48.225 51.675 45.258 49.946 42.312 48.197 39.4 46.431 36.536 44.653 33.733 42.867 31.006 41.077 28.366 39.286 25.827 37.499 23.403 35.719 21.106 33.948 18.948 32.19 16.941 30.448 15.099 28.725 13.433 27.022 11.955 25.344 10.677 23.69 9.609 22.065 8.765 20.469 8.154 18.905 7.789 17.375 7.68 15.879 7.838 14.42 8.274 13 9" tool=coal24 ink=coal
+path "M59.485 61.644 57.571 58.708 55.618 55.736 53.633 52.741 51.625 49.739 49.602 46.745 47.573 43.773 45.545 40.838 43.525 37.953 41.521 35.132 39.54 32.388 37.587 29.736 35.669 27.186 33.792 24.751 31.96 22.442 30.178 20.272 28.451 18.251 26.783 16.389 25.176 14.696 23.634 13.181 22.159 11.855 20.754 10.725 19.421 9.8 18.161 9.089 16.975 8.598 15.866 8.337 14.833 8.312 13.877 8.53 13 9" tool=coalquill ink=coal F=[0:0.671 0.333:0.353 0.667:0.253 1:0.664]
+path "M58.787 65.39 56.222 62.541 53.623 59.649 51.006 56.729 48.386 53.796 45.777 50.866 43.192 47.953 40.647 45.071 38.153 42.232 35.725 39.451 33.372 36.738 31.106 34.106 28.939 31.565 26.879 29.125 24.935 26.796 23.115 24.584 21.426 22.499 19.875 20.546 18.467 18.731 17.207 17.06 16.099 15.536 15.146 14.164 14.352 12.947 13.718 11.887 13.246 10.986 12.937 10.246 12.793 9.667 12.814 9.252 13 9" tool=coal24 ink=coal
+path "M58.396 68.476 55.534 65.908 52.64 63.288 49.731 60.629 46.824 57.944 43.936 55.246 41.085 52.546 38.287 49.856 35.556 47.188 32.91 44.552 30.361 41.958 27.923 39.415 25.61 36.931 23.434 34.514 21.405 32.171 19.535 29.907 17.833 27.728 16.308 25.638 14.967 23.64 13.818 21.736 12.869 19.93 12.123 18.222 11.587 16.613 11.265 15.102 11.162 13.689 11.281 12.375 11.624 11.156 12.197 10.031 13 9" tool=coalquill ink=coal F=[0:0.671 0.333:0.353 0.667:0.253 1:0.664]
+path "M58.157 71.522 55.196 69.4 52.2 67.214 49.185 64.973 46.171 62.685 43.175 60.358 40.213 58.002 37.304 55.623 34.464 53.23 31.709 50.829 29.055 48.426 26.516 46.028 24.108 43.641 21.845 41.268 19.739 38.915 17.804 36.585 16.053 34.28 14.495 32.004 13.144 29.758 12.008 27.543 11.098 25.36 10.424 23.21 9.994 21.092 9.817 19.006 9.901 16.95 10.254 14.923 10.883 12.923 11.796 10.95 13 9" tool=coal24 ink=coal
+path "M58.018 74.474 55.082 72.891 52.105 71.23 49.104 69.493 46.096 67.685 43.097 65.81 40.125 63.869 37.196 61.867 34.327 59.806 31.533 57.69 28.832 55.52 26.239 53.299 23.769 51.03 21.438 48.714 19.262 46.353 17.256 43.949 15.433 41.502 13.809 39.014 12.398 36.486 11.214 33.918 10.271 31.31 9.582 28.662 9.161 25.975 9.022 23.248 9.177 20.481 9.639 17.673 10.422 14.824 11.538 11.933 13 9" tool=coal24 ink=coal
+path "M57.975 75.648 55.066 74.294 52.113 72.856 49.133 71.334 46.143 69.731 43.157 68.046 40.194 66.283 37.269 64.441 34.399 62.522 31.599 60.526 28.887 58.455 26.277 56.31 23.787 54.092 21.432 51.8 19.229 49.436 17.192 47.001 15.338 44.495 13.683 41.919 12.241 39.272 11.03 36.556 10.063 33.77 9.357 30.915 8.927 27.991 8.789 24.999 8.957 21.937 9.447 18.806 10.274 15.606 11.453 12.338 13 9" tool=coalquill ink=coal F=[0:0.671 0.333:0.353 0.667:0.253 1:0.664]
+refill coal21 coal dwell=.5
+path "M59.149 56.897 58.649 56.829 57.322 55.319" tool=coal21 ink=coal
+refill coal16 coal dwell=.5
+path "M58.734 57.931 58.771 59.32 59.81 62.145" tool=coal16 ink=coal
+refill coal15 coal dwell=.5
+path "M55.915 73.346 56.485 74.589 58.451 76.36" tool=coal15 ink=coal
+refill coal14 coal dwell=.5
+path "M56.036 70.006 55.363 71.281 53.276 71.89" tool=coal14 ink=coal
+refill coal28 coal dwell=.5
+path "M58.116 59.541 57.026 60.807 54.645 60.786" tool=coal28 ink=coal
+refill coal26 coal dwell=.5
+path "M56.95 63.349 57.162 65.508 58.884 68.912" tool=coal26 ink=coal
+path "M56.345 66.638 55.57 67.814 53.377 68.078" tool=coal24 ink=coal
+path "M58.547 55.591 57.989 55.513 56.595 53.989" tool=coal21 ink=coal
+path "M54.583 72.616 55.165 73.94 57.157 75.812" tool=coal15 ink=coal
+path "M57.936 54.278 57.32 54.191 55.86 52.654" tool=coal21 ink=coal
+path "M57.305 55.287 57.186 56.668 58.095 59.509" tool=coal16 ink=coal
+path "M53.243 71.871 53.837 73.274 55.851 75.246" tool=coal15 ink=coal
+path "M53.344 68.054 52.666 69.547 50.579 70.354" tool=coal14 ink=coal
+path "M57.316 52.96 56.642 52.865 55.118 51.317" tool=coal21 ink=coal
+path "M51.897 71.111 52.501 72.592 54.536 74.663" tool=coal15 ink=coal
+path "M56.687 51.637 55.956 51.535 54.368 49.977" tool=coal21 ink=coal
+path "M55.842 52.622 55.57 53.99 56.345 56.839" tool=coal16 ink=coal
+path "M50.546 70.335 51.159 71.893 53.212 74.062" tool=coal15 ink=coal
+path "M50.633 66.055 49.949 67.758 47.869 68.76" tool=coal14 ink=coal
+path "M56.048 50.312 55.262 50.202 53.612 48.638" tool=coal21 ink=coal
+path "M49.192 69.545 49.813 71.178 51.881 73.443" tool=coal15 ink=coal
+path "M55.402 48.985 54.56 48.868 52.85 47.299" tool=coal21 ink=coal
+path "M54.35 49.945 53.927 51.299 54.567 54.147" tool=coal16 ink=coal
+path "M47.837 68.74 48.464 70.447 50.545 72.807" tool=coal15 ink=coal
+path "M47.914 64.014 47.226 65.921 45.16 67.108" tool=coal14 ink=coal
+path "M52.789 51.476 50.742 52.75 47.571 52.882" tool=coal28 ink=coal
+path "M54.747 47.657 53.851 47.535 52.082 45.962" tool=coal21 ink=coal
+path "M46.481 67.921 47.113 69.7 49.204 72.153" tool=coal15 ink=coal
+path "M47.195 58.289 46.189 60.039 43.885 60.915" tool=coal24 ink=coal
+path "M54.083 46.33 53.135 46.202 51.309 44.629" tool=coal21 ink=coal
+path "M52.832 47.266 52.262 48.605 52.767 51.443" tool=coal16 ink=coal
+path "M45.127 67.088 45.763 68.937 47.861 71.482" tool=coal15 ink=coal
+path "M45.202 61.938 44.509 64.039 42.462 65.402" tool=coal14 ink=coal
+path "M53.412 45.005 52.412 44.873 50.53 43.301" tool=coal21 ink=coal
+path "M43.776 66.241 44.415 68.159 46.516 70.793" tool=coal15 ink=coal
+path "M52.733 43.683 51.683 43.547 49.748 41.978" tool=coal21 ink=coal
+path "M51.29 44.597 50.579 45.917 50.952 48.739" tool=coal16 ink=coal
+path "M42.43 65.381 43.07 67.365 45.172 70.087" tool=coal15 ink=coal
+path "M42.509 59.834 41.812 62.117 39.789 63.644" tool=coal14 ink=coal
+path "M45.196 50.213 44.654 52.852 45.858 57.045" tool=coal26 ink=coal
+path "M52.046 42.366 50.948 42.227 48.961 40.663" tool=coal21 ink=coal
+path "M41.09 64.508 41.73 66.556 43.83 69.363" tool=coal15 ink=coal
+path "M51.352 41.054 50.206 40.912 48.17 39.356" tool=coal21 ink=coal
+path "M49.729 41.946 48.884 43.248 49.127 46.045" tool=coal16 ink=coal
+path "M39.757 63.623 40.396 65.731 42.492 68.622" tool=coal15 ink=coal
+path "M39.847 57.706 39.145 60.159 37.153 61.836" tool=coal14 ink=coal
+path "M47.32 43.404 44.424 44.7 40.609 45.027" tool=coal28 ink=coal
+path "M50.65 39.749 49.46 39.606 47.376 38.06" tool=coal21 ink=coal
+path "M38.434 62.724 39.071 64.892 41.158 67.864" tool=coal15 ink=coal
+path "M49.942 38.452 48.708 38.308 46.579 36.774" tool=coal21 ink=coal
+path "M48.151 39.325 47.181 40.606 47.298 43.372" tool=coal16 ink=coal
+path "M37.121 61.814 37.754 64.038 39.83 67.088" tool=coal15 ink=coal
+path "M37.23 55.561 36.523 58.169 34.565 59.981" tool=coal14 ink=coal
+path "M38.215 49.787 37.016 52.023 34.699 53.431" tool=coal24 ink=coal
+path "M49.227 37.164 47.951 37.02 45.78 35.5" tool=coal21 ink=coal
+path "M35.82 60.892 36.448 63.17 38.51 66.294" tool=coal15 ink=coal
+path "M48.505 35.887 47.189 35.744 44.978 34.24" tool=coal21 ink=coal
+path "M46.56 36.743 45.474 38.003 45.47 40.73" tool=coal16 ink=coal
+path "M34.534 59.958 35.154 62.286 37.2 65.483" tool=coal15 ink=coal
+path "M34.668 53.404 33.956 56.151 32.037 58.08" tool=coal14 ink=coal
+path "M47.777 34.622 46.424 34.48 44.175 32.994" tool=coal21 ink=coal
+path "M33.262 59.013 33.875 61.389 35.9 64.655" tool=coal15 ink=coal
+path "M47.043 33.369 45.654 33.231 43.37 31.765" tool=coal21 ink=coal
+path "M44.959 34.21 43.767 35.448 43.65 38.13" tool=coal16 ink=coal
+path "M32.007 58.057 32.61 60.477 34.613 63.81" tool=coal15 ink=coal
+path "M32.175 51.241 31.457 54.108 29.582 56.136" tool=coal14 ink=coal
+path "M41.864 35.611 38.294 36.945 34.026 37.494" tool=coal28 ink=coal
+path "M46.303 32.131 44.881 31.996 42.564 30.553" tool=coal21 ink=coal
+path "M30.77 57.09 31.362 59.551 33.339 62.948" tool=coal15 ink=coal
+path "M45.558 30.908 44.104 30.777 41.758 29.359" tool=coal21 ink=coal
+path "M43.351 31.735 42.065 32.951 41.842 35.581" tool=coal16 ink=coal
+path "M29.553 56.112 30.133 58.611 32.08 62.068" tool=coal15 ink=coal
+path "M29.762 49.076 29.038 52.045 27.211 54.15" tool=coal14 ink=coal
+path "M34 37.465 32.796 40.377 33.329 44.974" tool=coal26 ink=coal
+path "M44.806 29.702 43.324 29.576 40.951 28.184" tool=coal21 ink=coal
+path "M28.357 55.124 28.923 57.658 30.838 61.171" tool=coal15 ink=coal
+path "M29.913 41.496 28.573 44.074 26.343 45.86" tool=coal24 ink=coal
+path "M44.05 28.514 42.541 28.393 40.144 27.03" tool=coal21 ink=coal
+path "M41.738 29.33 40.371 30.522 40.052 33.093" tool=coal16 ink=coal
+path "M27.183 54.126 27.735 56.69 29.614 60.256" tool=coal15 ink=coal
+path "M27.44 46.913 26.71 49.963 24.936 52.123" tool=coal14 ink=coal
+path "M43.288 27.345 41.756 27.231 39.338 25.898" tool=coal21 ink=coal
+path "M26.033 53.117 26.569 55.709 28.41 59.325" tool=coal15 ink=coal
+path "M42.522 26.196 40.968 26.089 38.532 24.79" tool=coal21 ink=coal
+path "M40.125 27.003 38.689 28.17 38.283 30.675" tool=coal16 ink=coal
+path "M24.909 52.099 25.427 54.715 27.227 58.376" tool=coal15 ink=coal
+path "M25.219 44.757 24.483 47.866 22.768 50.059" tool=coal14 ink=coal
+path "M36.563 28.366 32.547 29.75 28.056 30.523" tool=coal28 ink=coal
+path "M41.751 25.069 40.178 24.97 37.727 23.705" tool=coal21 ink=coal
+path "M23.812 51.071 24.31 53.707 26.067 57.41" tool=coal15 ink=coal
+path "M40.975 23.964 39.387 23.874 36.923 22.646" tool=coal21 ink=coal
+path "M38.512 24.763 37.023 25.904 36.542 28.338" tool=coal16 ink=coal
+path "M22.742 50.033 23.221 52.686 24.931 56.427" tool=coal15 ink=coal
+path "M23.11 42.612 22.37 45.756 20.718 47.956" tool=coal14 ink=coal
+path "M40.195 22.884 38.594 22.803 36.121 21.614" tool=coal21 ink=coal
+path "M21.702 48.987 22.16 51.651 23.82 55.427" tool=coal15 ink=coal
+path "M39.411 21.829 37.799 21.758 35.32 20.609" tool=coal21 ink=coal
+path "M36.903 22.621 35.375 23.734 34.831 26.09" tool=coal16 ink=coal
+path "M20.694 47.931 21.129 50.604 22.737 54.41" tool=coal15 ink=coal
+path "M21.123 40.48 20.38 43.636 18.797 45.818" tool=coal14 ink=coal
+path "M22.739 33.723 21.329 36.444 19.29 38.39" tool=coal24 ink=coal
+path "M38.624 20.8 37.004 20.74 34.522 19.633" tool=coal21 ink=coal
+path "M19.717 46.866 20.129 49.543 21.681 53.376" tool=coal15 ink=coal
+path "M37.832 19.799 36.208 19.751 33.727 18.687" tool=coal21 ink=coal
+path "M35.301 20.585 33.75 21.669 33.155 23.94" tool=coal16 ink=coal
+path "M18.775 45.792 19.162 48.47 20.656 52.325" tool=coal15 ink=coal
+path "M19.268 38.365 18.524 41.507 17.017 43.644" tool=coal14 ink=coal
+path "M31.536 21.919 27.35 23.346 22.896 24.316" tool=coal28 ink=coal
+path "M24.495 26.265 22.867 29.167 22.717 33.698" tool=coal26 ink=coal
+path "M37.037 18.827 35.411 18.79 32.934 17.773" tool=coal21 ink=coal
+path "M17.867 44.709 18.229 47.383 19.663 51.257" tool=coal15 ink=coal
+path "M36.239 17.885 34.614 17.861 32.144 16.89" tool=coal21 ink=coal
+path "M33.707 18.665 32.149 19.717 31.517 21.895" tool=coal16 ink=coal
+path "M16.996 43.618 17.332 46.284 18.703 50.172" tool=coal15 ink=coal
+path "M17.555 36.269 16.812 39.372 15.387 41.437" tool=coal14 ink=coal
+path "M35.438 16.975 33.818 16.963 31.357 16.041" tool=coal21 ink=coal
+path "M16.163 42.518 16.472 45.172 17.777 49.07" tool=coal15 ink=coal
+path "M34.635 16.097 33.021 16.098 30.573 15.226" tool=coal21 ink=coal
+path "M32.124 16.869 30.575 17.887 29.921 19.965" tool=coal16 ink=coal
+path "M15.368 41.41 15.65 44.048 16.887 47.951" tool=coal15 ink=coal
+path "M15.991 34.194 15.253 37.231 13.919 39.196" tool=coal14 ink=coal
+path "M33.828 15.253 32.225 15.268 29.794 14.447" tool=coal21 ink=coal
+path "M14.615 40.293 14.868 42.91 16.034 46.815" tool=coal15 ink=coal
+path "M17.066 26.697 15.686 29.319 13.959 31.15" tool=coal24 ink=coal
+path "M33.02 14.445 31.429 14.472 29.018 13.705" tool=coal21 ink=coal
+path "M30.555 15.207 29.032 16.187 28.369 18.157" tool=coal16 ink=coal
+path "M13.903 39.168 14.127 41.761 15.22 45.662" tool=coal15 ink=coal
+path "M14.585 32.143 13.857 35.087 12.624 36.922" tool=coal14 ink=coal
+path "M26.883 16.498 22.832 17.932 18.697 19.031" tool=coal28 ink=coal
+path "M32.209 13.672 30.634 13.713 28.247 13.001" tool=coal21 ink=coal
+path "M13.234 38.035 13.429 40.598 14.447 44.492" tool=coal15 ink=coal
+path "M31.396 12.937 29.841 12.992 27.48 12.335" tool=coal21 ink=coal
+path "M28.999 13.688 27.521 14.625 26.865 16.479" tool=coal16 ink=coal
+path "M12.609 36.894 12.774 39.424 13.716 43.306" tool=coal15 ink=coal
+path "M13.346 30.115 12.634 32.939 11.51 34.615" tool=coal14 ink=coal
+path "M30.581 12.241 29.048 12.31 26.717 11.709" tool=coal21 ink=coal
+path "M12.03 35.744 12.165 38.236 13.028 42.102" tool=coal15 ink=coal
+path "M29.765 11.585 28.258 11.667 25.96 11.124" tool=coal21 ink=coal
+path "M27.461 12.319 26.044 13.209 25.412 14.937" tool=coal16 ink=coal
+path "M11.498 34.587 11.603 37.037 12.385 40.882" tool=coal15 ink=coal
+path "M12.281 28.114 11.592 30.789 10.59 32.276" tool=coal14 ink=coal
+path "M17.519 17.479 15.841 20.001 15.155 23.932" tool=coal26 ink=coal
+path "M28.948 10.97 27.469 11.066 25.207 10.581" tool=coal21 ink=coal
+path "M11.014 33.421 11.089 35.825 11.788 39.645" tool=coal15 ink=coal
+path "M28.129 10.397 26.682 10.507 24.46 10.081" tool=coal21 ink=coal
+path "M25.942 11.11 24.604 11.946 24.01 13.54" tool=coal16 ink=coal
+path "M10.58 32.248 10.625 34.6 11.239 38.392" tool=coal15 ink=coal
+path "M11.397 26.138 10.739 28.636 9.871 29.905" tool=coal14 ink=coal
+path "M22.679 12.307 19.089 13.672 15.572 14.787" tool=coal28 ink=coal
+path "M13.185 20.565 11.971 22.81 10.71 24.212" tool=coal24 ink=coal
+path "M27.31 9.868 25.897 9.991 23.718 9.626" tool=coal21 ink=coal
+path "M10.196 31.066 10.211 33.363 10.74 37.121" tool=coal15 ink=coal
+path "M26.489 9.384 25.114 9.52 22.982 9.215" tool=coal21 ink=coal
+path "M24.442 10.07 23.201 10.845 22.663 12.293" tool=coal16 ink=coal
+path "M9.864 29.876 9.85 32.114 10.291 35.834" tool=coal15 ink=coal
+path "M10.702 24.188 10.085 26.481 9.366 27.502" tool=coal14 ink=coal
+path "M25.669 8.947 24.335 9.094 22.252 8.851" tool=coal21 ink=coal
+path "M9.585 28.678 9.542 30.853 9.894 34.531" tool=coal15 ink=coal
+path "M24.848 8.556 23.557 8.716 21.528 8.534" tool=coal21 ink=coal
+path "M22.965 9.206 21.838 9.913 21.372 11.204" tool=coal16 ink=coal
+path "M9.361 27.473 9.289 29.579 9.552 33.21" tool=coal15 ink=coal
+path "M10.202 22.265 9.637 24.324 9.083 25.067" tool=coal14 ink=coal
+path "M24.027 8.214 22.783 8.385 20.809 8.265" tool=coal21 ink=coal
+path "M9.192 26.259 9.092 28.293 9.264 31.873" tool=coal15 ink=coal
+path "M23.206 7.922 22.012 8.103 20.098 8.046" tool=coal21 ink=coal
+path "M21.51 8.527 20.516 9.156 20.138 10.278" tool=coal16 ink=coal
+path "M9.081 25.037 8.953 26.995 9.034 30.52" tool=coal15 ink=coal
+path "M9.904 20.368 9.403 22.165 9.031 22.599" tool=coal14 ink=coal
+path "M18.977 9.53 16.184 10.696 13.592 11.66" tool=coal28 ink=coal
+path "M22.385 7.681 21.245 7.871 19.392 7.876" tool=coal21 ink=coal
+path "M9.027 23.807 8.874 25.685 8.861 29.149" tool=coal15 ink=coal
+path "M11.313 15.402 10.445 16.963 9.846 17.591" tool=coal24 ink=coal
+path "M21.565 7.493 20.481 7.691 18.694 7.759" tool=coal21 ink=coal
+path "M20.081 8.041 19.236 8.582 18.963 9.522" tool=coal16 ink=coal
+path "M9.032 22.569 8.854 24.362 8.748 27.763" tool=coal15 ink=coal
+path "M9.813 18.496 9.392 20.002 9.222 20.099" tool=coal14 ink=coal
+path "M13.586 11.65 12.352 13.316 11.448 16.063" tool=coal26 ink=coal
+path "M20.746 7.357 19.72 7.563 18.002 7.693" tool=coal21 ink=coal
+path "M9.098 21.323 8.896 23.026 8.697 26.359" tool=coal15 ink=coal
+path "M19.927 7.277 18.964 7.489 17.317 7.681" tool=coal21 ink=coal
+path "M18.677 7.756 18 8.198 17.848 8.941" tool=coal16 ink=coal
+path "M9.225 20.068 9.001 21.679 8.708 24.94" tool=coal15 ink=coal
+path "M9.936 16.648 9.61 17.835 9.663 17.565" tool=coal14 ink=coal
+path "M19.11 7.253 18.211 7.469 16.639 7.723" tool=coal21 ink=coal
+path "M9.416 18.806 9.171 20.319 8.783 23.503" tool=coal15 ink=coal
+path "M18.294 7.285 17.463 7.505 15.969 7.821" tool=coal21 ink=coal
+path "M17.301 7.681 16.808 8.011 16.794 8.541" tool=coal16 ink=coal
+path "M9.67 17.535 9.406 18.947 8.924 22.051" tool=coal15 ink=coal
+path "M10.278 14.824 10.066 15.664 10.365 14.999" tool=coal14 ink=coal
+path "M15.813 8.33 14.153 9.107 12.797 9.698" tool=coal28 ink=coal
+path "M17.48 7.376 16.719 7.598 15.306 7.974" tool=coal21 ink=coal
+path "M9.989 16.255 9.708 17.562 9.131 20.581" tool=coal15 ink=coal
+path "M16.668 7.527 15.98 7.749 14.651 8.186" tool=coal21 ink=coal
+path "M15.953 7.824 15.661 8.027 15.802 8.329" tool=coal16 ink=coal
+path "M10.375 14.967 10.079 16.165 9.408 19.096" tool=coal15 ink=coal
+path "M10.845 13.022 10.766 13.487 11.337 12.398" tool=coal14 ink=coal
+path "M11.602 11.214 11.312 11.764 11.631 11.263" tool=coal24 ink=coal
+path "M15.857 7.739 15.246 7.959 14.003 8.455" tool=coal21 ink=coal
+path "M10.828 13.671 10.519 14.756 9.755 17.594" tool=coal15 ink=coal
+path "M15.049 8.013 14.517 8.23 13.363 8.784" tool=coal21 ink=coal
+path "M14.635 8.191 14.56 8.253 14.872 8.308" tool=coal16 ink=coal
+path "M11.35 12.366 11.03 13.334 10.173 16.075" tool=coal15 ink=coal
+path "M11.642 11.242 11.719 11.304 12.588 9.762" tool=coal14 ink=coal
+path "M24.481 47.863 19.56 41.718" tool=coal14 ink=coal
+path "M34.135 26.945 30.379 21.08" tool=coal14 ink=coal
+path "M27.698 50.859 20.114 42.346" tool=coal14 ink=coal
+path "M12.649 11.007 12.682 9.827" tool=coal14 ink=coal
+path "M52.312 59.159 48.738 54.677" tool=coal14 ink=coal
+path "M9.655 17.557 10.403 14.451" tool=coal14 ink=coal
+path "M19.364 13.745 17.939 11.472" tool=coal14 ink=coal
+path "M35.06 57.029 30.03 52.006" tool=coal14 ink=coal
+path "M9.567 23.853 9.471 20.61" tool=coal14 ink=coal
+path "M25.071 40.372 21.504 35.476" tool=coal14 ink=coal
+path "M10.47 16.879 10.81 13.435" tool=coal14 ink=coal
+path "M15.469 9.927 14.992 9.173" tool=coal14 ink=coal
+path "M53.946 66.421 50.502 63.033" tool=coal14 ink=coal
+path "M17.339 31.434 14.532 26.34" tool=coal14 ink=coal
+path "M16.355 17.746 14.757 14.317" tool=coal14 ink=coal
+path "M13.576 13.289 13.064 11.234" tool=coal14 ink=coal
+path "M40.009 38.863 36.97 33.963" tool=coal14 ink=coal
+path "M53.388 55.987 49.236 49.895" tool=coal14 ink=coal
+path "M43.674 49.828 35.725 40.151" tool=coal14 ink=coal
+path "M37.442 31.271 31.959 23.022" tool=coal14 ink=coal
+path "M14.812 15.429 13.228 11.608" tool=coal14 ink=coal
+path "M49.647 67.557 40.486 60.417" tool=coal14 ink=coal
+path "M35.856 50.849 27.504 41.927" tool=coal14 ink=coal
+path "M9.551 18.246 11.521 11.652" tool=coal14 ink=coal
+path "M18.04 40.923 14.582 35.219" tool=coal14 ink=coal
+path "M22.198 13.103 20.067 10.533" tool=coal14 ink=coal
+path "M25.974 41.311 23.704 37.929" tool=coal14 ink=coal
+path "M33.56 48.727 25.694 40.055" tool=coal14 ink=coal
+path "M32.108 28.926 27.082 21.617" tool=coal14 ink=coal
+path "M39.227 33.655 34.473 26.215" tool=coal14 ink=coal
+path "M18.678 33.145 16.557 29.324" tool=coal14 ink=coal
+path "M27.544 18.835 25.947 15.992" tool=coal14 ink=coal
+path "M34.45 31.851 32.218 27.944" tool=coal14 ink=coal
+path "M20.124 34.895 18.279 31.6" tool=coal14 ink=coal
+path "M17.734 12.029 16.93 10.569" tool=coal14 ink=coal
+path "M53.074 52.973 47.294 43.841" tool=coal14 ink=coal
+path "M17.699 9.494 15.203 8.353" tool=coal14 ink=coal
+path "M38.214 59.46 29.7 51.718" tool=coal14 ink=coal
+path "M16.041 38.341 11.684 29.972" tool=coal14 ink=coal
+path "M46.473 60.186 37.287 51.359" tool=coal14 ink=coal
+path "M30.399 35.058 27.69 30.885" tool=coal14 ink=coal
+path "M10.681 28.469 9.643 23.006" tool=coal14 ink=coal
+refill coal70 coal dwell=.5
+path "M20.357 9.853 20.048 9.662 19.742 9.483 19.44 9.314 19.141 9.157 18.845 9.011 18.553 8.877 18.264 8.754 17.978 8.642 17.696 8.543 17.417 8.455 17.142 8.379 16.87 8.315 16.602 8.263 16.337 8.224 16.076 8.196 15.818 8.181 15.563 8.179 15.313 8.189 15.065 8.212 14.821 8.247 14.581 8.295 14.345 8.356 14.111 8.431 13.882 8.518 13.656 8.618 13.434 8.732 13.215 8.859 13 9" tool=coal70 ink=coal
+refill coal84 coal dwell=.5
+path "M17.06 10.68 16.85 10.502 16.645 10.332 16.445 10.17 16.25 10.017 16.059 9.873 15.873 9.737 15.692 9.609 15.516 9.49 15.345 9.38 15.178 9.279 15.016 9.187 14.859 9.103 14.706 9.028 14.559 8.963 14.416 8.906 14.278 8.858 14.145 8.819 14.017 8.789 13.893 8.769 13.775 8.757 13.661 8.755 13.552 8.762 13.448 8.778 13.349 8.804 13.254 8.839 13.165 8.883 13.08 8.937 13 9" tool=coal84 ink=coal
+refill coal98 coal dwell=.5
+path "M14.406 11.714 14.282 11.534 14.163 11.361 14.051 11.194 13.943 11.033 13.841 10.877 13.744 10.728 13.653 10.585 13.567 10.448 13.487 10.317 13.412 10.192 13.342 10.074 13.279 9.961 13.22 9.854 13.167 9.754 13.119 9.66 13.077 9.572 13.041 9.49 13.009 9.414 12.984 9.345 12.964 9.282 12.949 9.224 12.94 9.174 12.936 9.129 12.938 9.091 12.945 9.059 12.958 9.033 12.976 9.013 13 9" tool=coal98 ink=coal
+refill coal112 coal dwell=.5
+path "M12.422 12.924 12.368 12.732 12.319 12.543 12.275 12.359 12.237 12.178 12.205 12.001 12.178 11.828 12.156 11.659 12.141 11.494 12.13 11.332 12.126 11.175 12.126 11.021 12.133 10.871 12.145 10.726 12.162 10.584 12.186 10.445 12.214 10.311 12.249 10.181 12.289 10.054 12.335 9.931 12.386 9.813 12.443 9.698 12.506 9.586 12.574 9.479 12.648 9.376 12.727 9.276 12.812 9.18 12.903 9.088 13 9" tool=coal112 ink=coal
+refill coal126 coal dwell=.5
+path "M11.071 14.216 11.069 14.001 11.071 13.789 11.079 13.578 11.093 13.37 11.111 13.164 11.135 12.959 11.164 12.757 11.198 12.558 11.237 12.36 11.282 12.164 11.332 11.971 11.387 11.78 11.447 11.59 11.513 11.403 11.584 11.218 11.661 11.035 11.743 10.854 11.83 10.675 11.923 10.499 12.021 10.324 12.124 10.151 12.233 9.981 12.347 9.812 12.467 9.646 12.592 9.481 12.723 9.319 12.859 9.158 13 9" tool=coal126 ink=coal
+refill coal78 coal dwell=.5
+path "M59.79 60.859 59.674 60.66 59.558 60.46 59.442 60.261 59.326 60.061 59.209 59.861 59.092 59.66 58.975 59.46 58.858 59.259 58.741 59.058 58.623 58.857 58.505 58.656 58.387 58.454 58.269 58.253 58.15 58.051 58.031 57.849 57.912 57.646 57.793 57.444 57.674 57.241 57.554 57.039 57.435 56.836 57.315 56.633 57.195 56.429 57.074 56.226 56.954 56.023 56.833 55.819 56.712 55.615 56.591 55.412 56.47 55.208" tool=coal78 ink=coal
+path "M59.594 61.811 59.354 61.442 59.113 61.071 58.872 60.7 58.63 60.329 58.387 59.956 58.143 59.583 57.899 59.209 57.654 58.835 57.409 58.459 57.162 58.084 56.916 57.708 56.668 57.331 56.42 56.954 56.172 56.576 55.923 56.198 55.673 55.819 55.423 55.44 55.172 55.061 54.921 54.682 54.67 54.302 54.418 53.922 54.165 53.542 53.913 53.161 53.659 52.781 53.406 52.4 53.152 52.02 52.898 51.639 52.643 51.258" tool=coal78 ink=coal
+path "M59.406 62.771 59.02 62.232 58.632 61.691 58.243 61.148 57.852 60.604 57.46 60.059 57.067 59.512 56.672 58.964 56.276 58.414 55.879 57.864 55.481 57.312 55.082 56.76 54.682 56.207 54.281 55.653 53.88 55.098 53.477 54.544 53.074 53.988 52.67 53.433 52.266 52.877 51.861 52.321 51.456 51.765 51.051 51.209 50.645 50.653 50.239 50.098 49.833 49.543 49.427 48.988 49.02 48.434 48.614 47.88 48.208 47.328" tool=coal78 ink=coal
+path "M59.227 63.741 59.072 63.542 58.916 63.342 58.76 63.143 58.604 62.943 58.447 62.743 58.291 62.543 58.134 62.342 57.977 62.141 57.82 61.94 57.662 61.739 57.505 61.538 57.347 61.336 57.189 61.134 57.031 60.932 56.872 60.73 56.714 60.527 56.555 60.325 56.396 60.122 56.237 59.919 56.078 59.716 55.919 59.512 55.759 59.309 55.6 59.105 55.44 58.902 55.28 58.698 55.12 58.494 54.96 58.289 54.8 58.085" tool=coal78 ink=coal
+path "M59.061 64.723 58.754 64.359 58.445 63.995 58.136 63.63 57.826 63.264 57.516 62.897 57.205 62.529 56.893 62.161 56.58 61.792 56.267 61.422 55.954 61.052 55.64 60.68 55.326 60.309 55.011 59.937 54.695 59.564 54.38 59.191 54.064 58.817 53.747 58.443 53.43 58.069 53.113 57.694 52.796 57.319 52.479 56.944 52.161 56.568 51.843 56.192 51.525 55.816 51.207 55.44 50.889 55.063 50.571 54.687 50.253 54.31" tool=coal78 ink=coal
+path "M58.909 65.719 58.434 65.198 57.958 64.676 57.48 64.152 57.001 63.626 56.52 63.098 56.038 62.569 55.555 62.038 55.071 61.506 54.587 60.973 54.101 60.438 53.615 59.903 53.128 59.366 52.64 58.829 52.152 58.291 51.664 57.752 51.175 57.212 50.686 56.672 50.198 56.132 49.709 55.591 49.22 55.05 48.732 54.509 48.244 53.968 47.756 53.427 47.269 52.887 46.783 52.346 46.297 51.806 45.812 51.266 45.328 50.727" tool=coal78 ink=coal
+path "M58.771 66.729 58.587 66.541 58.403 66.353 58.218 66.165 58.033 65.976 57.848 65.787 57.662 65.598 57.477 65.408 57.291 65.218 57.105 65.028 56.919 64.838 56.732 64.647 56.546 64.456 56.359 64.265 56.172 64.074 55.985 63.882 55.798 63.691 55.61 63.499 55.423 63.307 55.235 63.114 55.047 62.922 54.86 62.729 54.672 62.536 54.483 62.343 54.295 62.15 54.107 61.956 53.918 61.762 53.73 61.569 53.541 61.375" tool=coal78 ink=coal
+path "M58.649 67.755 58.297 67.421 57.944 67.085 57.59 66.748 57.235 66.411 56.88 66.073 56.524 65.733 56.167 65.393 55.81 65.052 55.452 64.71 55.094 64.368 54.736 64.025 54.377 63.681 54.017 63.336 53.657 62.991 53.297 62.645 52.937 62.298 52.576 61.951 52.215 61.603 51.854 61.255 51.493 60.906 51.132 60.557 50.77 60.207 50.409 59.857 50.047 59.507 49.686 59.156 49.325 58.805 48.963 58.454 48.602 58.102" tool=coal78 ink=coal
+path "M58.542 68.796 58.015 68.331 57.486 67.863 56.955 67.393 56.423 66.921 55.89 66.447 55.355 65.971 54.82 65.493 54.283 65.014 53.745 64.533 53.207 64.051 52.668 63.567 52.129 63.081 51.589 62.595 51.049 62.107 50.509 61.618 49.968 61.128 49.428 60.637 48.888 60.146 48.348 59.653 47.808 59.16 47.269 58.666 46.73 58.171 46.192 57.676 45.655 57.18 45.119 56.685 44.584 56.188 44.05 55.692 43.517 55.196" tool=coal78 ink=coal
+path "M58.45 69.852 58.251 69.689 58.051 69.526 57.852 69.363 57.652 69.199 57.452 69.035 57.251 68.87 57.051 68.706 56.85 68.541 56.649 68.375 56.448 68.21 56.247 68.044 56.045 67.878 55.844 67.711 55.642 67.544 55.44 67.377 55.238 67.21 55.035 67.042 54.833 66.875 54.63 66.707 54.427 66.538 54.225 66.37 54.022 66.201 53.818 66.032 53.615 65.862 53.412 65.693 53.208 65.523 53.005 65.353 52.801 65.183" tool=coal78 ink=coal
+path "M58.371 70.922 58 70.642 57.627 70.361 57.254 70.078 56.881 69.795 56.506 69.511 56.131 69.225 55.755 68.939 55.379 68.652 55.002 68.363 54.624 68.074 54.246 67.783 53.867 67.492 53.489 67.2 53.109 66.907 52.729 66.613 52.35 66.318 51.969 66.022 51.589 65.726 51.208 65.429 50.827 65.131 50.446 64.832 50.065 64.533 49.684 64.232 49.303 63.932 48.921 63.63 48.54 63.328 48.159 63.025 47.778 62.722" tool=coal78 ink=coal
+path "M58.304 72.003 57.761 71.628 57.215 71.251 56.668 70.872 56.119 70.49 55.569 70.105 55.017 69.718 54.464 69.329 53.911 68.938 53.356 68.545 52.8 68.15 52.243 67.752 51.686 67.353 51.128 66.951 50.57 66.548 50.012 66.143 49.453 65.736 48.895 65.328 48.336 64.917 47.777 64.506 47.219 64.092 46.661 63.677 46.104 63.261 45.547 62.843 44.991 62.424 44.436 62.003 43.881 61.581 43.328 61.158 42.776 60.734" tool=coal78 ink=coal
+path "M58.248 73.095 58.047 72.97 57.845 72.844 57.643 72.718 57.441 72.592 57.238 72.465 57.035 72.338 56.832 72.21 56.629 72.083 56.426 71.954 56.222 71.826 56.018 71.697 55.814 71.568 55.61 71.438 55.405 71.309 55.201 71.178 54.996 71.048 54.791 70.917 54.586 70.786 54.38 70.654 54.175 70.522 53.969 70.39 53.763 70.257 53.557 70.125 53.351 69.991 53.145 69.858 52.939 69.724 52.732 69.59 52.526 69.456" tool=coal78 ink=coal
+path "M58.199 74.195 57.83 73.99 57.459 73.784 57.087 73.576 56.714 73.367 56.341 73.157 55.967 72.946 55.592 72.734 55.216 72.52 54.84 72.305 54.463 72.089 54.085 71.871 53.707 71.653 53.329 71.433 52.95 71.212 52.57 70.99 52.19 70.766 51.81 70.542 51.429 70.316 51.048 70.089 50.667 69.861 50.286 69.632 49.904 69.402 49.522 69.17 49.14 68.938 48.758 68.704 48.376 68.47 47.993 68.234 47.611 67.997" tool=coal78 ink=coal
+refill coal157 coal dwell=.5
+path "M18.012 19.621 A1.567 1.567 0 1 1 21.145 19.621 A1.567 1.567 0 1 1 18.012 19.621" tool=coal157 ink=coal
+path "M18.702 19.621 A0.877 0.877 0 1 1 20.455 19.621 A0.877 0.877 0 1 1 18.702 19.621" tool=coal157 ink=coal
+path "M19.392 19.621 A0.186 0.186 0 1 1 19.765 19.621 A0.186 0.186 0 1 1 19.392 19.621" tool=coal157 ink=coal
+refill coal52 coal dwell=.5
+path "M16.278 19.621 A3.3 3.3 0 1 1 22.878 19.621 A3.3 3.3 0 1 1 16.278 19.621" tool=coal52 ink=coal
+refill coal53 coal dwell=.5
+path "M23.857 19.621 23.9 19.621" tool=coal53 ink=coal speed=14
+path "M23.432 21.487 23.475 21.487" tool=coal53 ink=coal speed=14
+path "M22.238 22.983 22.281 22.983" tool=coal53 ink=coal speed=14
+path "M20.514 23.813 20.557 23.813" tool=coal53 ink=coal speed=14
+path "M18.601 23.813 18.644 23.813" tool=coal53 ink=coal speed=14
+path "M16.876 22.983 16.919 22.983" tool=coal53 ink=coal speed=14
+path "M15.683 21.487 15.726 21.487" tool=coal53 ink=coal speed=14
+path "M15.257 19.621 15.3 19.621" tool=coal53 ink=coal speed=14
+path "M15.683 17.755 15.726 17.755" tool=coal53 ink=coal speed=14
+path "M16.876 16.259 16.919 16.259" tool=coal53 ink=coal speed=14
+path "M18.601 15.429 18.644 15.429" tool=coal53 ink=coal speed=14
+path "M20.514 15.429 20.557 15.429" tool=coal53 ink=coal speed=14
+path "M22.238 16.259 22.281 16.259" tool=coal53 ink=coal speed=14
+path "M23.432 17.755 23.475 17.755" tool=coal53 ink=coal speed=14
+refill coal13 coal dwell=.5
+path "M23.718 8.099 23.51 8.024 23.301 7.954 23.092 7.886 22.883 7.822 22.675 7.76 22.466 7.703 22.258 7.649 22.049 7.598 21.841 7.55 21.632 7.506 21.424 7.465 21.215 7.428 21.007 7.395 20.799 7.365 20.591 7.338 20.383 7.315 20.174 7.295 19.967 7.28 19.759 7.267 19.551 7.259 19.343 7.254 19.135 7.252 18.928 7.255 18.72 7.261 18.513 7.271 18.306 7.284 18.099 7.302 17.891 7.323" tool=coal13 ink=coal
+path "M23.158 8.677 22.946 8.584 22.734 8.494 22.522 8.408 22.311 8.326 22.1 8.248 21.89 8.173 21.679 8.103 21.469 8.036 21.259 7.973 21.05 7.914 20.841 7.859 20.632 7.808 20.423 7.76 20.215 7.717 20.007 7.678 19.8 7.643 19.593 7.612 19.386 7.585 19.179 7.562 18.973 7.543 18.767 7.528 18.562 7.518 18.357 7.512 18.152 7.51 17.948 7.512 17.744 7.519 17.54 7.529 17.337 7.545" tool=coal13 ink=coal
+path "M23.281 9.724 23.038 9.58 22.796 9.442 22.554 9.309 22.313 9.181 22.073 9.058 21.834 8.941 21.595 8.829 21.358 8.722 21.121 8.62 20.885 8.524 20.65 8.434 20.415 8.349 20.182 8.27 19.949 8.196 19.718 8.128 19.487 8.065 19.257 8.008 19.028 7.957 18.8 7.912 18.572 7.872 18.346 7.839 18.12 7.811 17.896 7.789 17.672 7.773 17.449 7.763 17.227 7.759 17.006 7.761 16.786 7.77" tool=coal13 ink=coal
+path "M24.343 11.788 24.025 11.53 23.709 11.281 23.395 11.04 23.083 10.808 22.773 10.584 22.465 10.369 22.159 10.163 21.856 9.966 21.554 9.778 21.254 9.598 20.957 9.428 20.662 9.267 20.369 9.115 20.078 8.972 19.789 8.839 19.503 8.716 19.219 8.602 18.937 8.497 18.657 8.403 18.38 8.318 18.104 8.243 17.831 8.178 17.561 8.123 17.293 8.078 17.027 8.044 16.763 8.019 16.501 8.005 16.242 8.002" tool=coal13 ink=coal
+path "M20.285 10.086 20.105 9.967 19.926 9.852 19.748 9.74 19.572 9.633 19.396 9.529 19.222 9.429 19.049 9.333 18.878 9.241 18.707 9.153 18.538 9.068 18.37 8.988 18.203 8.911 18.038 8.839 17.874 8.771 17.711 8.706 17.549 8.646 17.389 8.59 17.23 8.537 17.072 8.489 16.915 8.445 16.76 8.405 16.606 8.37 16.453 8.338 16.302 8.311 16.152 8.288 16.003 8.269 15.855 8.254 15.709 8.244" tool=coal13 ink=coal
+path "M21.839 12.762 21.554 12.497 21.273 12.239 20.995 11.99 20.721 11.748 20.45 11.515 20.183 11.29 19.918 11.072 19.658 10.863 19.401 10.663 19.147 10.47 18.897 10.286 18.65 10.111 18.407 9.944 18.167 9.785 17.931 9.635 17.699 9.494 17.47 9.362 17.244 9.238 17.022 9.124 16.804 9.018 16.59 8.921 16.379 8.833 16.171 8.755 15.967 8.685 15.767 8.625 15.571 8.574 15.378 8.532 15.189 8.5" tool=coal13 ink=coal
+path "M18.801 11.532 18.622 11.372 18.447 11.217 18.273 11.066 18.102 10.919 17.933 10.777 17.766 10.639 17.602 10.506 17.439 10.377 17.28 10.252 17.122 10.132 16.967 10.017 16.814 9.906 16.663 9.8 16.515 9.699 16.369 9.602 16.225 9.51 16.084 9.422 15.945 9.339 15.809 9.261 15.674 9.187 15.542 9.119 15.413 9.055 15.286 8.996 15.161 8.941 15.038 8.891 14.918 8.847 14.8 8.807 14.685 8.772" tool=coal13 ink=coal
+path "M17.209 11.505 17.074 11.373 16.941 11.245 16.811 11.12 16.682 10.997 16.555 10.879 16.431 10.763 16.308 10.651 16.187 10.542 16.068 10.436 15.952 10.333 15.837 10.234 15.725 10.138 15.614 10.046 15.506 9.957 15.399 9.871 15.295 9.788 15.192 9.709 15.092 9.633 14.993 9.561 14.897 9.492 14.803 9.426 14.71 9.364 14.62 9.305 14.532 9.25 14.446 9.198 14.362 9.149 14.28 9.104 14.2 9.063" tool=coal13 ink=coal
+path "M17.837 13.86 17.631 13.619 17.429 13.384 17.231 13.154 17.038 12.93 16.849 12.712 16.665 12.5 16.485 12.294 16.309 12.094 16.138 11.9 15.971 11.712 15.809 11.53 15.651 11.354 15.497 11.184 15.348 11.02 15.204 10.862 15.064 10.71 14.928 10.564 14.797 10.425 14.671 10.292 14.549 10.165 14.432 10.044 14.319 9.93 14.21 9.821 14.106 9.72 14.007 9.624 13.912 9.535 13.822 9.452 13.736 9.375" tool=coal13 ink=coal
+path "M16.939 14.661 16.74 14.406 16.547 14.157 16.359 13.913 16.176 13.675 15.997 13.443 15.824 13.216 15.656 12.995 15.492 12.78 15.334 12.571 15.181 12.367 15.033 12.169 14.89 11.977 14.751 11.791 14.619 11.611 14.491 11.436 14.368 11.268 14.25 11.105 14.138 10.949 14.031 10.798 13.928 10.653 13.831 10.514 13.74 10.381 13.653 10.255 13.571 10.134 13.495 10.019 13.424 9.91 13.357 9.808 13.297 9.711" tool=coal13 ink=coal
+path "M14.005 12.382 13.944 12.278 13.884 12.176 13.826 12.076 13.769 11.977 13.714 11.88 13.66 11.784 13.608 11.69 13.558 11.598 13.509 11.506 13.462 11.417 13.416 11.329 13.372 11.243 13.329 11.158 13.288 11.074 13.249 10.993 13.211 10.913 13.175 10.834 13.141 10.757 13.107 10.681 13.076 10.607 13.046 10.535 13.018 10.464 12.991 10.395 12.966 10.327 12.943 10.261 12.921 10.197 12.901 10.134 12.882 10.072" tool=coal13 ink=coal
+path "M14.409 15.033 14.284 14.823 14.164 14.616 14.047 14.413 13.935 14.212 13.827 14.016 13.722 13.823 13.622 13.633 13.527 13.447 13.435 13.264 13.347 13.085 13.264 12.909 13.185 12.737 13.11 12.568 13.039 12.403 12.973 12.241 12.911 12.083 12.852 11.928 12.799 11.777 12.749 11.63 12.704 11.486 12.662 11.345 12.626 11.208 12.593 11.074 12.564 10.945 12.54 10.818 12.52 10.695 12.505 10.576 12.494 10.46" tool=coal13 ink=coal
+path "M13.398 15.331 13.303 15.137 13.211 14.945 13.123 14.755 13.039 14.568 12.958 14.384 12.882 14.202 12.808 14.023 12.739 13.847 12.673 13.673 12.611 13.502 12.552 13.334 12.497 13.168 12.446 13.005 12.399 12.844 12.356 12.687 12.316 12.531 12.28 12.379 12.247 12.229 12.219 12.082 12.194 11.937 12.173 11.795 12.156 11.656 12.143 11.519 12.133 11.385 12.127 11.253 12.125 11.125 12.127 10.998 12.133 10.875" tool=coal13 ink=coal
+path "M12.429 15.396 12.367 15.227 12.308 15.059 12.252 14.894 12.199 14.73 12.149 14.568 12.101 14.408 12.057 14.249 12.015 14.092 11.977 13.937 11.941 13.783 11.908 13.632 11.878 13.482 11.851 13.334 11.827 13.187 11.806 13.042 11.788 12.899 11.773 12.758 11.76 12.618 11.751 12.481 11.744 12.345 11.741 12.21 11.74 12.077 11.743 11.947 11.748 11.817 11.757 11.69 11.768 11.564 11.782 11.44 11.799 11.318" tool=coal13 ink=coal
+path "M13.582 20.187 13.39 19.827 13.207 19.472 13.032 19.121 12.865 18.774 12.707 18.432 12.558 18.094 12.417 17.761 12.284 17.432 12.16 17.108 12.045 16.788 11.939 16.472 11.841 16.161 11.752 15.855 11.672 15.553 11.601 15.255 11.539 14.962 11.485 14.673 11.441 14.389 11.405 14.109 11.379 13.833 11.361 13.562 11.353 13.296 11.354 13.033 11.363 12.776 11.382 12.522 11.41 12.273 11.448 12.029 11.494 11.788" tool=coal13 ink=coal
+path "M12.358 19.973 12.224 19.66 12.097 19.349 11.976 19.042 11.862 18.737 11.755 18.435 11.654 18.136 11.561 17.84 11.474 17.547 11.394 17.257 11.321 16.97 11.255 16.685 11.196 16.404 11.144 16.125 11.099 15.849 11.061 15.576 11.03 15.306 11.006 15.039 10.989 14.774 10.979 14.513 10.977 14.254 10.981 13.998 10.993 13.745 11.012 13.495 11.038 13.248 11.072 13.003 11.113 12.761 11.161 12.522 11.216 12.286" tool=coal13 ink=coal
+path "M11.096 18.823 11.036 18.591 10.981 18.359 10.929 18.13 10.882 17.901 10.838 17.674 10.798 17.448 10.763 17.224 10.731 17.001 10.704 16.779 10.68 16.558 10.661 16.339 10.646 16.121 10.634 15.905 10.627 15.689 10.624 15.475 10.625 15.263 10.631 15.051 10.64 14.841 10.654 14.632 10.671 14.425 10.693 14.218 10.719 14.013 10.75 13.81 10.784 13.607 10.823 13.406 10.866 13.206 10.913 13.008 10.964 12.81" tool=coal13 ink=coal
+path "M10.607 19.476 10.562 19.246 10.52 19.016 10.482 18.787 10.447 18.559 10.416 18.332 10.389 18.106 10.365 17.881 10.345 17.657 10.329 17.434 10.316 17.211 10.307 16.99 10.302 16.769 10.301 16.549 10.304 16.331 10.31 16.113 10.32 15.896 10.333 15.68 10.351 15.464 10.372 15.25 10.398 15.036 10.427 14.824 10.459 14.612 10.496 14.401 10.537 14.191 10.581 13.982 10.63 13.774 10.682 13.566 10.738 13.36" tool=coal13 ink=coal
+path "M11.47 24.679 11.312 24.273 11.163 23.869 11.023 23.466 10.891 23.064 10.768 22.665 10.655 22.267 10.55 21.871 10.454 21.477 10.368 21.084 10.291 20.693 10.222 20.304 10.164 19.916 10.114 19.53 10.075 19.145 10.044 18.763 10.023 18.382 10.012 18.002 10.01 17.624 10.018 17.248 10.036 16.873 10.064 16.5 10.101 16.129 10.148 15.759 10.206 15.391 10.273 15.024 10.35 14.659 10.437 14.295 10.535 13.933" tool=coal13 ink=coal
+path "M10.351 23.523 10.27 23.193 10.195 22.864 10.125 22.536 10.062 22.208 10.004 21.881 9.952 21.555 9.906 21.229 9.866 20.904 9.831 20.579 9.803 20.255 9.781 19.932 9.765 19.609 9.755 19.287 9.751 18.966 9.753 18.645 9.761 18.325 9.776 18.005 9.797 17.686 9.824 17.368 9.857 17.05 9.897 16.733 9.943 16.416 9.995 16.1 10.054 15.784 10.119 15.469 10.191 15.155 10.269 14.841 10.353 14.527" tool=coal13 ink=coal
+path "M10.332 25.742 10.228 25.36 10.131 24.978 10.041 24.596 9.958 24.215 9.882 23.834 9.813 23.453 9.752 23.073 9.697 22.693 9.65 22.313 9.611 21.933 9.578 21.554 9.553 21.175 9.535 20.796 9.525 20.417 9.522 20.039 9.527 19.661 9.54 19.283 9.56 18.905 9.588 18.528 9.623 18.151 9.667 17.774 9.718 17.397 9.777 17.02 9.844 16.644 9.918 16.268 10.001 15.892 10.092 15.516 10.191 15.141" tool=coal13 ink=coal
+path "M9.371 22.723 9.356 22.476 9.343 22.229 9.333 21.981 9.326 21.734 9.322 21.487 9.321 21.239 9.323 20.992 9.328 20.744 9.335 20.496 9.346 20.248 9.359 20 9.375 19.752 9.395 19.504 9.417 19.256 9.442 19.008 9.47 18.759 9.501 18.511 9.535 18.262 9.573 18.014 9.613 17.765 9.656 17.516 9.702 17.267 9.752 17.018 9.804 16.768 9.86 16.519 9.918 16.27 9.98 16.02 10.045 15.77" tool=coal13 ink=coal
+path "M9.491 26.503 9.433 26.149 9.381 25.795 9.334 25.441 9.291 25.086 9.254 24.73 9.223 24.374 9.196 24.018 9.175 23.661 9.159 23.303 9.149 22.945 9.144 22.586 9.144 22.227 9.15 21.868 9.161 21.508 9.178 21.147 9.2 20.786 9.228 20.425 9.262 20.063 9.301 19.7 9.346 19.337 9.396 18.973 9.453 18.609 9.515 18.245 9.582 17.88 9.656 17.514 9.736 17.148 9.821 16.781 9.912 16.414" tool=coal13 ink=coal
+path "M59 76 Q39 69 19 53 Q4 45 8 56 Q17 73 58 80" tool=coalquill ink=coal F=[0:0.764 0.167:0.529 0.333:0.426 0.5:0.764 0.667:0.41 0.833:0.529 1:0.664]
+path "M58 76.5 Q29 64 14 51" tool=coal15 ink=coal
+refill coal18 coal dwell=.5
+path "M58 76.96 Q29 65.12 13.28 51.74" tool=coal18 ink=coal
+refill coal22 coal dwell=.5
+path "M58 77.42 Q29 66.24 12.56 52.48" tool=coal22 ink=coal
+refill coal25 coal dwell=.5
+path "M58 77.88 Q29 67.36 11.84 53.22" tool=coal25 ink=coal
+path "M58 78.34 Q29 68.48 11.12 53.96" tool=coal28 ink=coal
+refill coal32 coal dwell=.5
+path "M58 78.8 Q29 69.6 10.4 54.7" tool=coal32 ink=coal
+refill coal35 coal dwell=.5
+path "M58 79.26 Q29 70.72 9.68 55.44" tool=coal35 ink=coal
+refill coal38 coal dwell=.5
+path "M58 79.72 Q29 71.84 8.96 56.18" tool=coal38 ink=coal
+path "M45 70.4 44 74 42.8 75.9" tool=coal18 ink=coal
+path "M43.14 69.525 42.14 73.125 40.94 75.025" tool=coal18 ink=coal
+path "M41.28 68.649 40.28 72.249 39.08 74.149" tool=coal18 ink=coal
+path "M39.42 67.774 38.42 71.374 37.22 73.274" tool=coal18 ink=coal
+path "M37.56 66.899 36.56 70.499 35.36 72.399" tool=coal18 ink=coal
+path "M35.7 66.024 34.7 69.624 33.5 71.524" tool=coal18 ink=coal
+path "M33.84 65.148 32.84 68.748 31.64 70.648" tool=coal18 ink=coal
+path "M31.98 64.273 30.98 67.873 29.78 69.773" tool=coal18 ink=coal
+path "M30.12 63.398 29.12 66.998 27.92 68.898" tool=coal18 ink=coal
+path "M28.26 62.522 27.26 66.122 26.06 68.022" tool=coal18 ink=coal
+path "M26.4 61.647 25.4 65.247 24.2 67.147" tool=coal18 ink=coal
+path "M24.54 60.772 23.54 64.372 22.34 66.272" tool=coal18 ink=coal
+path "M22.68 59.896 21.68 63.496 20.48 65.396" tool=coal18 ink=coal
+path "M20.82 59.021 19.82 62.621 18.62 64.521" tool=coal18 ink=coal
+path "M18.96 58.146 17.96 61.746 16.76 63.646" tool=coal18 ink=coal
+path "M17.1 57.271 16.1 60.871 14.9 62.771" tool=coal18 ink=coal
+path "M15.24 56.395 14.24 59.995 13.04 61.895" tool=coal18 ink=coal
+path "M13.38 55.52 12.38 59.12 11.18 61.02" tool=coal18 ink=coal
+
+# Eaves and ears.
+path "M73 47 Q76 37 69 28 C58 13 69 8 72 17" tool=coalquill ink=coal F=[0:0.795 0.25:0.732 0.5:0.399 0.75:0.456 1:1.095]
+path "M69 29 Q57 21 67 11" tool=coalquill ink=coal F=[0:0.507 0.5:0.353 1:0.125]
+path "M72 20 Q76 14 70 11" tool=coalquill ink=coal F=[0:0.018 0.5:0.59 1:0.08]
+refill coal19 coal dwell=.5
+path "M70 29 67.5 26" tool=coal19 ink=coal
+path "M70.66 30.25 68.16 27.25" tool=coal19 ink=coal
+path "M71.32 31.5 68.82 28.5" tool=coal19 ink=coal
+path "M71.98 32.75 69.48 29.75" tool=coal19 ink=coal
+path "M72.64 34 70.14 31" tool=coal19 ink=coal
+path "M73.3 35.25 70.8 32.25" tool=coal19 ink=coal
+path "M73.96 36.5 71.46 33.5" tool=coal19 ink=coal
+path "M74.62 37.75 72.12 34.75" tool=coal19 ink=coal
+refill coal80 coal dwell=.5
+path "M65 51 65 36" tool=coal80 ink=coal
+path "M64 51 64 36" tool=coal80 ink=coal
+path "M63 51 63 36" tool=coal80 ink=coal
+path "M62 51 62 36" tool=coal80 ink=coal
+refill coal180 coal dwell=.5
+path "M66 36 61 36" tool=coal180 ink=coal
+refill coal55 coal dwell=.5
+path "M66 34.4 61 34.4" tool=coal55 ink=coal
+path "M63.6 34 63.6 27" tool=coal55 ink=coal
+refill blood148 blood dwell=.5
+path "M63.579 28 63.622 28" tool=blood148 ink=blood speed=14
+
+# Three tibiae. The back pair take the load.
+path "M60 83 33 73" tool=coalquill ink=coal F=[0:1.416 0.333:1.35 0.667:0.748 1:0.795]
+path "M33 73 15 85" tool=coalquill ink=coal F=[0:0.808 0.25:1.131 0.5:0.966 0.75:0.758 1:0.912]
+path "M15 85 12 100" tool=coalquill ink=coal F=[0:0.884 0.333:0.542 0.667:0.57 1:0.451]
+refill coal290 coal dwell=.5
+path "M32.979 73 33.022 73" tool=coal290 ink=coal speed=14
+refill coal51 coal dwell=.5
+path "M30.5 73 A2.5 2.5 0 1 1 35.5 73 A2.5 2.5 0 1 1 30.5 73" tool=coal51 ink=coal
+refill coal275 coal dwell=.5
+path "M14.979 85 15.022 85" tool=coal275 ink=coal speed=14
+path "M12.91 85 A2.09 2.09 0 1 1 17.09 85 A2.09 2.09 0 1 1 12.91 85" tool=coal32 ink=coal
+path "M46.656 78.058 43.856 80.148" tool=coal22 ink=coal
+path "M45.174 77.509 44.117 74.895" tool=coal22 ink=coal
+path "M39.99 75.589 39.501 71.437" tool=coal15 ink=coal
+path "M55.671 81.397 55.173 77.27" tool=coal22 ink=coal
+path "M43.133 76.753 42.385 73.3" tool=coal15 ink=coal
+refill coal33 coal dwell=.5
+path "M34.913 73.709 32.56 74.593" tool=coal33 ink=coal
+path "M49.328 79.047 46.539 81.108" tool=coal22 ink=coal
+path "M55.707 81.41 54.64 78.822" tool=coal22 ink=coal
+path "M40.499 75.777 39.947 71.797" tool=coal15 ink=coal
+path "M40.231 75.678 37.27 78.204" tool=coal33 ink=coal
+path "M54.663 81.023 51.574 83.894" tool=coal22 ink=coal
+path "M44.323 77.194 43.18 74.809" tool=coal22 ink=coal
+path "M58.4 81.3 31.7 71.85" tool=coal26 ink=coal
+path "M29.91 75.06 27.004 74.126" tool=coal33 ink=coal
+path "M16.899 83.734 13.557 82.147" tool=coal22 ink=coal
+path "M27.158 76.894 24.501 76.333" tool=coal15 ink=coal
+path "M17.429 83.381 17.739 87.271" tool=coal15 ink=coal
+path "M16.643 83.905 14.157 83.601" tool=coal22 ink=coal
+path "M18.151 82.899 14.888 81.43" tool=coal22 ink=coal
+path "M30.251 74.833 26.836 73.136" tool=coal33 ink=coal
+path "M30.545 74.637 27.472 73.452" tool=coal33 ink=coal
+path "M26.483 77.345 26.745 81.163" tool=coal22 ink=coal
+path "M25.76 77.826 26.147 81.831" tool=coal15 ink=coal
+path "M23.361 79.426 23.287 82.739" tool=coal15 ink=coal
+path "M27.319 76.788 27.219 80.064" tool=coal15 ink=coal
+path "M31.4 71.3 13.7 83.85" tool=coal26 ink=coal
+path "M12.61 96.948 10.548 98.473" tool=coal15 ink=coal
+path "M12.757 96.215 10.322 97.666" tool=coal33 ink=coal
+path "M12.686 96.571 8.458 97.663" tool=coal22 ink=coal
+path "M12.879 95.605 10.532 97.073" tool=coal22 ink=coal
+path "M13.432 92.84 11.241 94.339" tool=coal15 ink=coal
+path "M12.429 97.855 15.691 100.445" tool=coal15 ink=coal
+path "M13.657 91.717 15.921 94.107" tool=coal15 ink=coal
+path "M13.814 90.928 10.766 92.255" tool=coal15 ink=coal
+path "M13.906 90.471 16.1 92.847" tool=coal22 ink=coal
+path "M12.109 99.454 14.965 101.963" tool=coal33 ink=coal
+path "M14.061 89.697 15.914 92.005" tool=coal15 ink=coal
+path "M13.183 94.083 16.634 96.711" tool=coal22 ink=coal
+path "M13.4 83.3 10.7 98.85" tool=coal26 ink=coal
+path "M12 100 Q9.3 102.3 10.4 104.5" tool=coalquill ink=coal F=[0:0.394 0.5:0.57 1:0.018]
+path "M12 100 Q14.7 102.3 13.6 104.5" tool=coalquill ink=coal F=[0:0.394 0.5:0.57 1:0.018]
+path "M62 88 37 90" tool=coalquill ink=coal F=[0:1.416 0.333:1.35 0.667:0.748 1:0.795]
+path "M37 90 28 107" tool=coalquill ink=coal F=[0:0.808 0.25:1.131 0.5:0.966 0.75:0.758 1:0.912]
+path "M28 107 30 118" tool=coalquill ink=coal F=[0:0.884 0.333:0.542 0.667:0.57 1:0.451]
+path "M36.979 90 37.022 90" tool=coal290 ink=coal speed=14
+path "M34.5 90 A2.5 2.5 0 1 1 39.5 90 A2.5 2.5 0 1 1 34.5 90" tool=coal51 ink=coal
+path "M27.979 107 28.022 107" tool=coal275 ink=coal speed=14
+path "M25.91 107 A2.09 2.09 0 1 1 30.09 107 A2.09 2.09 0 1 1 25.91 107" tool=coal32 ink=coal
+path "M51.288 88.857 49.166 86.154" tool=coal22 ink=coal
+path "M45.53 89.318 43.473 87.428" tool=coal33 ink=coal
+path "M50.149 88.948 48.006 85.994" tool=coal15 ink=coal
+path "M38.407 89.887 36.72 92.62" tool=coal22 ink=coal
+path "M44.469 89.402 42.757 91.82" tool=coal33 ink=coal
+path "M50.209 88.943 48.54 91.908" tool=coal22 ink=coal
+path "M46.27 89.258 44.61 92.333" tool=coal22 ink=coal
+path "M58.631 88.27 57.04 92.215" tool=coal15 ink=coal
+path "M53.128 88.71 51.386 90.761" tool=coal15 ink=coal
+path "M56.897 88.408 54.745 85.335" tool=coal22 ink=coal
+path "M55.556 88.516 53.369 84.997" tool=coal33 ink=coal
+path "M46.017 89.279 43.914 86.817" tool=coal33 ink=coal
+path "M60.4 86.3 35.7 88.85" tool=coal26 ink=coal
+path "M28.774 105.539 31.16 108.952" tool=coal33 ink=coal
+path "M32.034 99.38 32.872 101.974" tool=coal22 ink=coal
+path "M34.038 95.595 31.27 96.28" tool=coal33 ink=coal
+path "M36.299 91.323 37.235 93.969" tool=coal22 ink=coal
+path "M33.717 96.201 30.348 96.567" tool=coal15 ink=coal
+path "M30.315 102.627 27.332 103.197" tool=coal15 ink=coal
+path "M32.008 99.429 29.071 100.024" tool=coal33 ink=coal
+path "M31.061 101.218 32.5 104.13" tool=coal22 ink=coal
+path "M31.377 100.622 33.415 103.851" tool=coal22 ink=coal
+path "M32.76 98.008 29.653 98.513" tool=coal33 ink=coal
+path "M28.403 106.238 29.618 109.032" tool=coal15 ink=coal
+path "M32.719 98.086 34.097 100.965" tool=coal22 ink=coal
+path "M35.4 88.3 26.7 105.85" tool=coal26 ink=coal
+path "M28.534 109.938 31.094 111.404" tool=coal15 ink=coal
+path "M28.87 111.787 31.402 113.258" tool=coal22 ink=coal
+path "M28.503 109.765 32.161 111.031" tool=coal15 ink=coal
+path "M29.893 117.411 27.262 119.821" tool=coal15 ink=coal
+path "M29.03 112.667 33.24 113.833" tool=coal33 ink=coal
+path "M28.143 107.787 26.288 110.056" tool=coal33 ink=coal
+path "M29.322 114.271 31.293 115.844" tool=coal15 ink=coal
+path "M29.764 116.703 27.21 119.098" tool=coal33 ink=coal
+path "M29.169 113.427 26.295 115.881" tool=coal22 ink=coal
+path "M29.437 114.901 31.645 116.43" tool=coal22 ink=coal
+path "M29.075 112.913 32.734 114.179" tool=coal15 ink=coal
+path "M28.2 108.102 31.954 109.351" tool=coal15 ink=coal
+path "M26.4 105.3 28.7 116.85" tool=coal26 ink=coal
+path "M30 118 Q27.3 120.3 28.4 122.5" tool=coalquill ink=coal F=[0:0.394 0.5:0.57 1:0.018]
+path "M30 118 Q32.7 120.3 31.6 122.5" tool=coalquill ink=coal F=[0:0.394 0.5:0.57 1:0.018]
+path "M67 92 53 100" tool=coalquill ink=coal F=[0:1.416 0.333:1.35 0.667:0.748 1:0.795]
+path "M53 100 52 120" tool=coalquill ink=coal F=[0:0.808 0.25:1.131 0.5:0.966 0.75:0.758 1:0.912]
+path "M52 120 56 128" tool=coalquill ink=coal F=[0:0.884 0.333:0.542 0.667:0.57 1:0.451]
+path "M52.979 100 53.022 100" tool=coal290 ink=coal speed=14
+path "M50.5 100 A2.5 2.5 0 1 1 55.5 100 A2.5 2.5 0 1 1 50.5 100" tool=coal51 ink=coal
+path "M51.979 120 52.022 120" tool=coal275 ink=coal speed=14
+path "M49.91 120 A2.09 2.09 0 1 1 54.09 120 A2.09 2.09 0 1 1 49.91 120" tool=coal32 ink=coal
+path "M64.043 93.69 60.689 91.65" tool=coal33 ink=coal
+path "M57.265 97.563 54.59 96.711" tool=coal33 ink=coal
+path "M64.298 93.544 63.656 96.249" tool=coal15 ink=coal
+path "M63.336 94.094 60.829 93.536" tool=coal22 ink=coal
+path "M55.55 98.543 52.093 96.324" tool=coal33 ink=coal
+path "M65.904 92.627 65.185 95.198" tool=coal22 ink=coal
+path "M56.759 97.852 53.853 96.597" tool=coal15 ink=coal
+path "M53.663 99.621 50.398 97.736" tool=coal22 ink=coal
+path "M57.17 97.617 56.583 100.418" tool=coal22 ink=coal
+path "M57.39 97.491 54.35 96" tool=coal22 ink=coal
+path "M61.236 95.294 58.743 94.76" tool=coal15 ink=coal
+path "M65.782 92.696 65.754 96.477" tool=coal22 ink=coal
+path "M65.4 90.3 51.7 98.85" tool=coal26 ink=coal
+path "M52.515 109.692 49.253 111.431" tool=coal33 ink=coal
+path "M52.655 106.904 49.456 108.646" tool=coal33 ink=coal
+path "M52.398 112.044 55.325 114.092" tool=coal33 ink=coal
+path "M52.371 112.582 50.607 114.396" tool=coal33 ink=coal
+path "M52.251 114.986 54.966 117.024" tool=coal15 ink=coal
+path "M52.095 118.106 53.638 120.086" tool=coal33 ink=coal
+path "M52.546 109.084 50.027 110.861" tool=coal15 ink=coal
+path "M52.745 105.105 49.569 106.848" tool=coal15 ink=coal
+path "M52.422 111.55 55.964 113.63" tool=coal33 ink=coal
+path "M52.251 114.976 53.966 116.964" tool=coal33 ink=coal
+path "M52.74 105.2 55.492 107.24" tool=coal33 ink=coal
+path "M52.711 105.772 54.967 107.787" tool=coal33 ink=coal
+path "M51.4 98.3 50.7 118.85" tool=coal26 ink=coal
+path "M54.14 124.279 52.236 127.355" tool=coal33 ink=coal
+path "M53.044 122.088 50.499 125.486" tool=coal33 ink=coal
+path "M54.957 125.914 52.556 129.239" tool=coal15 ink=coal
+path "M54.29 124.58 57.136 125.282" tool=coal33 ink=coal
+path "M54.464 124.927 58.034 125.266" tool=coal22 ink=coal
+path "M52.445 120.891 55.085 121.695" tool=coal22 ink=coal
+path "M55.05 126.099 53.687 128.905" tool=coal22 ink=coal
+path "M55.263 126.527 58.621 126.972" tool=coal15 ink=coal
+path "M54.688 125.377 58.096 125.797" tool=coal33 ink=coal
+path "M54.938 125.875 52.797 129.07" tool=coal22 ink=coal
+path "M55.25 126.5 54.13 129.184" tool=coal22 ink=coal
+path "M53.449 122.898 55.951 123.771" tool=coal15 ink=coal
+path "M50.4 118.3 54.7 126.85" tool=coal26 ink=coal
+path "M56 128 Q53.3 130.3 54.4 132.5" tool=coalquill ink=coal F=[0:0.394 0.5:0.57 1:0.018]
+path "M56 128 Q58.7 130.3 57.6 132.5" tool=coalquill ink=coal F=[0:0.394 0.5:0.57 1:0.018]
+
+# Glass wing, folded fan spars, hooked leading edges.
+path "M91.655 59.535 92.914 56.76 94.217 53.95 95.563 51.116 96.949 48.271 98.374 45.427 99.834 42.595 101.329 39.788 102.856 37.017 104.412 34.296 105.997 31.636 107.607 29.049 109.241 26.548 110.897 24.144 112.573 21.849 114.267 19.677 115.976 17.638 117.698 15.745 119.432 14.009 121.175 12.444 122.926 11.062 124.682 9.873 126.442 8.891 128.202 8.128 129.962 7.595 131.719 7.305 133.47 7.27 135.215 7.502 136.951 8.013" tool=pearl183 ink=pearl
+path "M91.834 60.522 93.312 57.724 94.832 54.889 96.39 52.03 97.982 49.16 99.604 46.292 101.252 43.438 102.921 40.61 104.609 37.822 106.311 35.084 108.024 32.41 109.744 29.812 111.468 27.301 113.192 24.888 114.913 22.587 116.629 20.408 118.337 18.363 120.034 16.462 121.717 14.717 123.384 13.139 125.033 11.738 126.662 10.526 128.268 9.512 129.85 8.707 131.406 8.122 132.935 7.767 134.434 7.651 135.902 7.785 137.337 8.179" tool=pearl183 ink=pearl
+path "M92.011 61.512 93.702 58.694 95.434 55.839 97.2 52.96 98.993 50.07 100.809 47.182 102.64 44.309 104.481 41.465 106.327 38.661 108.172 35.91 110.011 33.225 111.838 30.616 113.65 28.097 115.442 25.678 117.209 23.37 118.948 21.184 120.655 19.132 122.326 17.223 123.96 15.466 125.553 13.873 127.103 12.452 128.607 11.213 130.063 10.164 131.471 9.315 132.827 8.673 134.131 8.248 135.382 8.047 136.578 8.079 137.718 8.352" tool=pearl183 ink=pearl
+path "M92.183 62.507 94.079 59.679 96.013 56.813 97.977 53.922 99.964 51.02 101.965 48.121 103.972 45.237 105.979 42.383 107.976 39.57 109.958 36.811 111.918 34.118 113.85 31.504 115.747 28.979 117.604 26.554 119.416 24.241 121.178 22.049 122.885 19.988 124.534 18.068 126.122 16.297 127.645 14.685 129.1 13.239 130.485 11.967 131.798 10.877 133.038 9.975 134.202 9.27 135.29 8.767 136.301 8.472 137.234 8.393 138.088 8.535" tool=pearl183 ink=pearl
+path "M92.348 63.51 94.434 60.685 96.558 57.821 98.708 54.931 100.876 52.03 103.051 49.13 105.223 46.247 107.384 43.392 109.525 40.579 111.636 37.82 113.711 35.127 115.741 32.512 117.72 29.985 119.639 27.558 121.495 25.24 123.28 23.041 124.989 20.97 126.619 19.036 128.165 17.247 129.623 15.609 130.991 14.131 132.265 12.818 133.445 11.677 134.526 10.714 135.51 9.933 136.394 9.34 137.177 8.94 137.86 8.736 138.441 8.734" tool=pearl183 ink=pearl
+path "M92.503 64.521 94.764 61.717 97.06 58.871 99.38 55.999 101.713 53.114 104.046 50.23 106.37 47.36 108.673 44.518 110.945 41.716 113.177 38.967 115.358 36.282 117.48 33.672 119.534 31.149 121.514 28.723 123.411 26.402 125.219 24.196 126.933 22.113 128.548 20.161 130.057 18.347 131.458 16.677 132.748 15.158 133.922 13.794 134.979 12.591 135.916 11.552 136.733 10.682 137.428 9.984 138 9.461 138.449 9.117 138.774 8.954" tool=pearl183 ink=pearl
+path "M92.648 65.544 95.062 62.78 97.511 59.973 99.982 57.137 102.461 54.287 104.936 51.436 107.395 48.596 109.825 45.781 112.215 43.004 114.555 40.276 116.832 37.609 119.038 35.013 121.163 32.499 123.198 30.077 125.135 27.755 126.968 25.542 128.689 23.445 130.292 21.47 131.772 19.625 133.125 17.914 134.346 16.343 135.432 14.916 136.381 13.636 137.189 12.506 137.856 11.53 138.38 10.709 138.759 10.046 138.994 9.542 139.083 9.198" tool=pearl183 ink=pearl
+path "M92.78 66.578 95.326 63.877 97.906 61.131 100.505 58.354 103.111 55.558 105.708 52.759 108.284 49.967 110.825 47.196 113.318 44.459 115.752 41.765 118.115 39.127 120.396 36.554 122.585 34.056 124.671 31.643 126.647 29.322 128.504 27.1 130.234 24.986 131.831 22.984 133.29 21.1 134.603 19.339 135.768 17.704 136.78 16.2 137.636 14.828 138.333 13.59 138.868 12.49 139.241 11.526 139.448 10.702 139.49 10.016 139.366 9.469" tool=pearl183 ink=pearl
+path "M92.9 67.625 95.553 65.011 98.24 62.349 100.947 59.652 103.656 56.934 106.355 54.207 109.029 51.482 111.663 48.773 114.244 46.091 116.759 43.445 119.196 40.848 121.542 38.307 123.787 35.833 125.921 33.432 127.933 31.114 129.814 28.884 131.557 26.75 133.154 24.715 134.598 22.784 135.883 20.962 137.004 19.252 137.956 17.656 138.736 16.175 139.339 14.812 139.762 13.567 140.004 12.44 140.062 11.432 139.935 10.541 139.62 9.768" tool=pearl183 ink=pearl
+path "M93.007 68.686 95.743 66.182 98.514 63.628 101.304 61.035 104.096 58.416 106.875 55.782 109.627 53.145 112.336 50.515 114.989 47.904 117.571 45.321 120.069 42.776 122.472 40.277 124.766 37.832 126.942 35.45 128.988 33.137 130.894 30.899 132.653 28.74 134.255 26.667 135.693 24.682 136.959 22.789 138.049 20.99 138.957 19.287 139.676 17.682 140.204 16.174 140.536 14.765 140.669 13.453 140.6 12.238 140.326 11.12 139.845 10.096" tool=pearl183 ink=pearl
+path "M93.101 69.759 95.897 67.39 98.728 64.967 101.578 62.5 104.431 60.002 107.27 57.482 110.081 54.951 112.848 52.419 115.556 49.894 118.191 47.388 120.74 44.906 123.189 42.458 125.526 40.052 127.739 37.692 129.817 35.386 131.749 33.138 133.526 30.954 135.139 28.836 136.578 26.789 137.837 24.815 138.908 22.915 139.785 21.091 140.461 19.344 140.932 17.674 141.192 16.08 141.237 14.562 141.063 13.119 140.666 11.75 140.042 10.452" tool=pearl183 ink=pearl
+path "M93.183 70.844 96.016 68.632 98.886 66.362 101.775 64.043 104.668 61.686 107.548 59.3 110.399 56.893 113.207 54.474 115.956 52.052 118.631 49.634 121.219 47.228 123.706 44.84 126.079 42.477 128.325 40.145 130.433 37.848 132.391 35.59 134.19 33.377 135.818 31.21 137.266 29.093 138.527 27.028 139.591 25.016 140.451 23.057 141.099 21.153 141.53 19.303 141.737 17.507 141.714 15.763 141.456 14.071 140.957 12.429 140.212 10.835" tool=pearl183 ink=pearl
+path "M93.254 71.94 96.104 69.905 98.993 67.808 101.902 65.656 104.816 63.459 107.719 61.224 110.595 58.957 113.429 56.667 116.205 54.36 118.909 52.043 121.527 49.722 124.043 47.402 126.446 45.089 128.722 42.787 130.858 40.501 132.842 38.234 134.664 35.989 136.313 33.769 137.777 31.575 139.048 29.41 140.115 27.275 140.971 25.169 141.606 23.094 142.012 21.049 142.182 19.033 142.109 17.046 141.785 15.086 141.204 13.152 140.358 11.242" tool=pearl183 ink=pearl
+path "M93.316 73.045 96.166 71.204 99.056 69.297 101.969 67.329 104.889 65.307 107.801 63.237 110.688 61.125 113.535 58.976 116.327 56.796 119.05 54.59 121.688 52.362 124.228 50.117 126.655 47.859 128.957 45.591 131.119 43.317 133.131 41.04 134.979 38.761 136.651 36.483 138.137 34.208 139.425 31.936 140.505 29.668 141.367 27.406 142 25.148 142.395 22.894 142.542 20.645 142.434 18.399 142.06 16.155 141.413 13.912 140.484 11.669" tool=pearl183 ink=pearl
+path "M93.371 74.157 96.208 72.524 99.086 70.82 101.99 69.048 104.903 67.214 107.811 65.322 110.698 63.375 113.549 61.377 116.348 59.333 119.082 57.245 121.734 55.117 124.291 52.952 126.74 50.753 129.065 48.522 131.253 46.262 133.292 43.973 135.167 41.659 136.867 39.321 138.379 36.959 139.69 34.574 140.789 32.168 141.665 29.739 142.305 27.289 142.699 24.817 142.836 22.323 142.704 19.806 142.293 17.266 141.593 14.702 140.593 12.113" tool=pearl183 ink=pearl
+path "M93.42 75.274 96.235 73.858 99.092 72.366 101.978 70.8 104.877 69.162 107.773 67.455 110.653 65.681 113.5 63.841 116.3 61.939 119.039 59.975 121.701 57.951 124.273 55.87 126.739 53.733 129.085 51.54 131.299 49.294 133.364 46.995 135.268 44.645 136.998 42.243 138.538 39.792 139.877 37.291 141.001 34.74 141.896 32.14 142.55 29.492 142.95 26.794 143.083 24.048 142.936 21.252 142.497 18.407 141.753 15.512 140.692 12.567" tool=pearl183 ink=pearl
+path "M93.467 76.394 96.254 75.2 99.087 73.924 101.95 72.568 104.829 71.131 107.71 69.613 110.578 68.015 113.419 66.337 116.217 64.58 118.958 62.743 121.628 60.826 124.211 58.831 126.694 56.756 129.062 54.603 131.299 52.372 133.392 50.062 135.325 47.674 137.085 45.209 138.656 42.666 140.025 40.046 141.175 37.349 142.093 34.575 142.764 31.725 143.173 28.798 143.307 25.795 143.149 22.717 142.686 19.562 141.903 16.332 140.785 13.027" tool=pearl183 ink=pearl
+path "M119.001 58.865 120.761 57.511 122.484 56.134 124.165 54.737 125.8 53.32 127.385 51.882 128.915 50.426 130.388 48.95 131.799 47.456 133.144 45.944 134.419 44.415 135.621 42.868 136.745 41.304 137.789 39.722 138.748 38.125 139.619 36.511 140.398 34.88 141.081 33.233 141.666 31.57 142.147 29.891 142.523 28.195 142.79 26.484 142.944 24.756 142.981 23.011 142.899 21.251 142.693 19.473 142.361 17.679 141.9 15.868 141.305 14.04" tool=pale70 ink=pale
+path "M117.753 46.095 119.422 44.429 121.051 42.78 122.635 41.151 124.173 39.542 125.66 37.958 127.093 36.398 128.469 34.867 129.786 33.364 131.04 31.892 132.229 30.452 133.351 29.045 134.402 27.673 135.382 26.336 136.287 25.036 137.116 23.773 137.867 22.547 138.538 21.36 139.127 20.212 139.634 19.103 140.056 18.032 140.393 17.001 140.643 16.01 140.805 15.057 140.878 14.144 140.862 13.269 140.754 12.433 140.554 11.635 140.262 10.874" tool=pale70 ink=pale
+path "M118.844 52.059 120.578 50.53 122.271 49.002 123.919 47.474 125.518 45.95 127.063 44.43 128.552 42.916 129.981 41.408 131.347 39.908 132.646 38.417 133.875 36.935 135.03 35.464 136.11 34.004 137.11 32.556 138.029 31.12 138.862 29.696 139.608 28.286 140.265 26.888 140.829 25.504 141.298 24.133 141.67 22.775 141.942 21.431 142.113 20.099 142.18 18.78 142.142 17.474 141.995 16.179 141.739 14.897 141.371 13.625 140.89 12.365" tool=pale70 ink=pale
+path "M119.016 57.699 120.774 56.314 122.494 54.911 124.17 53.491 125.8 52.055 127.379 50.603 128.904 49.136 130.37 47.655 131.773 46.16 133.11 44.651 134.378 43.13 135.571 41.596 136.687 40.05 137.723 38.492 138.674 36.922 139.537 35.341 140.309 33.748 140.986 32.145 141.565 30.53 142.043 28.904 142.416 27.266 142.68 25.618 142.834 23.958 142.874 22.287 142.795 20.604 142.597 18.91 142.274 17.204 141.825 15.485 141.246 13.754" tool=pale70 ink=pale
+path "M118.266 48.036 119.964 46.412 121.619 44.8 123.23 43.202 124.792 41.619 126.302 40.054 127.757 38.509 129.153 36.984 130.487 35.482 131.757 34.003 132.958 32.55 134.09 31.123 135.149 29.723 136.132 28.35 137.038 27.007 137.864 25.693 138.608 24.408 139.267 23.154 139.841 21.93 140.328 20.737 140.725 19.575 141.031 18.443 141.245 17.342 141.364 16.271 141.389 15.231 141.317 14.22 141.148 13.239 140.879 12.287 140.51 11.363" tool=pale70 ink=pale
+path "M91 61 C103 34 122 -1 139 9" tool=coalquill ink=coal F=[0:1.019 0.25:0.732 0.5:0.664 0.75:0.993 1:0.939]
+path "M92 77 C119 66 156 43 139 9" tool=coalquill ink=coal F=[0:0.855 0.25:0.451 0.5:0.699 0.75:0.485 1:0.993]
+path "M92.154 60.014 93.71 57.106 95.31 54.163 96.949 51.198 98.622 48.225 100.325 45.258 102.054 42.312 103.803 39.4 105.569 36.536 107.347 33.733 109.133 31.006 110.923 28.366 112.714 25.827 114.501 23.403 116.281 21.106 118.052 18.948 119.81 16.941 121.552 15.099 123.275 13.433 124.978 11.955 126.656 10.677 128.31 9.609 129.935 8.765 131.531 8.154 133.095 7.789 134.625 7.68 136.121 7.838 137.58 8.274 139 9" tool=coal24 ink=coal
+path "M92.515 61.644 94.429 58.708 96.382 55.736 98.367 52.741 100.375 49.739 102.398 46.745 104.427 43.773 106.455 40.838 108.475 37.953 110.479 35.132 112.46 32.388 114.413 29.736 116.331 27.186 118.208 24.751 120.04 22.442 121.822 20.272 123.549 18.251 125.217 16.389 126.824 14.696 128.366 13.181 129.841 11.855 131.246 10.725 132.579 9.8 133.839 9.089 135.025 8.598 136.134 8.337 137.167 8.312 138.123 8.53 139 9" tool=coalquill ink=coal F=[0:0.671 0.333:0.353 0.667:0.253 1:0.664]
+path "M93.213 65.39 95.778 62.541 98.377 59.649 100.994 56.729 103.614 53.796 106.223 50.866 108.808 47.953 111.353 45.071 113.847 42.232 116.275 39.451 118.628 36.738 120.894 34.106 123.061 31.565 125.121 29.125 127.065 26.796 128.885 24.584 130.574 22.499 132.125 20.546 133.533 18.731 134.793 17.06 135.901 15.536 136.854 14.164 137.648 12.947 138.282 11.887 138.754 10.986 139.063 10.246 139.207 9.667 139.186 9.252 139 9" tool=coal24 ink=coal
+path "M93.604 68.476 96.466 65.908 99.36 63.288 102.269 60.629 105.176 57.944 108.064 55.246 110.915 52.546 113.713 49.856 116.444 47.188 119.09 44.552 121.639 41.958 124.077 39.415 126.39 36.931 128.566 34.514 130.595 32.171 132.465 29.907 134.167 27.728 135.692 25.638 137.033 23.64 138.182 21.736 139.131 19.93 139.877 18.222 140.413 16.613 140.735 15.102 140.838 13.689 140.719 12.375 140.376 11.156 139.803 10.031 139 9" tool=coalquill ink=coal F=[0:0.671 0.333:0.353 0.667:0.253 1:0.664]
+path "M93.843 71.522 96.804 69.4 99.8 67.214 102.815 64.973 105.829 62.685 108.825 60.358 111.787 58.002 114.696 55.623 117.536 53.23 120.291 50.829 122.945 48.426 125.484 46.028 127.892 43.641 130.155 41.268 132.261 38.915 134.196 36.585 135.947 34.28 137.505 32.004 138.856 29.758 139.992 27.543 140.902 25.36 141.576 23.21 142.006 21.092 142.183 19.006 142.099 16.95 141.746 14.923 141.117 12.923 140.204 10.95 139 9" tool=coal24 ink=coal
+path "M93.982 74.474 96.918 72.891 99.895 71.23 102.896 69.493 105.904 67.685 108.903 65.81 111.875 63.869 114.804 61.867 117.673 59.806 120.467 57.69 123.168 55.52 125.761 53.299 128.231 51.03 130.562 48.714 132.738 46.353 134.744 43.949 136.567 41.502 138.191 39.014 139.602 36.486 140.786 33.918 141.729 31.31 142.418 28.662 142.839 25.975 142.978 23.248 142.823 20.481 142.361 17.673 141.578 14.824 140.462 11.933 139 9" tool=coal24 ink=coal
+path "M94.025 75.648 96.934 74.294 99.887 72.856 102.867 71.334 105.857 69.731 108.843 68.046 111.806 66.283 114.731 64.441 117.601 62.522 120.401 60.526 123.113 58.455 125.723 56.31 128.213 54.092 130.568 51.8 132.771 49.436 134.808 47.001 136.662 44.495 138.317 41.919 139.759 39.272 140.97 36.556 141.937 33.77 142.643 30.915 143.073 27.991 143.211 24.999 143.043 21.937 142.553 18.806 141.726 15.606 140.547 12.338 139 9" tool=coalquill ink=coal F=[0:0.671 0.333:0.353 0.667:0.253 1:0.664]
+path "M92.851 56.897 93.351 56.829 94.678 55.319" tool=coal21 ink=coal
+path "M93.266 57.931 93.229 59.32 92.19 62.145" tool=coal16 ink=coal
+path "M96.085 73.346 95.515 74.589 93.549 76.36" tool=coal15 ink=coal
+path "M95.964 70.006 96.637 71.281 98.724 71.89" tool=coal14 ink=coal
+path "M93.884 59.541 94.974 60.807 97.355 60.786" tool=coal28 ink=coal
+path "M95.05 63.349 94.838 65.508 93.116 68.912" tool=coal26 ink=coal
+path "M95.655 66.638 96.43 67.814 98.623 68.078" tool=coal24 ink=coal
+path "M93.453 55.591 94.011 55.513 95.405 53.989" tool=coal21 ink=coal
+path "M97.417 72.616 96.835 73.94 94.843 75.812" tool=coal15 ink=coal
+path "M94.064 54.278 94.68 54.191 96.14 52.654" tool=coal21 ink=coal
+path "M94.695 55.287 94.814 56.668 93.905 59.509" tool=coal16 ink=coal
+path "M98.757 71.871 98.163 73.274 96.149 75.246" tool=coal15 ink=coal
+path "M98.656 68.054 99.334 69.547 101.421 70.354" tool=coal14 ink=coal
+path "M94.684 52.96 95.358 52.865 96.882 51.317" tool=coal21 ink=coal
+path "M100.103 71.111 99.499 72.592 97.464 74.663" tool=coal15 ink=coal
+path "M95.313 51.637 96.044 51.535 97.632 49.977" tool=coal21 ink=coal
+path "M96.158 52.622 96.43 53.99 95.655 56.839" tool=coal16 ink=coal
+path "M101.454 70.335 100.841 71.893 98.788 74.062" tool=coal15 ink=coal
+path "M101.367 66.055 102.051 67.758 104.131 68.76" tool=coal14 ink=coal
+path "M95.952 50.312 96.738 50.202 98.388 48.638" tool=coal21 ink=coal
+path "M102.808 69.545 102.187 71.178 100.119 73.443" tool=coal15 ink=coal
+path "M96.598 48.985 97.44 48.868 99.15 47.299" tool=coal21 ink=coal
+path "M97.65 49.945 98.073 51.299 97.433 54.147" tool=coal16 ink=coal
+path "M104.163 68.74 103.536 70.447 101.455 72.807" tool=coal15 ink=coal
+path "M104.086 64.014 104.774 65.921 106.84 67.108" tool=coal14 ink=coal
+path "M99.211 51.476 101.258 52.75 104.429 52.882" tool=coal28 ink=coal
+path "M97.253 47.657 98.149 47.535 99.918 45.962" tool=coal21 ink=coal
+path "M105.519 67.921 104.887 69.7 102.796 72.153" tool=coal15 ink=coal
+path "M104.805 58.289 105.811 60.039 108.115 60.915" tool=coal24 ink=coal
+path "M97.917 46.33 98.865 46.202 100.691 44.629" tool=coal21 ink=coal
+path "M99.168 47.266 99.738 48.605 99.233 51.443" tool=coal16 ink=coal
+path "M106.873 67.088 106.237 68.937 104.139 71.482" tool=coal15 ink=coal
+path "M106.798 61.938 107.491 64.039 109.538 65.402" tool=coal14 ink=coal
+path "M98.588 45.005 99.588 44.873 101.47 43.301" tool=coal21 ink=coal
+path "M108.224 66.241 107.585 68.159 105.484 70.793" tool=coal15 ink=coal
+path "M99.267 43.683 100.317 43.547 102.252 41.978" tool=coal21 ink=coal
+path "M100.71 44.597 101.421 45.917 101.048 48.739" tool=coal16 ink=coal
+path "M109.57 65.381 108.93 67.365 106.828 70.087" tool=coal15 ink=coal
+path "M109.491 59.834 110.188 62.117 112.211 63.644" tool=coal14 ink=coal
+path "M106.804 50.213 107.346 52.852 106.142 57.045" tool=coal26 ink=coal
+path "M99.954 42.366 101.052 42.227 103.039 40.663" tool=coal21 ink=coal
+path "M110.91 64.508 110.27 66.556 108.17 69.363" tool=coal15 ink=coal
+path "M100.648 41.054 101.794 40.912 103.83 39.356" tool=coal21 ink=coal
+path "M102.271 41.946 103.116 43.248 102.873 46.045" tool=coal16 ink=coal
+path "M112.243 63.623 111.604 65.731 109.508 68.622" tool=coal15 ink=coal
+path "M112.153 57.706 112.855 60.159 114.847 61.836" tool=coal14 ink=coal
+path "M104.68 43.404 107.576 44.7 111.391 45.027" tool=coal28 ink=coal
+path "M101.35 39.749 102.54 39.606 104.624 38.06" tool=coal21 ink=coal
+path "M113.566 62.724 112.929 64.892 110.842 67.864" tool=coal15 ink=coal
+path "M102.058 38.452 103.292 38.308 105.421 36.774" tool=coal21 ink=coal
+path "M103.849 39.325 104.819 40.606 104.702 43.372" tool=coal16 ink=coal
+path "M114.879 61.814 114.246 64.038 112.17 67.088" tool=coal15 ink=coal
+path "M114.77 55.561 115.477 58.169 117.435 59.981" tool=coal14 ink=coal
+path "M113.785 49.787 114.984 52.023 117.301 53.431" tool=coal24 ink=coal
+path "M102.773 37.164 104.049 37.02 106.22 35.5" tool=coal21 ink=coal
+path "M116.18 60.892 115.552 63.17 113.49 66.294" tool=coal15 ink=coal
+path "M103.495 35.887 104.811 35.744 107.022 34.24" tool=coal21 ink=coal
+path "M105.44 36.743 106.526 38.003 106.53 40.73" tool=coal16 ink=coal
+path "M117.466 59.958 116.846 62.286 114.8 65.483" tool=coal15 ink=coal
+path "M117.332 53.404 118.044 56.151 119.963 58.08" tool=coal14 ink=coal
+path "M104.223 34.622 105.576 34.48 107.825 32.994" tool=coal21 ink=coal
+path "M118.738 59.013 118.125 61.389 116.1 64.655" tool=coal15 ink=coal
+path "M104.957 33.369 106.346 33.231 108.63 31.765" tool=coal21 ink=coal
+path "M107.041 34.21 108.233 35.448 108.35 38.13" tool=coal16 ink=coal
+path "M119.993 58.057 119.39 60.477 117.387 63.81" tool=coal15 ink=coal
+path "M119.825 51.241 120.543 54.108 122.418 56.136" tool=coal14 ink=coal
+path "M110.136 35.611 113.706 36.945 117.974 37.494" tool=coal28 ink=coal
+path "M105.697 32.131 107.119 31.996 109.436 30.553" tool=coal21 ink=coal
+path "M121.23 57.09 120.638 59.551 118.661 62.948" tool=coal15 ink=coal
+path "M106.442 30.908 107.896 30.777 110.242 29.359" tool=coal21 ink=coal
+path "M108.649 31.735 109.935 32.951 110.158 35.581" tool=coal16 ink=coal
+path "M122.447 56.112 121.867 58.611 119.92 62.068" tool=coal15 ink=coal
+path "M122.238 49.076 122.962 52.045 124.789 54.15" tool=coal14 ink=coal
+path "M118 37.465 119.204 40.377 118.671 44.974" tool=coal26 ink=coal
+path "M107.194 29.702 108.676 29.576 111.049 28.184" tool=coal21 ink=coal
+path "M123.643 55.124 123.077 57.658 121.162 61.171" tool=coal15 ink=coal
+path "M122.087 41.496 123.427 44.074 125.657 45.86" tool=coal24 ink=coal
+path "M107.95 28.514 109.459 28.393 111.856 27.03" tool=coal21 ink=coal
+path "M110.262 29.33 111.629 30.522 111.948 33.093" tool=coal16 ink=coal
+path "M124.817 54.126 124.265 56.69 122.386 60.256" tool=coal15 ink=coal
+path "M124.56 46.913 125.29 49.963 127.064 52.123" tool=coal14 ink=coal
+path "M108.712 27.345 110.244 27.231 112.662 25.898" tool=coal21 ink=coal
+path "M125.967 53.117 125.431 55.709 123.59 59.325" tool=coal15 ink=coal
+path "M109.478 26.196 111.032 26.089 113.468 24.79" tool=coal21 ink=coal
+path "M111.875 27.003 113.311 28.17 113.717 30.675" tool=coal16 ink=coal
+path "M127.091 52.099 126.573 54.715 124.773 58.376" tool=coal15 ink=coal
+path "M126.781 44.757 127.517 47.866 129.232 50.059" tool=coal14 ink=coal
+path "M115.437 28.366 119.453 29.75 123.944 30.523" tool=coal28 ink=coal
+path "M110.249 25.069 111.822 24.97 114.273 23.705" tool=coal21 ink=coal
+path "M128.188 51.071 127.69 53.707 125.933 57.41" tool=coal15 ink=coal
+path "M111.025 23.964 112.613 23.874 115.077 22.646" tool=coal21 ink=coal
+path "M113.488 24.763 114.977 25.904 115.458 28.338" tool=coal16 ink=coal
+path "M129.258 50.033 128.779 52.686 127.069 56.427" tool=coal15 ink=coal
+path "M128.89 42.612 129.63 45.756 131.282 47.956" tool=coal14 ink=coal
+path "M111.805 22.884 113.406 22.803 115.879 21.614" tool=coal21 ink=coal
+path "M130.298 48.987 129.84 51.651 128.18 55.427" tool=coal15 ink=coal
+path "M112.589 21.829 114.201 21.758 116.68 20.609" tool=coal21 ink=coal
+path "M115.097 22.621 116.625 23.734 117.169 26.09" tool=coal16 ink=coal
+path "M131.306 47.931 130.871 50.604 129.263 54.41" tool=coal15 ink=coal
+path "M130.877 40.48 131.62 43.636 133.203 45.818" tool=coal14 ink=coal
+path "M129.261 33.723 130.671 36.444 132.71 38.39" tool=coal24 ink=coal
+path "M113.376 20.8 114.996 20.74 117.478 19.633" tool=coal21 ink=coal
+path "M132.283 46.866 131.871 49.543 130.319 53.376" tool=coal15 ink=coal
+path "M114.168 19.799 115.792 19.751 118.273 18.687" tool=coal21 ink=coal
+path "M116.699 20.585 118.25 21.669 118.845 23.94" tool=coal16 ink=coal
+path "M133.225 45.792 132.838 48.47 131.344 52.325" tool=coal15 ink=coal
+path "M132.732 38.365 133.476 41.507 134.983 43.644" tool=coal14 ink=coal
+path "M120.464 21.919 124.65 23.346 129.104 24.316" tool=coal28 ink=coal
+path "M127.505 26.265 129.133 29.167 129.283 33.698" tool=coal26 ink=coal
+path "M114.963 18.827 116.589 18.79 119.066 17.773" tool=coal21 ink=coal
+path "M134.133 44.709 133.771 47.383 132.337 51.257" tool=coal15 ink=coal
+path "M115.761 17.885 117.386 17.861 119.856 16.89" tool=coal21 ink=coal
+path "M118.293 18.665 119.851 19.717 120.483 21.895" tool=coal16 ink=coal
+path "M135.004 43.618 134.668 46.284 133.297 50.172" tool=coal15 ink=coal
+path "M134.445 36.269 135.188 39.372 136.613 41.437" tool=coal14 ink=coal
+path "M116.562 16.975 118.182 16.963 120.643 16.041" tool=coal21 ink=coal
+path "M135.837 42.518 135.528 45.172 134.223 49.07" tool=coal15 ink=coal
+path "M117.365 16.097 118.979 16.098 121.427 15.226" tool=coal21 ink=coal
+path "M119.876 16.869 121.425 17.887 122.079 19.965" tool=coal16 ink=coal
+path "M136.632 41.41 136.35 44.048 135.113 47.951" tool=coal15 ink=coal
+path "M136.009 34.194 136.747 37.231 138.081 39.196" tool=coal14 ink=coal
+path "M118.172 15.253 119.775 15.268 122.206 14.447" tool=coal21 ink=coal
+path "M137.385 40.293 137.132 42.91 135.966 46.815" tool=coal15 ink=coal
+path "M134.934 26.697 136.314 29.319 138.041 31.15" tool=coal24 ink=coal
+path "M118.98 14.445 120.571 14.472 122.982 13.705" tool=coal21 ink=coal
+path "M121.445 15.207 122.968 16.187 123.631 18.157" tool=coal16 ink=coal
+path "M138.097 39.168 137.873 41.761 136.78 45.662" tool=coal15 ink=coal
+path "M137.415 32.143 138.143 35.087 139.376 36.922" tool=coal14 ink=coal
+path "M125.117 16.498 129.168 17.932 133.303 19.031" tool=coal28 ink=coal
+path "M119.791 13.672 121.366 13.713 123.753 13.001" tool=coal21 ink=coal
+path "M138.766 38.035 138.571 40.598 137.553 44.492" tool=coal15 ink=coal
+path "M120.604 12.937 122.159 12.992 124.52 12.335" tool=coal21 ink=coal
+path "M123.001 13.688 124.479 14.625 125.135 16.479" tool=coal16 ink=coal
+path "M139.391 36.894 139.226 39.424 138.284 43.306" tool=coal15 ink=coal
+path "M138.654 30.115 139.366 32.939 140.49 34.615" tool=coal14 ink=coal
+path "M121.419 12.241 122.952 12.31 125.283 11.709" tool=coal21 ink=coal
+path "M139.97 35.744 139.835 38.236 138.972 42.102" tool=coal15 ink=coal
+path "M122.235 11.585 123.742 11.667 126.04 11.124" tool=coal21 ink=coal
+path "M124.539 12.319 125.956 13.209 126.588 14.937" tool=coal16 ink=coal
+path "M140.502 34.587 140.397 37.037 139.615 40.882" tool=coal15 ink=coal
+path "M139.719 28.114 140.408 30.789 141.41 32.276" tool=coal14 ink=coal
+path "M134.481 17.479 136.159 20.001 136.845 23.932" tool=coal26 ink=coal
+path "M123.052 10.97 124.531 11.066 126.793 10.581" tool=coal21 ink=coal
+path "M140.986 33.421 140.911 35.825 140.212 39.645" tool=coal15 ink=coal
+path "M123.871 10.397 125.318 10.507 127.54 10.081" tool=coal21 ink=coal
+path "M126.058 11.11 127.396 11.946 127.99 13.54" tool=coal16 ink=coal
+path "M141.42 32.248 141.375 34.6 140.761 38.392" tool=coal15 ink=coal
+path "M140.603 26.138 141.261 28.636 142.129 29.905" tool=coal14 ink=coal
+path "M129.321 12.307 132.911 13.672 136.428 14.787" tool=coal28 ink=coal
+path "M138.815 20.565 140.029 22.81 141.29 24.212" tool=coal24 ink=coal
+path "M124.69 9.868 126.103 9.991 128.282 9.626" tool=coal21 ink=coal
+path "M141.804 31.066 141.789 33.363 141.26 37.121" tool=coal15 ink=coal
+path "M125.511 9.384 126.886 9.52 129.018 9.215" tool=coal21 ink=coal
+path "M127.558 10.07 128.799 10.845 129.337 12.293" tool=coal16 ink=coal
+path "M142.136 29.876 142.15 32.114 141.709 35.834" tool=coal15 ink=coal
+path "M141.298 24.188 141.915 26.481 142.634 27.502" tool=coal14 ink=coal
+path "M126.331 8.947 127.665 9.094 129.748 8.851" tool=coal21 ink=coal
+path "M142.415 28.678 142.458 30.853 142.106 34.531" tool=coal15 ink=coal
+path "M127.152 8.556 128.443 8.716 130.472 8.534" tool=coal21 ink=coal
+path "M129.035 9.206 130.162 9.913 130.628 11.204" tool=coal16 ink=coal
+path "M142.639 27.473 142.711 29.579 142.448 33.21" tool=coal15 ink=coal
+path "M141.798 22.265 142.363 24.324 142.917 25.067" tool=coal14 ink=coal
+path "M127.973 8.214 129.217 8.385 131.191 8.265" tool=coal21 ink=coal
+path "M142.808 26.259 142.908 28.293 142.736 31.873" tool=coal15 ink=coal
+path "M128.794 7.922 129.988 8.103 131.902 8.046" tool=coal21 ink=coal
+path "M130.49 8.527 131.484 9.156 131.862 10.278" tool=coal16 ink=coal
+path "M142.919 25.037 143.047 26.995 142.966 30.52" tool=coal15 ink=coal
+path "M142.096 20.368 142.597 22.165 142.969 22.599" tool=coal14 ink=coal
+path "M133.023 9.53 135.816 10.696 138.408 11.66" tool=coal28 ink=coal
+path "M129.615 7.681 130.755 7.871 132.608 7.876" tool=coal21 ink=coal
+path "M142.973 23.807 143.126 25.685 143.139 29.149" tool=coal15 ink=coal
+path "M140.687 15.402 141.555 16.963 142.154 17.591" tool=coal24 ink=coal
+path "M130.435 7.493 131.519 7.691 133.306 7.759" tool=coal21 ink=coal
+path "M131.919 8.041 132.764 8.582 133.037 9.522" tool=coal16 ink=coal
+path "M142.968 22.569 143.146 24.362 143.252 27.763" tool=coal15 ink=coal
+path "M142.187 18.496 142.608 20.002 142.778 20.099" tool=coal14 ink=coal
+path "M138.414 11.65 139.648 13.316 140.552 16.063" tool=coal26 ink=coal
+path "M131.254 7.357 132.28 7.563 133.998 7.693" tool=coal21 ink=coal
+path "M142.902 21.323 143.104 23.026 143.303 26.359" tool=coal15 ink=coal
+path "M132.073 7.277 133.036 7.489 134.683 7.681" tool=coal21 ink=coal
+path "M133.323 7.756 134 8.198 134.152 8.941" tool=coal16 ink=coal
+path "M142.775 20.068 142.999 21.679 143.292 24.94" tool=coal15 ink=coal
+path "M142.064 16.648 142.39 17.835 142.337 17.565" tool=coal14 ink=coal
+path "M132.89 7.253 133.789 7.469 135.361 7.723" tool=coal21 ink=coal
+path "M142.584 18.806 142.829 20.319 143.217 23.503" tool=coal15 ink=coal
+path "M133.706 7.285 134.537 7.505 136.031 7.821" tool=coal21 ink=coal
+path "M134.699 7.681 135.192 8.011 135.206 8.541" tool=coal16 ink=coal
+path "M142.33 17.535 142.594 18.947 143.076 22.051" tool=coal15 ink=coal
+path "M141.722 14.824 141.934 15.664 141.635 14.999" tool=coal14 ink=coal
+path "M136.187 8.33 137.847 9.107 139.203 9.698" tool=coal28 ink=coal
+path "M134.52 7.376 135.281 7.598 136.694 7.974" tool=coal21 ink=coal
+path "M142.011 16.255 142.292 17.562 142.869 20.581" tool=coal15 ink=coal
+path "M135.332 7.527 136.02 7.749 137.349 8.186" tool=coal21 ink=coal
+path "M136.047 7.824 136.339 8.027 136.198 8.329" tool=coal16 ink=coal
+path "M141.625 14.967 141.921 16.165 142.592 19.096" tool=coal15 ink=coal
+path "M141.155 13.022 141.234 13.487 140.663 12.398" tool=coal14 ink=coal
+path "M140.398 11.214 140.688 11.764 140.369 11.263" tool=coal24 ink=coal
+path "M136.143 7.739 136.754 7.959 137.997 8.455" tool=coal21 ink=coal
+path "M141.172 13.671 141.481 14.756 142.245 17.594" tool=coal15 ink=coal
+path "M136.951 8.013 137.483 8.23 138.637 8.784" tool=coal21 ink=coal
+path "M137.365 8.191 137.44 8.253 137.128 8.308" tool=coal16 ink=coal
+path "M140.65 12.366 140.97 13.334 141.827 16.075" tool=coal15 ink=coal
+path "M140.358 11.242 140.281 11.304 139.412 9.762" tool=coal14 ink=coal
+path "M134.777 31.282 136.998 27.073" tool=coal14 ink=coal
+path "M132.75 10.548 134.314 9.058" tool=coal14 ink=coal
+path "M119.475 29.446 123.922 22.824" tool=coal14 ink=coal
+path "M129.786 13.119 133.106 9.731" tool=coal14 ink=coal
+path "M103.572 61.84 107.388 57.938" tool=coal14 ink=coal
+path "M135.914 29.73 137.801 25.801" tool=coal14 ink=coal
+path "M137.816 35.614 141.084 28.084" tool=coal14 ink=coal
+path "M106.769 64.544 110.287 61.333" tool=coal14 ink=coal
+path "M123.408 43.955 127.836 38.428" tool=coal14 ink=coal
+path "M122.532 44.817 126.421 39.934" tool=coal14 ink=coal
+path "M138.393 25.886 139.692 22.27" tool=coal14 ink=coal
+path "M128.624 14.268 129.934 12.16" tool=coal14 ink=coal
+path "M130.577 36.399 134.254 30.916" tool=coal14 ink=coal
+path "M99.925 58.906 104.037 53.823" tool=coal14 ink=coal
+path "M120.52 23.582 124.666 17.519" tool=coal14 ink=coal
+path "M132.691 21.743 135.982 16.2" tool=coal14 ink=coal
+path "M112.986 33.369 117.818 25.839" tool=coal14 ink=coal
+path "M111.787 34.986 114.546 30.139" tool=coal14 ink=coal
+path "M117.468 39.735 124.463 30.705" tool=coal14 ink=coal
+path "M121.433 45.886 128.591 37.607" tool=coal14 ink=coal
+path "M123.958 23.909 126.168 20.118" tool=coal14 ink=coal
+path "M107.762 44.245 112.156 37.654" tool=coal14 ink=coal
+path "M101.947 51.692 107.384 43.844" tool=coal14 ink=coal
+path "M141.545 27.78 142.489 19.127" tool=coal14 ink=coal
+path "M108.534 39.433 114.319 30.443" tool=coal14 ink=coal
+path "M98.299 60.647 101.328 56.806" tool=coal14 ink=coal
+path "M122.198 21.518 127.118 14.87" tool=coal14 ink=coal
+path "M125.753 21.728 127.541 18.499" tool=coal14 ink=coal
+path "M126.032 17.04 128.417 13.569" tool=coal14 ink=coal
+path "M126.645 40.669 133.294 32.139" tool=coal14 ink=coal
+path "M111.607 35.229 116.51 27.538" tool=coal14 ink=coal
+path "M126.232 41.097 128.439 37.774" tool=coal14 ink=coal
+path "M122.104 52.787 124.85 49.433" tool=coal14 ink=coal
+path "M114.483 31.37 116.368 27.725" tool=coal14 ink=coal
+path "M117.089 56.91 124.637 49.628" tool=coal14 ink=coal
+path "M137.203 15.406 138.427 12.305" tool=coal14 ink=coal
+path "M124.997 42.363 130.737 35.199" tool=coal14 ink=coal
+path "M119.687 47.554 125.668 40.721" tool=coal14 ink=coal
+path "M114.422 43.131 118.723 37.362" tool=coal14 ink=coal
+path "M101.86 51.805 109.162 41.53" tool=coal14 ink=coal
+path "M127.238 15.719 128.451 13.536" tool=coal14 ink=coal
+path "M111.717 54.826 117.951 48.339" tool=coal14 ink=coal
+path "M131.643 9.853 131.952 9.662 132.258 9.483 132.56 9.314 132.859 9.157 133.155 9.011 133.447 8.877 133.736 8.754 134.022 8.642 134.304 8.543 134.583 8.455 134.858 8.379 135.13 8.315 135.398 8.263 135.663 8.224 135.924 8.196 136.182 8.181 136.437 8.179 136.687 8.189 136.935 8.212 137.179 8.247 137.419 8.295 137.655 8.356 137.889 8.431 138.118 8.518 138.344 8.618 138.566 8.732 138.785 8.859 139 9" tool=coal70 ink=coal
+path "M134.94 10.68 135.15 10.502 135.355 10.332 135.555 10.17 135.75 10.017 135.941 9.873 136.127 9.737 136.308 9.609 136.484 9.49 136.655 9.38 136.822 9.279 136.984 9.187 137.141 9.103 137.294 9.028 137.441 8.963 137.584 8.906 137.722 8.858 137.855 8.819 137.983 8.789 138.107 8.769 138.225 8.757 138.339 8.755 138.448 8.762 138.552 8.778 138.651 8.804 138.746 8.839 138.835 8.883 138.92 8.937 139 9" tool=coal84 ink=coal
+path "M137.594 11.714 137.718 11.534 137.837 11.361 137.949 11.194 138.057 11.033 138.159 10.877 138.256 10.728 138.347 10.585 138.433 10.448 138.513 10.317 138.588 10.192 138.658 10.074 138.721 9.961 138.78 9.854 138.833 9.754 138.881 9.66 138.923 9.572 138.959 9.49 138.991 9.414 139.016 9.345 139.036 9.282 139.051 9.224 139.06 9.174 139.064 9.129 139.062 9.091 139.055 9.059 139.042 9.033 139.024 9.013 139 9" tool=coal98 ink=coal
+path "M139.578 12.924 139.632 12.732 139.681 12.543 139.725 12.359 139.763 12.178 139.795 12.001 139.822 11.828 139.844 11.659 139.859 11.494 139.87 11.332 139.874 11.175 139.874 11.021 139.867 10.871 139.855 10.726 139.838 10.584 139.814 10.445 139.786 10.311 139.751 10.181 139.711 10.054 139.665 9.931 139.614 9.813 139.557 9.698 139.494 9.586 139.426 9.479 139.352 9.376 139.273 9.276 139.188 9.18 139.097 9.088 139 9" tool=coal112 ink=coal
+path "M140.929 14.216 140.931 14.001 140.929 13.789 140.921 13.578 140.907 13.37 140.889 13.164 140.865 12.959 140.836 12.757 140.802 12.558 140.763 12.36 140.718 12.164 140.668 11.971 140.613 11.78 140.553 11.59 140.487 11.403 140.416 11.218 140.339 11.035 140.257 10.854 140.17 10.675 140.077 10.499 139.979 10.324 139.876 10.151 139.767 9.981 139.653 9.812 139.533 9.646 139.408 9.481 139.277 9.319 139.141 9.158 139 9" tool=coal126 ink=coal
+path "M92.21 60.859 92.326 60.66 92.442 60.46 92.558 60.261 92.674 60.061 92.791 59.861 92.908 59.66 93.025 59.46 93.142 59.259 93.259 59.058 93.377 58.857 93.495 58.656 93.613 58.454 93.731 58.253 93.85 58.051 93.969 57.849 94.088 57.646 94.207 57.444 94.326 57.241 94.446 57.039 94.565 56.836 94.685 56.633 94.805 56.429 94.926 56.226 95.046 56.023 95.167 55.819 95.288 55.615 95.409 55.412 95.53 55.208" tool=coal78 ink=coal
+path "M92.406 61.811 92.646 61.442 92.887 61.071 93.128 60.7 93.37 60.329 93.613 59.956 93.857 59.583 94.101 59.209 94.346 58.835 94.591 58.459 94.838 58.084 95.084 57.708 95.332 57.331 95.58 56.954 95.828 56.576 96.077 56.198 96.327 55.819 96.577 55.44 96.828 55.061 97.079 54.682 97.33 54.302 97.582 53.922 97.835 53.542 98.087 53.161 98.341 52.781 98.594 52.4 98.848 52.02 99.102 51.639 99.357 51.258" tool=coal78 ink=coal
+path "M92.594 62.771 92.98 62.232 93.368 61.691 93.757 61.148 94.148 60.604 94.54 60.059 94.933 59.512 95.328 58.964 95.724 58.414 96.121 57.864 96.519 57.312 96.918 56.76 97.318 56.207 97.719 55.653 98.12 55.098 98.523 54.544 98.926 53.988 99.33 53.433 99.734 52.877 100.139 52.321 100.544 51.765 100.949 51.209 101.355 50.653 101.761 50.098 102.167 49.543 102.573 48.988 102.98 48.434 103.386 47.88 103.792 47.328" tool=coal78 ink=coal
+path "M92.773 63.741 92.928 63.542 93.084 63.342 93.24 63.143 93.396 62.943 93.553 62.743 93.709 62.543 93.866 62.342 94.023 62.141 94.18 61.94 94.338 61.739 94.495 61.538 94.653 61.336 94.811 61.134 94.969 60.932 95.128 60.73 95.286 60.527 95.445 60.325 95.604 60.122 95.763 59.919 95.922 59.716 96.081 59.512 96.241 59.309 96.4 59.105 96.56 58.902 96.72 58.698 96.88 58.494 97.04 58.289 97.2 58.085" tool=coal78 ink=coal
+path "M92.939 64.723 93.246 64.359 93.555 63.995 93.864 63.63 94.174 63.264 94.484 62.897 94.795 62.529 95.107 62.161 95.42 61.792 95.733 61.422 96.046 61.052 96.36 60.68 96.674 60.309 96.989 59.937 97.305 59.564 97.62 59.191 97.936 58.817 98.253 58.443 98.57 58.069 98.887 57.694 99.204 57.319 99.521 56.944 99.839 56.568 100.157 56.192 100.475 55.816 100.793 55.44 101.111 55.063 101.429 54.687 101.747 54.31" tool=coal78 ink=coal
+path "M93.091 65.719 93.566 65.198 94.042 64.676 94.52 64.152 94.999 63.626 95.48 63.098 95.962 62.569 96.445 62.038 96.929 61.506 97.413 60.973 97.899 60.438 98.385 59.903 98.872 59.366 99.36 58.829 99.848 58.291 100.336 57.752 100.825 57.212 101.314 56.672 101.802 56.132 102.291 55.591 102.78 55.05 103.268 54.509 103.756 53.968 104.244 53.427 104.731 52.887 105.217 52.346 105.703 51.806 106.188 51.266 106.672 50.727" tool=coal78 ink=coal
+path "M93.229 66.729 93.413 66.541 93.597 66.353 93.782 66.165 93.967 65.976 94.152 65.787 94.338 65.598 94.523 65.408 94.709 65.218 94.895 65.028 95.081 64.838 95.268 64.647 95.454 64.456 95.641 64.265 95.828 64.074 96.015 63.882 96.202 63.691 96.39 63.499 96.577 63.307 96.765 63.114 96.953 62.922 97.14 62.729 97.328 62.536 97.517 62.343 97.705 62.15 97.893 61.956 98.082 61.762 98.27 61.569 98.459 61.375" tool=coal78 ink=coal
+path "M93.351 67.755 93.703 67.421 94.056 67.085 94.41 66.748 94.765 66.411 95.12 66.073 95.476 65.733 95.833 65.393 96.19 65.052 96.548 64.71 96.906 64.368 97.264 64.025 97.623 63.681 97.983 63.336 98.343 62.991 98.703 62.645 99.063 62.298 99.424 61.951 99.785 61.603 100.146 61.255 100.507 60.906 100.868 60.557 101.23 60.207 101.591 59.857 101.953 59.507 102.314 59.156 102.675 58.805 103.037 58.454 103.398 58.102" tool=coal78 ink=coal
+path "M93.458 68.796 93.985 68.331 94.514 67.863 95.045 67.393 95.577 66.921 96.11 66.447 96.645 65.971 97.18 65.493 97.717 65.014 98.255 64.533 98.793 64.051 99.332 63.567 99.871 63.081 100.411 62.595 100.951 62.107 101.491 61.618 102.032 61.128 102.572 60.637 103.112 60.146 103.652 59.653 104.192 59.16 104.731 58.666 105.27 58.171 105.808 57.676 106.345 57.18 106.881 56.685 107.416 56.188 107.95 55.692 108.483 55.196" tool=coal78 ink=coal
+path "M93.55 69.852 93.749 69.689 93.949 69.526 94.148 69.363 94.348 69.199 94.548 69.035 94.749 68.87 94.949 68.706 95.15 68.541 95.351 68.375 95.552 68.21 95.753 68.044 95.955 67.878 96.156 67.711 96.358 67.544 96.56 67.377 96.762 67.21 96.965 67.042 97.167 66.875 97.37 66.707 97.573 66.538 97.775 66.37 97.978 66.201 98.182 66.032 98.385 65.862 98.588 65.693 98.792 65.523 98.995 65.353 99.199 65.183" tool=coal78 ink=coal
+path "M93.629 70.922 94 70.642 94.373 70.361 94.746 70.078 95.119 69.795 95.494 69.511 95.869 69.225 96.245 68.939 96.621 68.652 96.998 68.363 97.376 68.074 97.754 67.783 98.133 67.492 98.511 67.2 98.891 66.907 99.271 66.613 99.65 66.318 100.031 66.022 100.411 65.726 100.792 65.429 101.173 65.131 101.554 64.832 101.935 64.533 102.316 64.232 102.697 63.932 103.079 63.63 103.46 63.328 103.841 63.025 104.222 62.722" tool=coal78 ink=coal
+path "M93.696 72.003 94.239 71.628 94.785 71.251 95.332 70.872 95.881 70.49 96.431 70.105 96.983 69.718 97.536 69.329 98.089 68.938 98.644 68.545 99.2 68.15 99.757 67.752 100.314 67.353 100.872 66.951 101.43 66.548 101.988 66.143 102.547 65.736 103.105 65.328 103.664 64.917 104.223 64.506 104.781 64.092 105.339 63.677 105.896 63.261 106.453 62.843 107.009 62.424 107.564 62.003 108.119 61.581 108.672 61.158 109.224 60.734" tool=coal78 ink=coal
+path "M93.752 73.095 93.953 72.97 94.155 72.844 94.357 72.718 94.559 72.592 94.762 72.465 94.965 72.338 95.168 72.21 95.371 72.083 95.574 71.954 95.778 71.826 95.982 71.697 96.186 71.568 96.39 71.438 96.595 71.309 96.799 71.178 97.004 71.048 97.209 70.917 97.414 70.786 97.62 70.654 97.825 70.522 98.031 70.39 98.237 70.257 98.443 70.125 98.649 69.991 98.855 69.858 99.061 69.724 99.268 69.59 99.474 69.456" tool=coal78 ink=coal
+path "M93.801 74.195 94.17 73.99 94.541 73.784 94.913 73.576 95.286 73.367 95.659 73.157 96.033 72.946 96.408 72.734 96.784 72.52 97.16 72.305 97.537 72.089 97.915 71.871 98.293 71.653 98.671 71.433 99.05 71.212 99.43 70.99 99.81 70.766 100.19 70.542 100.571 70.316 100.952 70.089 101.333 69.861 101.714 69.632 102.096 69.402 102.478 69.17 102.86 68.938 103.242 68.704 103.624 68.47 104.007 68.234 104.389 67.997" tool=coal78 ink=coal
+path "M130.855 19.621 A1.567 1.567 0 1 1 133.988 19.621 A1.567 1.567 0 1 1 130.855 19.621" tool=coal157 ink=coal
+path "M131.545 19.621 A0.877 0.877 0 1 1 133.298 19.621 A0.877 0.877 0 1 1 131.545 19.621" tool=coal157 ink=coal
+path "M132.235 19.621 A0.186 0.186 0 1 1 132.608 19.621 A0.186 0.186 0 1 1 132.235 19.621" tool=coal157 ink=coal
+path "M129.122 19.621 A3.3 3.3 0 1 1 135.722 19.621 A3.3 3.3 0 1 1 129.122 19.621" tool=coal52 ink=coal
+path "M136.701 19.621 136.744 19.621" tool=coal53 ink=coal speed=14
+path "M136.275 21.487 136.318 21.487" tool=coal53 ink=coal speed=14
+path "M135.082 22.983 135.125 22.983" tool=coal53 ink=coal speed=14
+path "M133.357 23.813 133.4 23.813" tool=coal53 ink=coal speed=14
+path "M131.444 23.813 131.487 23.813" tool=coal53 ink=coal speed=14
+path "M129.72 22.983 129.763 22.983" tool=coal53 ink=coal speed=14
+path "M128.526 21.487 128.569 21.487" tool=coal53 ink=coal speed=14
+path "M128.101 19.621 128.144 19.621" tool=coal53 ink=coal speed=14
+path "M128.526 17.755 128.569 17.755" tool=coal53 ink=coal speed=14
+path "M129.72 16.259 129.763 16.259" tool=coal53 ink=coal speed=14
+path "M131.444 15.429 131.487 15.429" tool=coal53 ink=coal speed=14
+path "M133.357 15.429 133.4 15.429" tool=coal53 ink=coal speed=14
+path "M135.082 16.259 135.125 16.259" tool=coal53 ink=coal speed=14
+path "M136.275 17.755 136.318 17.755" tool=coal53 ink=coal speed=14
+path "M124.327 10.097 124.677 9.877 125.026 9.664 125.376 9.46 125.726 9.265 126.076 9.078 126.426 8.899 126.776 8.729 127.126 8.568 127.476 8.415 127.826 8.272 128.176 8.138 128.526 8.012 128.876 7.896 129.226 7.789 129.576 7.692 129.925 7.604 130.275 7.525 130.625 7.457 130.974 7.398 131.323 7.349 131.672 7.309 132.021 7.28 132.369 7.262 132.718 7.253 133.066 7.255 133.414 7.267 133.761 7.29 134.109 7.323" tool=coal13 ink=coal
+path "M128.423 8.871 128.651 8.764 128.878 8.661 129.105 8.562 129.332 8.467 129.558 8.376 129.784 8.29 130.01 8.208 130.235 8.131 130.46 8.058 130.685 7.989 130.909 7.925 131.133 7.865 131.357 7.81 131.58 7.76 131.803 7.714 132.025 7.672 132.247 7.635 132.469 7.603 132.69 7.576 132.911 7.553 133.131 7.535 133.351 7.522 133.571 7.513 133.79 7.51 134.009 7.511 134.227 7.517 134.445 7.528 134.663 7.545" tool=coal13 ink=coal
+path "M130.45 8.808 130.627 8.729 130.803 8.652 130.979 8.579 131.154 8.509 131.329 8.442 131.503 8.378 131.677 8.317 131.85 8.259 132.023 8.204 132.195 8.153 132.367 8.104 132.538 8.059 132.709 8.016 132.88 7.977 133.05 7.941 133.219 7.908 133.388 7.879 133.557 7.852 133.725 7.829 133.892 7.809 134.059 7.793 134.226 7.78 134.392 7.77 134.557 7.763 134.722 7.76 134.886 7.76 135.05 7.763 135.214 7.77" tool=coal13 ink=coal
+path "M131.348 9.261 131.516 9.174 131.682 9.089 131.848 9.008 132.013 8.929 132.178 8.854 132.341 8.782 132.504 8.713 132.667 8.647 132.828 8.584 132.989 8.524 133.149 8.467 133.309 8.414 133.467 8.363 133.625 8.316 133.782 8.273 133.939 8.232 134.095 8.195 134.249 8.16 134.404 8.13 134.557 8.102 134.71 8.078 134.862 8.057 135.013 8.039 135.163 8.025 135.313 8.014 135.462 8.007 135.61 8.002 135.758 8.002" tool=coal13 ink=coal
+path "M132.222 9.759 132.381 9.661 132.539 9.567 132.696 9.476 132.852 9.387 133.007 9.302 133.161 9.221 133.314 9.142 133.466 9.066 133.617 8.994 133.767 8.925 133.916 8.859 134.064 8.796 134.211 8.737 134.357 8.681 134.502 8.628 134.645 8.578 134.788 8.532 134.93 8.489 135.071 8.449 135.211 8.413 135.349 8.38 135.487 8.35 135.624 8.324 135.759 8.301 135.894 8.282 136.027 8.266 136.16 8.253 136.291 8.244" tool=coal13 ink=coal
+path "M130.435 12.506 130.707 12.257 130.975 12.016 131.241 11.782 131.503 11.555 131.762 11.336 132.018 11.124 132.27 10.921 132.52 10.724 132.766 10.536 133.008 10.355 133.248 10.183 133.484 10.018 133.717 9.861 133.947 9.712 134.173 9.571 134.396 9.439 134.616 9.314 134.832 9.198 135.046 9.09 135.255 8.99 135.462 8.899 135.665 8.816 135.864 8.742 136.06 8.676 136.253 8.619 136.443 8.571 136.629 8.531 136.811 8.5" tool=coal13 ink=coal
+path "M133.405 11.348 133.573 11.199 133.739 11.055 133.904 10.914 134.066 10.778 134.225 10.646 134.383 10.518 134.539 10.394 134.693 10.274 134.844 10.158 134.993 10.046 135.141 9.939 135.286 9.836 135.429 9.737 135.57 9.642 135.708 9.552 135.845 9.466 135.979 9.384 136.111 9.306 136.241 9.233 136.369 9.164 136.495 9.1 136.619 9.04 136.74 8.984 136.86 8.933 136.977 8.886 137.092 8.843 137.205 8.805 137.315 8.772" tool=coal13 ink=coal
+path "M135.435 10.888 135.538 10.792 135.639 10.699 135.74 10.608 135.839 10.519 135.936 10.432 136.033 10.347 136.127 10.265 136.221 10.185 136.313 10.107 136.404 10.031 136.493 9.958 136.581 9.887 136.668 9.818 136.753 9.751 136.837 9.687 136.919 9.625 137 9.566 137.08 9.508 137.158 9.453 137.235 9.401 137.31 9.35 137.385 9.302 137.457 9.256 137.529 9.213 137.599 9.172 137.667 9.133 137.734 9.097 137.8 9.063" tool=coal13 ink=coal
+path "M136.29 11.42 136.381 11.318 136.471 11.219 136.559 11.121 136.646 11.026 136.731 10.933 136.815 10.842 136.897 10.752 136.977 10.666 137.056 10.581 137.134 10.498 137.21 10.417 137.284 10.339 137.357 10.263 137.428 10.188 137.498 10.116 137.566 10.046 137.633 9.979 137.698 9.913 137.761 9.849 137.823 9.788 137.884 9.729 137.943 9.672 138 9.617 138.056 9.564 138.11 9.514 138.163 9.465 138.214 9.419 138.264 9.375" tool=coal13 ink=coal
+path "M134.671 15.162 134.892 14.878 135.108 14.601 135.318 14.331 135.523 14.066 135.722 13.809 135.915 13.557 136.103 13.312 136.285 13.074 136.461 12.842 136.631 12.617 136.796 12.398 136.955 12.186 137.108 11.981 137.255 11.782 137.397 11.59 137.532 11.405 137.662 11.226 137.786 11.054 137.904 10.889 138.017 10.731 138.123 10.58 138.224 10.435 138.318 10.297 138.407 10.166 138.49 10.042 138.567 9.925 138.638 9.815 138.703 9.711" tool=coal13 ink=coal
+path "M137.465 13.236 137.559 13.089 137.65 12.944 137.738 12.802 137.824 12.663 137.908 12.526 137.989 12.392 138.067 12.26 138.143 12.13 138.216 12.003 138.287 11.879 138.355 11.757 138.42 11.638 138.483 11.521 138.544 11.406 138.602 11.294 138.657 11.185 138.71 11.078 138.76 10.974 138.807 10.873 138.852 10.773 138.894 10.677 138.934 10.583 138.971 10.491 139.006 10.402 139.038 10.316 139.067 10.232 139.094 10.151 139.118 10.072" tool=coal13 ink=coal
+path "M136.254 17.129 136.468 16.809 136.675 16.494 136.875 16.186 137.068 15.883 137.254 15.587 137.432 15.296 137.604 15.012 137.768 14.734 137.925 14.461 138.075 14.195 138.217 13.935 138.352 13.681 138.48 13.434 138.601 13.192 138.714 12.956 138.819 12.727 138.918 12.504 139.009 12.287 139.092 12.076 139.168 11.872 139.237 11.674 139.298 11.481 139.351 11.296 139.397 11.116 139.436 10.943 139.467 10.776 139.49 10.615 139.506 10.46" tool=coal13 ink=coal
+path "M137.572 17.216 137.741 16.927 137.903 16.643 138.06 16.364 138.209 16.089 138.353 15.819 138.49 15.553 138.621 15.292 138.745 15.036 138.863 14.784 138.975 14.536 139.08 14.294 139.179 14.056 139.271 13.822 139.357 13.593 139.436 13.369 139.509 13.149 139.575 12.934 139.634 12.724 139.687 12.518 139.734 12.317 139.774 12.121 139.807 11.929 139.834 11.741 139.854 11.559 139.867 11.381 139.874 11.208 139.874 11.039 139.867 10.875" tool=coal13 ink=coal
+path "M139.826 14.651 139.867 14.516 139.906 14.381 139.943 14.248 139.978 14.116 140.011 13.986 140.042 13.856 140.071 13.728 140.098 13.601 140.123 13.475 140.146 13.351 140.166 13.227 140.185 13.105 140.202 12.985 140.216 12.865 140.229 12.746 140.239 12.629 140.247 12.513 140.253 12.398 140.258 12.285 140.26 12.173 140.26 12.062 140.257 11.952 140.253 11.843 140.247 11.735 140.238 11.629 140.228 11.524 140.215 11.42 140.201 11.318" tool=coal13 ink=coal
+path "M139.702 17.468 139.792 17.234 139.878 17.003 139.96 16.773 140.037 16.547 140.109 16.322 140.177 16.1 140.241 15.88 140.3 15.662 140.354 15.447 140.404 15.234 140.449 15.023 140.49 14.814 140.526 14.608 140.557 14.404 140.584 14.202 140.606 14.003 140.623 13.806 140.636 13.611 140.644 13.419 140.648 13.228 140.647 13.041 140.641 12.855 140.63 12.671 140.615 12.49 140.595 12.311 140.57 12.135 140.54 11.96 140.506 11.788" tool=coal13 ink=coal
+path "M139.957 19.214 140.065 18.935 140.167 18.657 140.263 18.382 140.354 18.11 140.439 17.84 140.519 17.572 140.593 17.307 140.661 17.044 140.723 16.783 140.779 16.525 140.83 16.269 140.875 16.016 140.914 15.765 140.947 15.517 140.974 15.271 140.995 15.027 141.01 14.785 141.02 14.547 141.023 14.31 141.021 14.076 141.012 13.844 140.998 13.614 140.977 13.387 140.951 13.162 140.918 12.94 140.88 12.719 140.835 12.502 140.784 12.286" tool=coal13 ink=coal
+path "M141.193 17.499 141.222 17.32 141.249 17.142 141.273 16.966 141.295 16.79 141.314 16.614 141.331 16.44 141.345 16.267 141.356 16.094 141.365 15.922 141.371 15.751 141.375 15.581 141.376 15.411 141.374 15.243 141.37 15.075 141.363 14.908 141.354 14.742 141.342 14.576 141.327 14.412 141.31 14.248 141.29 14.085 141.268 13.923 141.243 13.762 141.215 13.601 141.184 13.441 141.151 13.282 141.115 13.124 141.077 12.967 141.036 12.81" tool=coal13 ink=coal
+path "M140.551 22.367 140.677 22.02 140.796 21.674 140.908 21.331 141.012 20.99 141.11 20.65 141.2 20.313 141.282 19.977 141.358 19.643 141.426 19.311 141.486 18.981 141.539 18.653 141.585 18.327 141.623 18.003 141.653 17.68 141.676 17.36 141.691 17.041 141.698 16.724 141.698 16.409 141.69 16.096 141.674 15.785 141.65 15.475 141.618 15.168 141.579 14.862 141.532 14.558 141.476 14.256 141.413 13.955 141.341 13.657 141.262 13.36" tool=coal13 ink=coal
+path "M141.488 21.719 141.557 21.429 141.62 21.14 141.679 20.852 141.733 20.564 141.782 20.278 141.825 19.992 141.864 19.708 141.897 19.424 141.926 19.141 141.949 18.859 141.967 18.578 141.98 18.298 141.988 18.019 141.99 17.74 141.987 17.463 141.979 17.186 141.966 16.91 141.947 16.635 141.923 16.361 141.894 16.088 141.86 15.816 141.819 15.544 141.774 15.274 141.723 15.004 141.667 14.735 141.605 14.467 141.538 14.199 141.465 13.933" tool=coal13 ink=coal
+path "M141.88 22.51 141.936 22.218 141.988 21.927 142.036 21.637 142.078 21.346 142.116 21.057 142.149 20.768 142.178 20.479 142.202 20.191 142.221 19.903 142.235 19.616 142.244 19.329 142.249 19.043 142.248 18.757 142.243 18.472 142.233 18.187 142.218 17.903 142.198 17.619 142.173 17.336 142.143 17.053 142.108 16.771 142.068 16.489 142.023 16.207 141.973 15.926 141.918 15.645 141.858 15.365 141.793 15.085 141.722 14.806 141.647 14.527" tool=coal13 ink=coal
+path "M141.997 24.425 142.068 24.09 142.132 23.756 142.192 23.423 142.246 23.089 142.294 22.756 142.337 22.423 142.374 22.09 142.405 21.757 142.431 21.424 142.452 21.092 142.466 20.76 142.475 20.428 142.478 20.096 142.475 19.765 142.466 19.433 142.452 19.102 142.431 18.771 142.405 18.44 142.372 18.11 142.334 17.779 142.29 17.449 142.239 17.119 142.183 16.789 142.121 16.459 142.052 16.129 141.977 15.799 141.896 15.47 141.809 15.141" tool=coal13 ink=coal
+path "M142.193 25.847 142.266 25.49 142.332 25.132 142.393 24.775 142.448 24.417 142.497 24.059 142.54 23.7 142.578 23.342 142.61 22.983 142.635 22.624 142.655 22.265 142.669 21.906 142.677 21.547 142.679 21.188 142.674 20.828 142.664 20.468 142.647 20.108 142.624 19.748 142.595 19.387 142.56 19.026 142.518 18.665 142.471 18.304 142.416 17.943 142.356 17.582 142.288 17.22 142.215 16.858 142.135 16.496 142.048 16.133 141.955 15.77" tool=coal13 ink=coal
+path "M142.047 28.657 142.154 28.23 142.253 27.802 142.345 27.373 142.43 26.944 142.507 26.513 142.577 26.082 142.639 25.651 142.693 25.218 142.74 24.785 142.779 24.351 142.81 23.917 142.834 23.481 142.849 23.045 142.856 22.608 142.855 22.171 142.847 21.733 142.83 21.294 142.804 20.854 142.771 20.413 142.729 19.972 142.679 19.53 142.62 19.087 142.553 18.643 142.477 18.199 142.393 17.754 142.3 17.308 142.198 16.861 142.088 16.414" tool=coal13 ink=coal
+path "M93 76 Q113 69 133 53 Q148 45 144 56 Q135 73 94 80" tool=coalquill ink=coal F=[0:0.764 0.167:0.529 0.333:0.426 0.5:0.764 0.667:0.41 0.833:0.529 1:0.664]
+path "M94 76.5 Q123 64 138 51" tool=coal15 ink=coal
+path "M94 76.96 Q123 65.12 138.72 51.74" tool=coal18 ink=coal
+path "M94 77.42 Q123 66.24 139.44 52.48" tool=coal22 ink=coal
+path "M94 77.88 Q123 67.36 140.16 53.22" tool=coal25 ink=coal
+path "M94 78.34 Q123 68.48 140.88 53.96" tool=coal28 ink=coal
+path "M94 78.8 Q123 69.6 141.6 54.7" tool=coal32 ink=coal
+path "M94 79.26 Q123 70.72 142.32 55.44" tool=coal35 ink=coal
+path "M94 79.72 Q123 71.84 143.04 56.18" tool=coal38 ink=coal
+path "M107 70.4 108 74 109.2 75.9" tool=coal18 ink=coal
+path "M108.86 69.525 109.86 73.125 111.06 75.025" tool=coal18 ink=coal
+path "M110.72 68.649 111.72 72.249 112.92 74.149" tool=coal18 ink=coal
+path "M112.58 67.774 113.58 71.374 114.78 73.274" tool=coal18 ink=coal
+path "M114.44 66.899 115.44 70.499 116.64 72.399" tool=coal18 ink=coal
+path "M116.3 66.024 117.3 69.624 118.5 71.524" tool=coal18 ink=coal
+path "M118.16 65.148 119.16 68.748 120.36 70.648" tool=coal18 ink=coal
+path "M120.02 64.273 121.02 67.873 122.22 69.773" tool=coal18 ink=coal
+path "M121.88 63.398 122.88 66.998 124.08 68.898" tool=coal18 ink=coal
+path "M123.74 62.522 124.74 66.122 125.94 68.022" tool=coal18 ink=coal
+path "M125.6 61.647 126.6 65.247 127.8 67.147" tool=coal18 ink=coal
+path "M127.46 60.772 128.46 64.372 129.66 66.272" tool=coal18 ink=coal
+path "M129.32 59.896 130.32 63.496 131.52 65.396" tool=coal18 ink=coal
+path "M131.18 59.021 132.18 62.621 133.38 64.521" tool=coal18 ink=coal
+path "M133.04 58.146 134.04 61.746 135.24 63.646" tool=coal18 ink=coal
+path "M134.9 57.271 135.9 60.871 137.1 62.771" tool=coal18 ink=coal
+path "M136.76 56.395 137.76 59.995 138.96 61.895" tool=coal18 ink=coal
+path "M138.62 55.52 139.62 59.12 140.82 61.02" tool=coal18 ink=coal
+
+# Eaves and ears.
+path "M79 47 Q76 37 83 28 C94 13 83 8 80 17" tool=coalquill ink=coal F=[0:0.795 0.25:0.732 0.5:0.399 0.75:0.456 1:1.095]
+path "M83 29 Q95 21 85 11" tool=coalquill ink=coal F=[0:0.507 0.5:0.353 1:0.125]
+path "M80 20 Q76 14 82 11" tool=coalquill ink=coal F=[0:0.018 0.5:0.59 1:0.08]
+path "M82 29 84.5 26" tool=coal19 ink=coal
+path "M81.34 30.25 83.84 27.25" tool=coal19 ink=coal
+path "M80.68 31.5 83.18 28.5" tool=coal19 ink=coal
+path "M80.02 32.75 82.52 29.75" tool=coal19 ink=coal
+path "M79.36 34 81.86 31" tool=coal19 ink=coal
+path "M78.7 35.25 81.2 32.25" tool=coal19 ink=coal
+path "M78.04 36.5 80.54 33.5" tool=coal19 ink=coal
+path "M77.38 37.75 79.88 34.75" tool=coal19 ink=coal
+path "M87 51 87 36" tool=coal80 ink=coal
+path "M88 51 88 36" tool=coal80 ink=coal
+path "M89 51 89 36" tool=coal80 ink=coal
+path "M90 51 90 36" tool=coal80 ink=coal
+path "M86 36 91 36" tool=coal180 ink=coal
+path "M86 34.4 91 34.4" tool=coal55 ink=coal
+path "M88.4 34 88.4 27" tool=coal55 ink=coal
+path "M88.379 28 88.422 28" tool=blood148 ink=blood speed=14
+
+# Three tibiae. The back pair take the load.
+path "M92 83 119 73" tool=coalquill ink=coal F=[0:1.416 0.333:1.35 0.667:0.748 1:0.795]
+path "M119 73 137 85" tool=coalquill ink=coal F=[0:0.808 0.25:1.131 0.5:0.966 0.75:0.758 1:0.912]
+path "M137 85 140 100" tool=coalquill ink=coal F=[0:0.884 0.333:0.542 0.667:0.57 1:0.451]
+path "M118.979 73 119.022 73" tool=coal290 ink=coal speed=14
+path "M116.5 73 A2.5 2.5 0 1 1 121.5 73 A2.5 2.5 0 1 1 116.5 73" tool=coal51 ink=coal
+path "M136.979 85 137.022 85" tool=coal275 ink=coal speed=14
+path "M134.91 85 A2.09 2.09 0 1 1 139.09 85 A2.09 2.09 0 1 1 134.91 85" tool=coal32 ink=coal
+path "M113.703 74.962 114.249 70.967" tool=coal22 ink=coal
+path "M102.207 79.219 103.095 76.146" tool=coal22 ink=coal
+path "M97.232 81.062 100.24 83.713" tool=coal33 ink=coal
+path "M116.038 74.097 116.689 70.385" tool=coal22 ink=coal
+path "M109.458 76.534 109.898 72.252" tool=coal22 ink=coal
+path "M112.845 75.28 113.467 71.489" tool=coal15 ink=coal
+path "M101.752 79.388 102.729 76.556" tool=coal22 ink=coal
+path "M105.269 78.086 108.194 80.513" tool=coal22 ink=coal
+path "M112.831 75.285 115.686 77.524" tool=coal15 ink=coal
+path "M105.337 78.06 108.367 80.77" tool=coal15 ink=coal
+path "M115.65 74.241 116.238 70.359" tool=coal22 ink=coal
+path "M111.919 75.623 112.606 72.008" tool=coal33 ink=coal
+path "M93.6 81.3 120.3 71.85" tool=coal26 ink=coal
+path "M129.38 79.92 132.043 79.349" tool=coal15 ink=coal
+path "M130.85 80.9 130.517 84.825" tool=coal22 ink=coal
+path "M125.894 77.596 129.391 75.776" tool=coal33 ink=coal
+path "M128.125 79.083 130.716 78.621" tool=coal33 ink=coal
+path "M126.157 77.771 128.879 77.113" tool=coal33 ink=coal
+path "M129.234 79.822 129.257 83.213" tool=coal15 ink=coal
+path "M131.58 81.387 131.357 85.147" tool=coal22 ink=coal
+path "M121.543 74.695 124.632 73.486" tool=coal33 ink=coal
+path "M122.242 75.162 121.856 79.167" tool=coal22 ink=coal
+path "M121.962 74.975 124.431 74.697" tool=coal15 ink=coal
+path "M123.014 75.676 126.757 73.485" tool=coal15 ink=coal
+path "M132.053 81.702 131.843 85.442" tool=coal15 ink=coal
+path "M120.6 71.3 138.3 83.85" tool=coal26 ink=coal
+path "M137.423 87.114 141.434 88.249" tool=coal22 ink=coal
+path "M138.68 93.399 141.735 94.726" tool=coal15 ink=coal
+path "M138.139 90.695 135.763 93.108" tool=coal15 ink=coal
+path "M138.656 93.279 140.842 94.779" tool=coal33 ink=coal
+path "M137.549 87.744 140.313 89.129" tool=coal33 ink=coal
+path "M137.541 87.707 136.115 89.93" tool=coal15 ink=coal
+path "M137.301 86.503 140.679 87.765" tool=coal15 ink=coal
+path "M138.317 91.584 140.308 93.123" tool=coal33 ink=coal
+path "M137.497 87.483 140.913 88.737" tool=coal33 ink=coal
+path "M137.898 89.488 136.631 91.679" tool=coal22 ink=coal
+path "M138.412 92.058 141.493 93.379" tool=coal15 ink=coal
+path "M139.87 99.351 137.33 101.796" tool=coal15 ink=coal
+path "M138.6 83.3 141.3 98.85" tool=coal26 ink=coal
+path "M140 100 Q142.7 102.3 141.6 104.5" tool=coalquill ink=coal F=[0:0.394 0.5:0.57 1:0.018]
+path "M140 100 Q137.3 102.3 138.4 104.5" tool=coalquill ink=coal F=[0:0.394 0.5:0.57 1:0.018]
+path "M90 88 115 90" tool=coalquill ink=coal F=[0:1.416 0.333:1.35 0.667:0.748 1:0.795]
+path "M115 90 124 107" tool=coalquill ink=coal F=[0:0.808 0.25:1.131 0.5:0.966 0.75:0.758 1:0.912]
+path "M124 107 122 118" tool=coalquill ink=coal F=[0:0.884 0.333:0.542 0.667:0.57 1:0.451]
+path "M114.979 90 115.022 90" tool=coal290 ink=coal speed=14
+path "M112.5 90 A2.5 2.5 0 1 1 117.5 90 A2.5 2.5 0 1 1 112.5 90" tool=coal51 ink=coal
+path "M123.979 107 124.022 107" tool=coal275 ink=coal speed=14
+path "M121.91 107 A2.09 2.09 0 1 1 126.09 107 A2.09 2.09 0 1 1 121.91 107" tool=coal32 ink=coal
+path "M95.53 88.442 97.252 90.734" tool=coal22 ink=coal
+path "M95.86 88.469 97.57 90.914" tool=coal33 ink=coal
+path "M113.526 89.882 115.69 86.652" tool=coal33 ink=coal
+path "M101.072 88.886 102.777 91.405" tool=coal15 ink=coal
+path "M96.375 88.51 98.097 90.809" tool=coal22 ink=coal
+path "M96.961 88.557 98.653 91.236" tool=coal15 ink=coal
+path "M96.814 88.545 98.953 85.639" tool=coal15 ink=coal
+path "M110.993 89.679 113.028 88.065" tool=coal33 ink=coal
+path "M107.053 89.364 109.201 86.335" tool=coal15 ink=coal
+path "M97.977 88.638 99.62 91.938" tool=coal33 ink=coal
+path "M104.837 89.187 106.426 93.153" tool=coal22 ink=coal
+path "M103.782 89.103 105.375 93.019" tool=coal15 ink=coal
+path "M91.6 86.3 116.3 88.85" tool=coal26 ink=coal
+path "M117.913 95.502 116.728 98.279" tool=coal15 ink=coal
+path "M122.804 104.74 126.049 105.171" tool=coal33 ink=coal
+path "M119.133 97.806 121.613 98.643" tool=coal15 ink=coal
+path "M120.199 99.82 122.655 100.669" tool=coal33 ink=coal
+path "M117.683 95.067 116.207 97.999" tool=coal15 ink=coal
+path "M122.878 104.881 121.617 107.698" tool=coal33 ink=coal
+path "M119.347 98.21 122.597 98.639" tool=coal22 ink=coal
+path "M118.35 96.328 115.982 99.732" tool=coal22 ink=coal
+path "M116.635 93.087 115.998 95.574" tool=coal22 ink=coal
+path "M117.834 95.354 115.944 98.505" tool=coal22 ink=coal
+path "M120.411 100.22 123.641 100.66" tool=coal33 ink=coal
+path "M119.346 98.208 117.344 101.417" tool=coal15 ink=coal
+path "M116.6 88.3 125.3 105.85" tool=coal26 ink=coal
+path "M123.572 109.355 125.86 111.702" tool=coal22 ink=coal
+path "M123.006 112.47 124.781 114.724" tool=coal33 ink=coal
+path "M122.581 114.806 124.19 117.03" tool=coal15 ink=coal
+path "M123.176 111.532 126.03 113.982" tool=coal15 ink=coal
+path "M122.665 114.343 125.118 116.72" tool=coal15 ink=coal
+path "M122.067 117.632 119.967 119.181" tool=coal33 ink=coal
+path "M122.476 115.384 119.675 116.806" tool=coal22 ink=coal
+path "M122.703 114.135 119.752 115.529" tool=coal15 ink=coal
+path "M122.821 113.487 119.25 114.769" tool=coal33 ink=coal
+path "M123.341 110.623 119.395 111.836" tool=coal33 ink=coal
+path "M123.339 110.638 126.458 113.136" tool=coal15 ink=coal
+path "M123.266 111.036 119.707 112.32" tool=coal22 ink=coal
+path "M125.6 105.3 123.3 116.85" tool=coal26 ink=coal
+path "M122 118 Q124.7 120.3 123.6 122.5" tool=coalquill ink=coal F=[0:0.394 0.5:0.57 1:0.018]
+path "M122 118 Q119.3 120.3 120.4 122.5" tool=coalquill ink=coal F=[0:0.394 0.5:0.57 1:0.018]
+path "M85 92 99 100" tool=coalquill ink=coal F=[0:1.416 0.333:1.35 0.667:0.748 1:0.795]
+path "M99 100 100 120" tool=coalquill ink=coal F=[0:0.808 0.25:1.131 0.5:0.966 0.75:0.758 1:0.912]
+path "M100 120 96 128" tool=coalquill ink=coal F=[0:0.884 0.333:0.542 0.667:0.57 1:0.451]
+path "M98.979 100 99.022 100" tool=coal290 ink=coal speed=14
+path "M96.5 100 A2.5 2.5 0 1 1 101.5 100 A2.5 2.5 0 1 1 96.5 100" tool=coal51 ink=coal
+path "M99.979 120 100.022 120" tool=coal275 ink=coal speed=14
+path "M97.91 120 A2.09 2.09 0 1 1 102.09 120 A2.09 2.09 0 1 1 97.91 120" tool=coal32 ink=coal
+path "M97.962 99.407 101.371 97.27" tool=coal15 ink=coal
+path "M92.158 96.09 94.73 95.419" tool=coal33 ink=coal
+path "M95.747 98.141 98.707 96.79" tool=coal22 ink=coal
+path "M97.535 99.163 100.372 98.028" tool=coal22 ink=coal
+path "M91.687 95.821 91.976 99.145" tool=coal33 ink=coal
+path "M89.884 94.791 90.4 97.718" tool=coal33 ink=coal
+path "M89.535 94.591 91.991 94.121" tool=coal22 ink=coal
+path "M94.63 97.503 94.452 101.644" tool=coal15 ink=coal
+path "M94.183 97.247 97.153 95.879" tool=coal33 ink=coal
+path "M86.233 92.705 89.316 91.14" tool=coal15 ink=coal
+path "M86.777 93.016 89.321 92.394" tool=coal33 ink=coal
+path "M86.804 93.031 90.055 91.172" tool=coal33 ink=coal
+path "M86.6 90.3 100.3 98.85" tool=coal26 ink=coal
+path "M99.529 110.574 102.091 112.349" tool=coal33 ink=coal
+path "M99.133 102.669 101.919 104.432" tool=coal15 ink=coal
+path "M99.231 104.613 96.943 106.63" tool=coal33 ink=coal
+path "M99.483 109.663 102.373 111.421" tool=coal15 ink=coal
+path "M99.462 109.233 102.276 110.994" tool=coal22 ink=coal
+path "M99.858 117.151 103.354 118.879" tool=coal22 ink=coal
+path "M99.498 109.97 102.645 111.715" tool=coal22 ink=coal
+path "M99.759 115.173 97.73 117.177" tool=coal15 ink=coal
+path "M99.224 104.487 95.704 106.565" tool=coal33 ink=coal
+path "M99.889 117.782 102.315 119.563" tool=coal15 ink=coal
+path "M99.661 113.228 95.84 115.321" tool=coal15 ink=coal
+path "M99.25 104.995 97.613 106.979" tool=coal15 ink=coal
+path "M100.6 98.3 101.3 118.85" tool=coal26 ink=coal
+path "M98.576 122.847 100.877 126.122" tool=coal33 ink=coal
+path "M98.467 123.065 94.225 123.068" tool=coal15 ink=coal
+path "M97.758 124.484 94.796 125.127" tool=coal33 ink=coal
+path "M96.372 127.255 98.479 130.433" tool=coal15 ink=coal
+path "M96.94 126.119 93.618 126.582" tool=coal15 ink=coal
+path "M99.012 121.976 95.647 122.418" tool=coal33 ink=coal
+path "M98.168 123.663 99.004 126.205" tool=coal33 ink=coal
+path "M96.126 127.748 93.523 128.571" tool=coal22 ink=coal
+path "M97.45 125.1 99.536 128.267" tool=coal15 ink=coal
+path "M97.325 125.351 93.268 125.447" tool=coal15 ink=coal
+path "M97.372 125.256 98.093 127.74" tool=coal22 ink=coal
+path "M99.648 120.703 101.921 123.964" tool=coal15 ink=coal
+path "M101.6 118.3 97.3 126.85" tool=coal26 ink=coal
+path "M96 128 Q98.7 130.3 97.6 132.5" tool=coalquill ink=coal F=[0:0.394 0.5:0.57 1:0.018]
+path "M96 128 Q93.3 130.3 94.4 132.5" tool=coalquill ink=coal F=[0:0.394 0.5:0.57 1:0.018]
+
+# Paint the front red. Leave a bare almond of paper at the upper window.
+refill blood200 blood dwell=.5
+path "M72.94 42.4 79.06 42.4" tool=blood200 ink=blood
+path "M71.527 43.97 80.473 43.97" tool=blood200 ink=blood
+path "M70.114 45.54 81.886 45.54" tool=blood200 ink=blood
+path "M68.701 47.11 83.299 47.11" tool=blood200 ink=blood
+path "M67.288 48.68 84.712 48.68" tool=blood200 ink=blood
+path "M65.875 50.25 86.125 50.25" tool=blood200 ink=blood
+path "M64.462 51.82 87.538 51.82" tool=blood200 ink=blood
+path "M63.049 53.39 88.951 53.39" tool=blood200 ink=blood
+path "M71.205 54.96 61.636 54.96" tool=blood200 ink=blood
+path "M80.795 54.96 90.364 54.96" tool=blood200 ink=blood
+path "M68.527 56.53 60.223 56.53" tool=blood200 ink=blood
+path "M83.473 56.53 91.777 56.53" tool=blood200 ink=blood
+path "M66.623 58.1 60.15 58.1" tool=blood200 ink=blood
+path "M85.377 58.1 91.85 58.1" tool=blood200 ink=blood
+path "M65.061 59.67 60.15 59.67" tool=blood200 ink=blood
+path "M86.939 59.67 91.85 59.67" tool=blood200 ink=blood
+path "M63.704 61.24 60.15 61.24" tool=blood200 ink=blood
+path "M88.296 61.24 91.85 61.24" tool=blood200 ink=blood
+path "M63.744 62.81 60.15 62.81" tool=blood200 ink=blood
+path "M88.256 62.81 91.85 62.81" tool=blood200 ink=blood
+path "M65.107 64.38 60.15 64.38" tool=blood200 ink=blood
+path "M86.893 64.38 91.85 64.38" tool=blood200 ink=blood
+path "M66.677 65.95 60.15 65.95" tool=blood200 ink=blood
+path "M85.323 65.95 91.85 65.95" tool=blood200 ink=blood
+path "M68.596 67.52 60.15 67.52" tool=blood200 ink=blood
+path "M83.404 67.52 91.85 67.52" tool=blood200 ink=blood
+path "M71.318 69.09 60.15 69.09" tool=blood200 ink=blood
+path "M80.682 69.09 91.85 69.09" tool=blood200 ink=blood
+path "M60.15 70.66 91.85 70.66" tool=blood200 ink=blood
+path "M60.15 72.23 91.85 72.23" tool=blood200 ink=blood
+path "M60.15 73.8 91.85 73.8" tool=blood200 ink=blood
+path "M60.15 75.37 91.85 75.37" tool=blood200 ink=blood
+path "M60.15 76.94 91.85 76.94" tool=blood200 ink=blood
+path "M60.15 78.51 91.85 78.51" tool=blood200 ink=blood
+path "M60.15 80.08 91.85 80.08" tool=blood200 ink=blood
+path "M60.15 81.65 91.85 81.65" tool=blood200 ink=blood
+path "M60.15 83.22 91.85 83.22" tool=blood200 ink=blood
+path "M60.15 84.79 91.85 84.79" tool=blood200 ink=blood
+path "M60.15 86.36 91.85 86.36" tool=blood200 ink=blood
+path "M60.15 87.93 91.85 87.93" tool=blood200 ink=blood
+path "M60.15 89.5 91.85 89.5" tool=blood200 ink=blood
+wait 4s
+refill coal110 coal dwell=.5
+path "M76 39 57 60" tool=coal110 ink=coal
+path "M75.1 39 56.1 60" tool=coal110 ink=coal
+path "M74.2 39 55.2 60" tool=coal110 ink=coal
+path "M73.3 39 54.3 60" tool=coal110 ink=coal
+refill coal60 coal dwell=.5
+path "M76 45 60.3 63" tool=coal60 ink=coal
+path "M75 43.12 75 45.12" tool=coal22 ink=coal
+path "M74 44.24 74 46.24" tool=coal22 ink=coal
+path "M73 45.36 73 47.36" tool=coal22 ink=coal
+path "M72 46.48 72 48.48" tool=coal22 ink=coal
+path "M71 47.6 71 49.6" tool=coal22 ink=coal
+path "M70 48.72 70 50.72" tool=coal22 ink=coal
+path "M69 49.84 69 51.84" tool=coal22 ink=coal
+path "M68 50.96 68 52.96" tool=coal22 ink=coal
+path "M67 52.08 67 54.08" tool=coal22 ink=coal
+path "M66 53.2 66 55.2" tool=coal22 ink=coal
+path "M65 54.32 65 56.32" tool=coal22 ink=coal
+path "M64 55.44 64 57.44" tool=coal22 ink=coal
+path "M63 56.56 63 58.56" tool=coal22 ink=coal
+path "M62 57.68 62 59.68" tool=coal22 ink=coal
+refill coal220 coal dwell=.5
+path "M76 38 54.7 60" tool=coal220 ink=coal
+refill coal145 coal dwell=.5
+path "M59.3 56 59.3 92" tool=coal145 ink=coal
+refill coal42 coal dwell=.5
+path "M60.75 62 60.75 92" tool=coal42 ink=coal
+refill coal41 coal dwell=.5
+path "M61.6 62 59.2 62" tool=coal41 ink=coal
+path "M61.6 63.8 59.2 63.8" tool=coal41 ink=coal
+path "M61.6 65.6 59.2 65.6" tool=coal41 ink=coal
+path "M61.6 67.4 59.2 67.4" tool=coal41 ink=coal
+path "M61.6 69.2 59.2 69.2" tool=coal41 ink=coal
+path "M61.6 71 59.2 71" tool=coal41 ink=coal
+path "M61.6 72.8 59.2 72.8" tool=coal41 ink=coal
+path "M68.3 72.8 61 72.8" tool=coal21 ink=coal
+path "M61.6 74.6 59.2 74.6" tool=coal41 ink=coal
+path "M68.3 74.6 61 74.6" tool=coal21 ink=coal
+path "M61.6 76.4 59.2 76.4" tool=coal41 ink=coal
+path "M68.3 76.4 61 76.4" tool=coal21 ink=coal
+path "M61.6 78.2 59.2 78.2" tool=coal41 ink=coal
+path "M68.3 78.2 61 78.2" tool=coal21 ink=coal
+path "M61.6 80 59.2 80" tool=coal41 ink=coal
+path "M68.3 80 61 80" tool=coal21 ink=coal
+path "M61.6 81.8 59.2 81.8" tool=coal41 ink=coal
+path "M68.3 81.8 61 81.8" tool=coal21 ink=coal
+path "M61.6 83.6 59.2 83.6" tool=coal41 ink=coal
+path "M68.3 83.6 61 83.6" tool=coal21 ink=coal
+path "M61.6 85.4 59.2 85.4" tool=coal41 ink=coal
+path "M68.3 85.4 61 85.4" tool=coal21 ink=coal
+path "M61.6 87.2 59.2 87.2" tool=coal41 ink=coal
+path "M68.3 87.2 61 87.2" tool=coal21 ink=coal
+path "M61.6 89 59.2 89" tool=coal41 ink=coal
+path "M68.3 89 61 89" tool=coal21 ink=coal
+path "M67 77 67 85" tool=coal110 ink=coal
+path "M66 77 66 85" tool=coal110 ink=coal
+path "M65 77 65 85" tool=coal110 ink=coal
+path "M64 77 64 85" tool=coal110 ink=coal
+refill coal74 coal dwell=.5
+path "M68 75.9 62.9 75.9" tool=coal74 ink=coal
+path "M68 86.2 62.9 86.2" tool=coal74 ink=coal
+refill coal44 coal dwell=.5
+path "M68 92 70 95" tool=coal44 ink=coal
+path "M66.85 92 68.9 94.76" tool=coal44 ink=coal
+path "M65.7 92 67.8 94.52" tool=coal44 ink=coal
+path "M64.55 92 66.7 94.28" tool=coal44 ink=coal
+path "M63.4 92 65.6 94.04" tool=coal44 ink=coal
+path "M62.25 92 64.5 93.8" tool=coal44 ink=coal
+path "M61.1 92 63.4 93.56" tool=coal44 ink=coal
+path "M59.95 92 62.3 93.32" tool=coal44 ink=coal
+path "M58.8 92 61.2 93.08" tool=coal44 ink=coal
+path "M57.65 92 60.1 92.84" tool=coal44 ink=coal
+path "M76 39 95 60" tool=coal110 ink=coal
+path "M76.9 39 95.9 60" tool=coal110 ink=coal
+path "M77.8 39 96.8 60" tool=coal110 ink=coal
+path "M78.7 39 97.7 60" tool=coal110 ink=coal
+path "M76 45 91.7 63" tool=coal60 ink=coal
+path "M77 43.12 77 45.12" tool=coal22 ink=coal
+path "M78 44.24 78 46.24" tool=coal22 ink=coal
+path "M79 45.36 79 47.36" tool=coal22 ink=coal
+path "M80 46.48 80 48.48" tool=coal22 ink=coal
+path "M81 47.6 81 49.6" tool=coal22 ink=coal
+path "M82 48.72 82 50.72" tool=coal22 ink=coal
+path "M83 49.84 83 51.84" tool=coal22 ink=coal
+path "M84 50.96 84 52.96" tool=coal22 ink=coal
+path "M85 52.08 85 54.08" tool=coal22 ink=coal
+path "M86 53.2 86 55.2" tool=coal22 ink=coal
+path "M87 54.32 87 56.32" tool=coal22 ink=coal
+path "M88 55.44 88 57.44" tool=coal22 ink=coal
+path "M89 56.56 89 58.56" tool=coal22 ink=coal
+path "M90 57.68 90 59.68" tool=coal22 ink=coal
+path "M76 38 97.3 60" tool=coal220 ink=coal
+path "M92.7 56 92.7 92" tool=coal145 ink=coal
+path "M91.25 62 91.25 92" tool=coal42 ink=coal
+path "M90.4 62 92.8 62" tool=coal41 ink=coal
+path "M90.4 63.8 92.8 63.8" tool=coal41 ink=coal
+path "M90.4 65.6 92.8 65.6" tool=coal41 ink=coal
+path "M90.4 67.4 92.8 67.4" tool=coal41 ink=coal
+path "M90.4 69.2 92.8 69.2" tool=coal41 ink=coal
+path "M90.4 71 92.8 71" tool=coal41 ink=coal
+path "M90.4 72.8 92.8 72.8" tool=coal41 ink=coal
+path "M83.7 72.8 91 72.8" tool=coal21 ink=coal
+path "M90.4 74.6 92.8 74.6" tool=coal41 ink=coal
+path "M83.7 74.6 91 74.6" tool=coal21 ink=coal
+path "M90.4 76.4 92.8 76.4" tool=coal41 ink=coal
+path "M83.7 76.4 91 76.4" tool=coal21 ink=coal
+path "M90.4 78.2 92.8 78.2" tool=coal41 ink=coal
+path "M83.7 78.2 91 78.2" tool=coal21 ink=coal
+path "M90.4 80 92.8 80" tool=coal41 ink=coal
+path "M83.7 80 91 80" tool=coal21 ink=coal
+path "M90.4 81.8 92.8 81.8" tool=coal41 ink=coal
+path "M83.7 81.8 91 81.8" tool=coal21 ink=coal
+path "M90.4 83.6 92.8 83.6" tool=coal41 ink=coal
+path "M83.7 83.6 91 83.6" tool=coal21 ink=coal
+path "M90.4 85.4 92.8 85.4" tool=coal41 ink=coal
+path "M83.7 85.4 91 85.4" tool=coal21 ink=coal
+path "M90.4 87.2 92.8 87.2" tool=coal41 ink=coal
+path "M83.7 87.2 91 87.2" tool=coal21 ink=coal
+path "M90.4 89 92.8 89" tool=coal41 ink=coal
+path "M83.7 89 91 89" tool=coal21 ink=coal
+path "M85 77 85 85" tool=coal110 ink=coal
+path "M86 77 86 85" tool=coal110 ink=coal
+path "M87 77 87 85" tool=coal110 ink=coal
+path "M88 77 88 85" tool=coal110 ink=coal
+path "M84 75.9 89.1 75.9" tool=coal74 ink=coal
+path "M84 86.2 89.1 86.2" tool=coal74 ink=coal
+path "M84 92 82 95" tool=coal44 ink=coal
+path "M85.15 92 83.1 94.76" tool=coal44 ink=coal
+path "M86.3 92 84.2 94.52" tool=coal44 ink=coal
+path "M87.45 92 85.3 94.28" tool=coal44 ink=coal
+path "M88.6 92 86.4 94.04" tool=coal44 ink=coal
+path "M89.75 92 87.5 93.8" tool=coal44 ink=coal
+path "M90.9 92 88.6 93.56" tool=coal44 ink=coal
+path "M92.05 92 89.7 93.32" tool=coal44 ink=coal
+path "M93.2 92 90.8 93.08" tool=coal44 ink=coal
+path "M94.35 92 91.9 92.84" tool=coal44 ink=coal
+refill coal148 coal dwell=.5
+path "M58.4 91.4 93.6 91.4" tool=coal148 ink=coal
+path "M74.08 50.6 A1.92 1.92 0 1 1 77.92 50.6 A1.92 1.92 0 1 1 74.08 50.6" tool=coal74 ink=coal
+refill coal150 coal dwell=.5
+path "M75.979 50.6 76.022 50.6" tool=coal150 ink=coal speed=14
+path "M63 62 Q76 48 89 62 Q76 76 63 62" tool=coal78 ink=coal
+path "M63 62 Q75 49 89 62" tool=coalquill ink=coal F=[0:0.321 0.25:0.934 0.5:0.732 0.75:0.55 1:0.235]
+path "M63 62 Q76 74 89 62" tool=coalquill ink=coal F=[0:0.018 0.333:0.529 0.667:0.377 1:0.157]
+refill coal34 coal dwell=.5
+path "M65 59.961 62.47 57.464" tool=coal34 ink=coal
+path "M66.6 58.623 64.438 56.419" tool=coal34 ink=coal
+path "M68.2 57.494 66.406 54.378" tool=coal34 ink=coal
+path "M69.8 56.576 68.374 53.924" tool=coal34 ink=coal
+path "M71.4 55.868 70.342 52.674" tool=coal34 ink=coal
+path "M73 55.369 72.31 52.148" tool=coal34 ink=coal
+path "M74.6 55.08 74.278 52.289" tool=coal34 ink=coal
+path "M76.2 55.002 76.246 51.836" tool=coal34 ink=coal
+path "M77.8 55.133 78.214 52.233" tool=coal34 ink=coal
+path "M79.4 55.474 80.182 51.76" tool=coal34 ink=coal
+path "M81 56.025 82.15 53.842" tool=coal34 ink=coal
+path "M82.6 56.786 84.118 53.59" tool=coal34 ink=coal
+path "M84.2 57.757 86.086 54.288" tool=coal34 ink=coal
+path "M85.8 58.938 88.054 56.025" tool=coal34 ink=coal
+path "M87.4 60.328 90.022 56.809" tool=coal34 ink=coal
+path "M69.58 61.9 A6.42 6.42 0 1 1 82.42 61.9 A6.42 6.42 0 1 1 69.58 61.9" tool=coal51 ink=coal
+path "M70.25 61.9 A5.75 5.75 0 1 1 81.75 61.9 A5.75 5.75 0 1 1 70.25 61.9" tool=coal24 ink=coal
+path "M79.1 61.9 80.857 61.9" tool=coal19 ink=coal
+path "M79.083 62.224 82.078 62.453" tool=coal19 ink=coal
+path "M79.032 62.545 82.036 63.177" tool=coal19 ink=coal
+path "M78.948 62.858 81.618 63.755" tool=coal19 ink=coal
+path "M78.832 63.161 81.613 64.146" tool=coal19 ink=coal
+path "M78.685 63.45 81.226 64.319" tool=coal19 ink=coal
+path "M78.508 63.722 80.34 65.356" tool=coal19 ink=coal
+path "M78.304 63.974 80.217 65.325" tool=coal19 ink=coal
+path "M78.074 64.204 79.545 66.274" tool=coal19 ink=coal
+path "M77.822 64.408 79.072 65.698" tool=coal19 ink=coal
+path "M77.55 64.585 79.071 66.572" tool=coal19 ink=coal
+path "M77.261 64.732 77.969 67.167" tool=coal19 ink=coal
+path "M76.958 64.848 77.909 67.232" tool=coal19 ink=coal
+path "M76.645 64.932 77.279 66.672" tool=coal19 ink=coal
+path "M76.324 64.983 76.491 67.332" tool=coal19 ink=coal
+path "M76 65 76 67.569" tool=coal19 ink=coal
+path "M75.676 64.983 75.519 66.868" tool=coal19 ink=coal
+path "M75.355 64.932 74.911 67.602" tool=coal19 ink=coal
+path "M75.042 64.848 74.116 66.914" tool=coal19 ink=coal
+path "M74.739 64.732 74.052 66.832" tool=coal19 ink=coal
+path "M74.45 64.585 73.25 66.091" tool=coal19 ink=coal
+path "M74.178 64.408 73.143 65.562" tool=coal19 ink=coal
+path "M73.926 64.204 72.424 66.343" tool=coal19 ink=coal
+path "M73.696 63.974 72.417 65.904" tool=coal19 ink=coal
+path "M73.492 63.722 71.27 64.849" tool=coal19 ink=coal
+path "M73.315 63.45 71.826 64.821" tool=coal19 ink=coal
+path "M73.168 63.161 70.873 64.154" tool=coal19 ink=coal
+path "M73.052 62.858 71.72 63.375" tool=coal19 ink=coal
+path "M72.968 62.545 70.674 62.977" tool=coal19 ink=coal
+path "M72.917 62.224 71.02 62.44" tool=coal19 ink=coal
+path "M72.9 61.9 70.986 61.9" tool=coal19 ink=coal
+path "M72.917 61.576 71.039 61.335" tool=coal19 ink=coal
+path "M72.968 61.255 71.013 60.631" tool=coal19 ink=coal
+path "M73.052 60.942 70.973 60.143" tool=coal19 ink=coal
+path "M73.168 60.639 70.997 59.408" tool=coal19 ink=coal
+path "M73.315 60.35 70.675 58.841" tool=coal19 ink=coal
+path "M73.492 60.078 70.996 59.019" tool=coal19 ink=coal
+path "M73.696 59.826 72.076 57.885" tool=coal19 ink=coal
+path "M73.926 59.596 72.094 58.053" tool=coal19 ink=coal
+path "M74.178 59.392 72.468 57.738" tool=coal19 ink=coal
+path "M74.45 59.215 73.359 57.485" tool=coal19 ink=coal
+path "M74.739 59.068 74.028 56.508" tool=coal19 ink=coal
+path "M75.042 58.952 74.503 56.517" tool=coal19 ink=coal
+path "M75.355 58.868 74.842 56.141" tool=coal19 ink=coal
+path "M75.676 58.817 75.358 57.164" tool=coal19 ink=coal
+path "M76 58.8 76 56.961" tool=coal19 ink=coal
+path "M76.324 58.817 76.472 55.952" tool=coal19 ink=coal
+path "M76.645 58.868 77.04 57.288" tool=coal19 ink=coal
+path "M76.958 58.952 77.754 57.553" tool=coal19 ink=coal
+path "M77.261 59.068 78.244 57.665" tool=coal19 ink=coal
+path "M77.55 59.215 78.678 57.436" tool=coal19 ink=coal
+path "M77.822 59.392 78.952 57.879" tool=coal19 ink=coal
+path "M78.074 59.596 79.462 58.314" tool=coal19 ink=coal
+path "M78.304 59.826 80.583 58.183" tool=coal19 ink=coal
+path "M78.508 60.078 79.832 58.412" tool=coal19 ink=coal
+path "M78.685 60.35 81.193 59.124" tool=coal19 ink=coal
+path "M78.832 60.639 81.253 59.533" tool=coal19 ink=coal
+path "M78.948 60.942 80.822 59.988" tool=coal19 ink=coal
+path "M79.032 61.255 80.473 60.668" tool=coal19 ink=coal
+path "M79.083 61.576 80.693 61.35" tool=coal19 ink=coal
+refill coal54 coal dwell=.5
+path "M74.466 58.6 77.534 58.6" tool=coal54 ink=coal
+path "M73.743 59.03 78.257 59.03" tool=coal54 ink=coal
+path "M75.17 59.46 78.732 59.46" tool=coal54 ink=coal
+path "M73.268 59.46 74.03 59.46" tool=coal54 ink=coal
+path "M75.638 59.89 79.076 59.89" tool=coal54 ink=coal
+path "M72.924 59.89 73.562 59.89" tool=coal54 ink=coal
+path "M75.808 60.32 79.33 60.32" tool=coal54 ink=coal
+path "M72.67 60.32 73.392 60.32" tool=coal54 ink=coal
+path "M75.814 60.75 79.514 60.75" tool=coal54 ink=coal
+path "M72.486 60.75 73.386 60.75" tool=coal54 ink=coal
+path "M75.656 61.18 79.639 61.18" tool=coal54 ink=coal
+path "M72.361 61.18 73.544 61.18" tool=coal54 ink=coal
+path "M75.224 61.61 79.71 61.61" tool=coal54 ink=coal
+path "M72.29 61.61 73.976 61.61" tool=coal54 ink=coal
+path "M72.27 62.04 79.73 62.04" tool=coal54 ink=coal
+path "M72.3 62.47 79.7 62.47" tool=coal54 ink=coal
+path "M72.38 62.9 79.62 62.9" tool=coal54 ink=coal
+path "M72.515 63.33 79.485 63.33" tool=coal54 ink=coal
+path "M72.711 63.76 79.289 63.76" tool=coal54 ink=coal
+path "M72.981 64.19 79.019 64.19" tool=coal54 ink=coal
+path "M73.345 64.62 78.655 64.62" tool=coal54 ink=coal
+path "M73.853 65.05 78.147 65.05" tool=coal54 ink=coal
+path "M74.657 65.48 77.343 65.48" tool=coal54 ink=coal
+refill coal75 coal dwell=.5
+path "M69.5 90 L69.5 76 Q75 66 82.5 76 L82.5 90" tool=coal75 ink=coal
+refill coal116 coal dwell=.5
+path "M71 76.6 71 90.75" tool=coal116 ink=coal
+path "M72 75.92 72 90.75" tool=coal116 ink=coal
+path "M73 75.24 73 90.75" tool=coal116 ink=coal
+path "M74 74.56 74 90.75" tool=coal116 ink=coal
+path "M75 73.88 75 90.75" tool=coal116 ink=coal
+path "M76 73.2 76 90.75" tool=coal116 ink=coal
+path "M77 73.88 77 90.75" tool=coal116 ink=coal
+path "M78 74.56 78 90.75" tool=coal116 ink=coal
+path "M79 75.24 79 90.75" tool=coal116 ink=coal
+path "M80 75.92 80 90.75" tool=coal116 ink=coal
+path "M81 76.6 81 90.75" tool=coal116 ink=coal
+path "M71 92 81 92" tool=coal84 ink=coal
+refill coal17 coal dwell=.5
+path "M71 92.47 82 92.47" tool=coal17 ink=coal
+path "M71 92 71 93.67" tool=coal54 ink=coal
+path "M81 92 81 93.67" tool=coal54 ink=coal
+path "M70.42 93.67 81.58 93.67" tool=coal84 ink=coal
+path "M70.42 94.14 82.58 94.14" tool=coal17 ink=coal
+path "M70.42 93.67 70.42 95.34" tool=coal54 ink=coal
+path "M81.58 93.67 81.58 95.34" tool=coal54 ink=coal
+path "M69.84 95.34 82.16 95.34" tool=coal84 ink=coal
+path "M69.84 95.81 83.16 95.81" tool=coal17 ink=coal
+path "M69.84 95.34 69.84 97.01" tool=coal54 ink=coal
+path "M82.16 95.34 82.16 97.01" tool=coal54 ink=coal
+path "M69.26 97.01 82.74 97.01" tool=coal84 ink=coal
+path "M69.26 97.48 83.74 97.48" tool=coal17 ink=coal
+path "M69.26 97.01 69.26 98.68" tool=coal54 ink=coal
+path "M82.74 97.01 82.74 98.68" tool=coal54 ink=coal
+path "M68.68 98.68 83.32 98.68" tool=coal84 ink=coal
+path "M68.68 99.15 84.32 99.15" tool=coal17 ink=coal
+path "M68.68 98.68 68.68 100.35" tool=coal54 ink=coal
+path "M83.32 98.68 83.32 100.35" tool=coal54 ink=coal
+path "M68.1 100.35 83.9 100.35" tool=coal84 ink=coal
+path "M68.1 100.82 84.9 100.82" tool=coal17 ink=coal
+path "M68.1 100.35 68.1 102.02" tool=coal54 ink=coal
+path "M83.9 100.35 83.9 102.02" tool=coal54 ink=coal
+path "M67.52 102.02 84.48 102.02" tool=coal84 ink=coal
+path "M67.52 102.49 85.48 102.49" tool=coal17 ink=coal
+path "M67.52 102.02 67.52 103.69" tool=coal54 ink=coal
+path "M84.48 102.02 84.48 103.69" tool=coal54 ink=coal
+path "M66.94 103.69 85.06 103.69" tool=coal84 ink=coal
+path "M66.94 104.16 86.06 104.16" tool=coal17 ink=coal
+path "M66.94 103.69 66.94 105.36" tool=coal54 ink=coal
+path "M85.06 103.69 85.06 105.36" tool=coal54 ink=coal
+path "M66.36 105.36 85.64 105.36" tool=coal84 ink=coal
+path "M66.36 105.83 86.64 105.83" tool=coal17 ink=coal
+path "M66.36 105.36 66.36 107.03" tool=coal54 ink=coal
+path "M85.64 105.36 85.64 107.03" tool=coal54 ink=coal
+path "M65.78 107.03 86.22 107.03" tool=coal84 ink=coal
+path "M65.78 107.5 87.22 107.5" tool=coal17 ink=coal
+path "M65.78 107.03 65.78 108.7" tool=coal54 ink=coal
+path "M86.22 107.03 86.22 108.7" tool=coal54 ink=coal
+path "M65.2 108.7 86.8 108.7" tool=coal84 ink=coal
+path "M65.2 109.17 87.8 109.17" tool=coal17 ink=coal
+path "M65.2 108.7 65.2 110.37" tool=coal54 ink=coal
+path "M86.8 108.7 86.8 110.37" tool=coal54 ink=coal
+path "M64.62 110.37 87.38 110.37" tool=coal84 ink=coal
+path "M64.62 110.84 88.38 110.84" tool=coal17 ink=coal
+path "M64.62 110.37 64.62 112.04" tool=coal54 ink=coal
+path "M87.38 110.37 87.38 112.04" tool=coal54 ink=coal
+path "M64.04 112.04 87.96 112.04" tool=coal84 ink=coal
+path "M64.04 112.51 88.96 112.51" tool=coal17 ink=coal
+path "M64.04 112.04 64.04 113.71" tool=coal54 ink=coal
+path "M87.96 112.04 87.96 113.71" tool=coal54 ink=coal
+path "M63.46 113.71 88.54 113.71" tool=coal84 ink=coal
+path "M63.46 114.18 89.54 114.18" tool=coal17 ink=coal
+path "M63.46 113.71 63.46 115.38" tool=coal54 ink=coal
+path "M88.54 113.71 88.54 115.38" tool=coal54 ink=coal
+path "M71.1 92 63.7 114" tool=coal35 ink=coal
+path "M64 116 88 116" tool=coal84 ink=coal
+path "M64.94 117.2 87.06 117.2" tool=coal84 ink=coal
+path "M65.88 118.4 86.12 118.4" tool=coal84 ink=coal
+path "M66.82 119.6 85.18 119.6" tool=coal84 ink=coal
+path "M67.76 120.8 84.24 120.8" tool=coal84 ink=coal
+path "M68.7 122 83.3 122" tool=coal84 ink=coal
+path "M69.64 123.2 82.36 123.2" tool=coal84 ink=coal
+path "M80.9 92 88.3 114" tool=coal35 ink=coal
+path "M88 116 64 116" tool=coal84 ink=coal
+path "M87.06 117.2 64.94 117.2" tool=coal84 ink=coal
+path "M86.12 118.4 65.88 118.4" tool=coal84 ink=coal
+path "M85.18 119.6 66.82 119.6" tool=coal84 ink=coal
+path "M84.24 120.8 67.76 120.8" tool=coal84 ink=coal
+path "M83.3 122 68.7 122" tool=coal84 ink=coal
+path "M82.36 123.2 69.64 123.2" tool=coal84 ink=coal
+path "M76 121 L76 131" tool=coalquill ink=coal F=[0:2.713 0.333:1.874 0.667:1.459 1:0.018]
+
+# Where the house would stand.
+refill pale20 pale dwell=.5
+path "M63.224 136 90.042 136" tool=pale20 ink=pale
+path "M59.089 136.24 93.359 136.24" tool=pale20 ink=pale
+path "M51.796 136.48 87.483 136.48" tool=pale20 ink=pale
+path "M59.914 136.72 94.427 136.72" tool=pale20 ink=pale
+path "M52.833 136.96 90.662 136.96" tool=pale20 ink=pale
+path "M55.842 137.2 98.547 137.2" tool=pale20 ink=pale
+path "M53.685 137.44 96.35 137.44" tool=pale20 ink=pale
+path "M56.619 137.68 102.461 137.68" tool=pale20 ink=pale
+path "M45.148 137.92 107.599 137.92" tool=pale20 ink=pale
+path "M57.156 138.16 93.706 138.16" tool=pale20 ink=pale
+path "M56.864 138.4 104.131 138.4" tool=pale20 ink=pale
+path "M55.813 138.64 107.251 138.64" tool=pale20 ink=pale
+path "M45.109 138.88 94.68 138.88" tool=pale20 ink=pale
+path "M56.206 139.12 102.023 139.12" tool=pale20 ink=pale
+path "M57.379 139.36 99.355 139.36" tool=pale20 ink=pale
+path "M51.512 139.6 95.766 139.6" tool=pale20 ink=pale
+path "M57.128 139.84 100.196 139.84" tool=pale20 ink=pale
+path "M59.358 140.08 85.479 140.08" tool=pale20 ink=pale
+path "M66.247 140.32 87.144 140.32" tool=pale20 ink=pale

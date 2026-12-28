@@ -1,0 +1,15 @@
+nib 0
+page size=(34mm, 18mm) dpi=600 seed=1009 title="line and wash trial" settle=60s
+paper sheet = watercolor-hot
+ink india = india
+ink d2 = india { pigment_load=0.016 binder_load=0.009 optical_density=0.3 od_per_um=0.25 viscosity=2.2 surface_tension=64 tack=0.15 binder=shellac }
+tool w2 = goat-large
+tool rb05 = roller-05
+hand tilt=38deg az=30deg lift=0.2s
+dip w2 d2 depth=7mm dwell=0.9s wipe=0.45
+path "M 2 9 L 31 9" tool=w2 duration=0.36s F=0.50N tilt=25deg az=30deg
+wait 60s
+refill rb05 india
+path "M 10 2 L 10 16" tool=rb05 duration=0.2s F=0.3N tilt=25deg
+path "M 17 2 L 17 16" tool=rb05 duration=0.2s F=0.6N tilt=25deg
+path "M 24 2 L 24 16" tool=rb05 duration=0.2s F=1.0N tilt=25deg

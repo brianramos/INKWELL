@@ -1,0 +1,1989 @@
+nib 0
+page size=(120,180) dpi=360 title="Warm" author="Rune" seed=49573 settle=4s
+paper linen = bristol-vellum { tone=#fff5dc grain=18deg specks=0.25 }
+ink coal=india { waterfast=1 drying_rate=84 tint_r=1.06 tint_g=.9 tint_b=.75 od_per_um=1.1 }
+ink blood=india { waterfast=1 drying_rate=84 tint_r=.034 tint_g=.68 tint_b=.89 od_per_um=1.1 }
+ink pale=india { waterfast=1 drying_rate=72 tint_r=.254 tint_g=.108 tint_b=.065 od_per_um=.3 }
+ink pearl=india { waterfast=1 drying_rate=75 tint_r=.061 tint_g=.036 tint_b=.02 od_per_um=.2 }
+hand tilt=6 speed=166 lift=.045 travel=.12
+tool blood380 = fineliner-03 { tip_shape=needle tip_diameter=3.344 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool blood360 = fineliner-03 { tip_shape=needle tip_diameter=3.168 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool blood80 = fineliner-03 { tip_shape=needle tip_diameter=0.704 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool blood35 = fineliner-03 { tip_shape=needle tip_diameter=0.308 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool blood24 = fineliner-03 { tip_shape=needle tip_diameter=0.211 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool blood130 = fineliner-03 { tip_shape=needle tip_diameter=1.144 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool pearl160 = fineliner-03 { tip_shape=needle tip_diameter=1.404 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool pale110 = fineliner-03 { tip_shape=needle tip_diameter=0.968 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal26 = fineliner-03 { tip_shape=needle tip_diameter=0.229 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coalquill = brush-pen { tip_diameter=12 compression=1.5 wear=.001 reservoir=640 capillary_feed=40 felt_capacity=5 saturation_recovery=.04 }
+tool palequill = brush-pen { tip_diameter=12 compression=1.5 wear=.001 reservoir=640 capillary_feed=40 felt_capacity=5 saturation_recovery=.04 }
+tool bloodquill = brush-pen { tip_diameter=12 compression=1.5 wear=.001 reservoir=640 capillary_feed=40 felt_capacity=5 saturation_recovery=.04 }
+tool foam = sable-2 { carry=.35 fringe=.48 }
+tool coal22 = fineliner-03 { tip_shape=needle tip_diameter=0.194 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal43 = fineliner-03 { tip_shape=needle tip_diameter=0.378 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal25 = fineliner-03 { tip_shape=needle tip_diameter=0.22 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal40 = fineliner-03 { tip_shape=needle tip_diameter=0.352 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal97 = fineliner-03 { tip_shape=needle tip_diameter=0.854 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal119 = fineliner-03 { tip_shape=needle tip_diameter=1.047 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal38 = fineliner-03 { tip_shape=needle tip_diameter=0.334 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal16 = fineliner-03 { tip_shape=needle tip_diameter=0.141 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool blood126 = fineliner-03 { tip_shape=needle tip_diameter=1.109 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal42 = fineliner-03 { tip_shape=needle tip_diameter=0.37 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool letter39 = rapido-035 { tube_diameter=0.39 flow_rate=.8 reservoir=90 }
+tool letter36 = rapido-035 { tube_diameter=0.36 flow_rate=.8 reservoir=90 }
+tool coal45 = fineliner-03 { tip_shape=needle tip_diameter=0.396 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal65 = fineliner-03 { tip_shape=needle tip_diameter=0.572 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal48 = fineliner-03 { tip_shape=needle tip_diameter=0.422 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal37 = fineliner-03 { tip_shape=needle tip_diameter=0.326 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal27 = fineliner-03 { tip_shape=needle tip_diameter=0.238 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal74 = fineliner-03 { tip_shape=needle tip_diameter=0.651 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal92 = fineliner-03 { tip_shape=needle tip_diameter=0.814 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal23 = fineliner-03 { tip_shape=needle tip_diameter=0.202 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal14 = fineliner-03 { tip_shape=needle tip_diameter=0.123 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal110 = fineliner-03 { tip_shape=needle tip_diameter=0.968 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal29 = fineliner-03 { tip_shape=needle tip_diameter=0.255 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal41 = fineliner-03 { tip_shape=needle tip_diameter=0.361 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool letter41 = rapido-035 { tube_diameter=0.41 flow_rate=.8 reservoir=90 }
+tool coal51 = fineliner-03 { tip_shape=needle tip_diameter=0.451 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool pale13 = fineliner-03 { tip_shape=needle tip_diameter=0.114 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool pale19 = fineliner-03 { tip_shape=needle tip_diameter=0.167 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool pale28 = fineliner-03 { tip_shape=needle tip_diameter=0.246 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool pearl150 = fineliner-03 { tip_shape=needle tip_diameter=1.316 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal32 = fineliner-03 { tip_shape=needle tip_diameter=0.282 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal95 = fineliner-03 { tip_shape=needle tip_diameter=0.836 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal56 = fineliner-03 { tip_shape=needle tip_diameter=0.493 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal88 = fineliner-03 { tip_shape=needle tip_diameter=0.774 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal214 = fineliner-03 { tip_shape=needle tip_diameter=1.883 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool coal262 = fineliner-03 { tip_shape=needle tip_diameter=2.306 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+tool letter49 = rapido-035 { tube_diameter=0.49 flow_rate=.8 reservoir=90 }
+tool coal61 = fineliner-03 { tip_shape=needle tip_diameter=0.539 compression=3 wear=.005 reservoir=460 capillary_feed=20 felt_capacity=2 saturation_recovery=.027 }
+
+# I. A question across the water.
+refill blood380 blood dwell=.5
+path "M87 23.5 87.047 23.507 87.092 23.527 87.131 23.559 87.161 23.603 87.181 23.656 87.189 23.716 87.183 23.781 87.161 23.847 87.124 23.912 87.072 23.973 87.005 24.026 86.924 24.069 86.831 24.098 86.729 24.112 86.62 24.108 86.507 24.084 86.393 24.041 86.283 23.976 86.18 23.89 86.087 23.784 86.009 23.66 85.948 23.519 85.909 23.364 85.893 23.198 85.903 23.025 85.941 22.85 86.006 22.676 86.101 22.508 86.224 22.351 86.373 22.21 86.547 22.089 86.744 21.992 86.958 21.923 87.188 21.885 87.426 21.882 87.67 21.915 87.912 21.984 88.147 22.092 88.37 22.236 88.575 22.415 88.755 22.628 88.907 22.87 89.024 23.138 89.102 23.426 89.139 23.729 89.131 24.042 89.078 24.356 88.977 24.666 88.829 24.964 88.636 25.243 88.401 25.496 88.126 25.716 87.816 25.899 87.477 26.037 87.116 26.127 86.738 26.164 86.352 26.147 85.966 26.073 85.589 25.942 85.228 25.755 84.892 25.515 84.589 25.224 84.327 24.888 84.112 24.511 83.951 24.101 83.849 23.666 83.81 23.215 83.836 22.755 83.928 22.297 84.088 21.851 84.313 21.426 84.6 21.033 84.945 20.679 85.343 20.374 85.785 20.126 86.265 19.942 86.773 19.826 87.3 19.783 87.833 19.816 88.363 19.927 88.878 20.114 89.368 20.375 89.82 20.708 90.225 21.107 90.573 21.565 90.856 22.073 91.066 22.623 91.197 23.204 91.244 23.805 91.205 24.412 91.078 25.015 90.865 25.6 90.567 26.154 90.19 26.666 89.738 27.123 89.221 27.516 88.647 27.835 88.028 28.071 87.374 28.218 86.7 28.271 86.018 28.228 85.342 28.086 84.688 27.847 84.067 27.515 83.495 27.094 82.984 26.591 82.545 26.015 82.19 25.377 81.926 24.688 81.761 23.962 81.701 23.213 81.748 22.457 81.903 21.708 82.166 20.983 82.532 20.296 82.996 19.663 83.55 19.098 84.183 18.612 84.886 18.218 85.643 17.926 86.441 17.742 87.264 17.673 88.095 17.722 88.917 17.89 89.713 18.175 90.467 18.574 91.162 19.079 91.783 19.683 92.316 20.374 92.749 21.14 93.072 21.965 93.275 22.835 93.354 23.732 93.305 24.637 93.125 25.533 92.819 26.401 92.389 27.222 91.843 27.98 91.191 28.657 90.443 29.239 89.615 29.713 88.721 30.067 87.78 30.292 86.81 30.382 85.83 30.333 84.86 30.144 83.92 29.817 83.03 29.357 82.209 28.772 81.475 28.071 80.842 27.268 80.327 26.378 79.941 25.417 79.693 24.404 79.591 23.36 79.638 22.306 79.836 21.261 80.182 20.249 80.67 19.291 81.294 18.406 82.042 17.613 82.9 16.93 83.851 16.372 84.879 15.952 85.962 15.68 87.08 15.564 88.209 15.608 89.328 15.813 90.413 16.177 91.441 16.693 92.391 17.354 93.243 18.148 93.978 19.06 94.579 20.072 95.034 21.166 95.331 22.32 95.462 23.511 95.423 24.715 95.212 25.908 94.832 27.066 94.289 28.164 93.591 29.18 92.753 30.092 91.788 30.879 90.715 31.526 89.556 32.017 88.332 32.34 87.068 32.488 85.789 32.454 84.521 32.239 83.289 31.843 82.121 31.275 81.039 30.542 80.066 29.66 79.224 28.643 78.532 27.511 78.003 26.286 77.652 24.993 77.488 23.655 77.514 22.302 77.733 20.959 78.142 19.654 78.735 18.414 79.501 17.264 80.427 16.23 81.495 15.334 82.685 14.594 83.975 14.027 85.338 13.647 86.748 13.464 88.176 13.481 89.594 13.702 90.974 14.124 92.285 14.74 93.502 15.539 94.598 16.507 95.551 17.626 96.339 18.874 96.945 20.227 97.355 21.659 97.559 23.142 97.551 24.645 97.329 26.138 96.896 27.592 96.259 28.976 95.428 30.261 94.419 31.42 93.251 32.43 91.946 33.267 90.529 33.914 89.028 34.356 87.474 34.581 85.896 34.584 84.327 34.363 82.799 33.92 81.342 33.262 79.988 32.4 78.765 31.351 77.697 30.134 76.81 28.773 76.121 27.294 75.646 25.725 75.398 24.098 75.383 22.446 75.602 20.801 76.054 19.198 76.732 17.669 77.623 16.245 78.71 14.957 79.975 13.831 81.392 12.892 82.933 12.16 84.57 11.651 86.268 11.379 87.995 11.35 89.715 11.566 91.394 12.026 92.996 12.721 94.49 13.64 95.844 14.766" tool=blood380 ink=blood
+refill blood360 blood dwell=.5
+path "M74.37 23.5 A12.63 12.63 0 1 1 99.63 23.5 A12.63 12.63 0 1 1 74.37 23.5" tool=blood360 ink=blood
+refill blood80 blood dwell=.5
+path "M85.463 31.716 85.506 31.716" tool=blood80 ink=blood speed=14
+path "M85.397 31.345 85.44 31.345" tool=blood80 ink=blood speed=14
+refill blood35 blood dwell=.5
+path "M85.721 30.337 85.764 30.337" tool=blood35 ink=blood speed=14
+refill blood24 blood dwell=.5
+path "M79.913 28.11 79.956 28.11" tool=blood24 ink=blood speed=14
+path "M79.705 27.634 79.748 27.634" tool=blood24 ink=blood speed=14
+refill blood130 blood dwell=.5
+path "M98.366 30.431 98.409 30.431" tool=blood130 ink=blood speed=14
+path "M82.36 31.029 82.403 31.029" tool=blood24 ink=blood speed=14
+path "M84.303 30.166 84.346 30.166" tool=blood80 ink=blood speed=14
+path "M81.184 29.875 81.227 29.875" tool=blood130 ink=blood speed=14
+path "M97.368 30.599 97.411 30.599" tool=blood80 ink=blood speed=14
+path "M90.232 32.85 90.275 32.85" tool=blood35 ink=blood speed=14
+path "M92.697 30.358 92.74 30.358" tool=blood130 ink=blood speed=14
+path "M85.674 35.281 85.717 35.281" tool=blood24 ink=blood speed=14
+path "M88.469 30.543 88.512 30.543" tool=blood24 ink=blood speed=14
+path "M87.971 30.742 88.014 30.742" tool=blood35 ink=blood speed=14
+path "M91.853 34.232 91.896 34.232" tool=blood24 ink=blood speed=14
+path "M84.284 30.234 84.327 30.234" tool=blood35 ink=blood speed=14
+refill pearl160 pearl dwell=.5
+path "M5.7 35.137 5.7 41" tool=pearl160 ink=pearl
+path "M7.03 34.505 7.03 41" tool=pearl160 ink=pearl
+path "M8.36 33.478 8.36 41" tool=pearl160 ink=pearl
+path "M9.69 32.855 9.69 41" tool=pearl160 ink=pearl
+path "M11.02 32.713 11.02 41" tool=pearl160 ink=pearl
+path "M12.35 32.384 12.35 41" tool=pearl160 ink=pearl
+path "M13.68 31.699 13.68 41" tool=pearl160 ink=pearl
+path "M15.01 31.349 15.01 41" tool=pearl160 ink=pearl
+path "M16.34 30.392 16.34 41" tool=pearl160 ink=pearl
+path "M17.67 29.612 17.67 41" tool=pearl160 ink=pearl
+path "M19 29.059 19 41" tool=pearl160 ink=pearl
+path "M20.286 30.299 20.286 41" tool=pearl160 ink=pearl
+path "M21.571 30.891 21.571 41" tool=pearl160 ink=pearl
+path "M22.857 32.54 22.857 41" tool=pearl160 ink=pearl
+path "M24.143 33.072 24.143 41" tool=pearl160 ink=pearl
+path "M25.429 33.979 25.429 41" tool=pearl160 ink=pearl
+path "M26.714 35.293 26.714 41" tool=pearl160 ink=pearl
+path "M28 36.026 28 41" tool=pearl160 ink=pearl
+path "M29.429 34.893 29.429 41" tool=pearl160 ink=pearl
+path "M30.857 33.933 30.857 41" tool=pearl160 ink=pearl
+path "M32.286 33.206 32.286 41" tool=pearl160 ink=pearl
+path "M33.714 33.102 33.714 41" tool=pearl160 ink=pearl
+path "M35.143 32.414 35.143 41" tool=pearl160 ink=pearl
+path "M36.571 31.683 36.571 41" tool=pearl160 ink=pearl
+path "M38 30.199 38 41" tool=pearl160 ink=pearl
+path "M39.417 30.734 39.417 41" tool=pearl160 ink=pearl
+path "M40.833 31.649 40.833 41" tool=pearl160 ink=pearl
+path "M42.25 32.515 42.25 41" tool=pearl160 ink=pearl
+path "M43.667 32.847 43.667 41" tool=pearl160 ink=pearl
+path "M45.083 33.358 45.083 41" tool=pearl160 ink=pearl
+path "M46.5 33.351 46.5 41" tool=pearl160 ink=pearl
+path "M47.917 33.833 47.917 41" tool=pearl160 ink=pearl
+path "M49.333 34.804 49.333 41" tool=pearl160 ink=pearl
+path "M50.75 34.97 50.75 41" tool=pearl160 ink=pearl
+path "M52.167 35.593 52.167 41" tool=pearl160 ink=pearl
+path "M53.583 36.035 53.583 41" tool=pearl160 ink=pearl
+path "M55 36.613 55 41" tool=pearl160 ink=pearl
+path "M56.364 36.894 56.364 41" tool=pearl160 ink=pearl
+path "M57.727 36.168 57.727 41" tool=pearl160 ink=pearl
+path "M59.091 35.643 59.091 41" tool=pearl160 ink=pearl
+path "M60.455 35.252 60.455 41" tool=pearl160 ink=pearl
+path "M61.818 34.829 61.818 41" tool=pearl160 ink=pearl
+path "M63.182 34.338 63.182 41" tool=pearl160 ink=pearl
+path "M64.545 33.452 64.545 41" tool=pearl160 ink=pearl
+path "M65.909 33.244 65.909 41" tool=pearl160 ink=pearl
+path "M67.273 32.542 67.273 41" tool=pearl160 ink=pearl
+path "M68.636 32.55 68.636 41" tool=pearl160 ink=pearl
+path "M70 31.872 70 41" tool=pearl160 ink=pearl
+path "M71.417 32.533 71.417 41" tool=pearl160 ink=pearl
+path "M72.833 33.083 72.833 41" tool=pearl160 ink=pearl
+path "M74.25 33.983 74.25 41" tool=pearl160 ink=pearl
+path "M75.667 34.682 75.667 41" tool=pearl160 ink=pearl
+path "M77.083 35.571 77.083 41" tool=pearl160 ink=pearl
+path "M78.5 36.302 78.5 41" tool=pearl160 ink=pearl
+path "M79.917 36.261 79.917 41" tool=pearl160 ink=pearl
+path "M81.333 37.137 81.333 41" tool=pearl160 ink=pearl
+path "M82.75 38.393 82.75 41" tool=pearl160 ink=pearl
+path "M84.167 38.635 84.167 41" tool=pearl160 ink=pearl
+path "M85.583 39.46 85.583 41" tool=pearl160 ink=pearl
+path "M87 39.953 87 41" tool=pearl160 ink=pearl
+path "M88.4 39.534 88.4 41" tool=pearl160 ink=pearl
+path "M89.8 38.08 89.8 41" tool=pearl160 ink=pearl
+path "M91.2 38.087 91.2 41" tool=pearl160 ink=pearl
+path "M92.6 36.781 92.6 41" tool=pearl160 ink=pearl
+path "M94 35.973 94 41" tool=pearl160 ink=pearl
+path "M95.4 35.802 95.4 41" tool=pearl160 ink=pearl
+path "M96.8 35.199 96.8 41" tool=pearl160 ink=pearl
+path "M98.2 34.478 98.2 41" tool=pearl160 ink=pearl
+path "M99.6 33.29 99.6 41" tool=pearl160 ink=pearl
+path "M101 32.189 101 41" tool=pearl160 ink=pearl
+path "M102.4 31.771 102.4 41" tool=pearl160 ink=pearl
+path "M103.8 31.293 103.8 41" tool=pearl160 ink=pearl
+path "M105.2 30.71 105.2 41" tool=pearl160 ink=pearl
+path "M106.6 29.708 106.6 41" tool=pearl160 ink=pearl
+path "M108 29.15 108 41" tool=pearl160 ink=pearl
+path "M109.26 28.732 109.26 41" tool=pearl160 ink=pearl
+path "M110.52 29.056 110.52 41" tool=pearl160 ink=pearl
+path "M111.78 29.599 111.78 41" tool=pearl160 ink=pearl
+path "M113.04 29.736 113.04 41" tool=pearl160 ink=pearl
+refill pale110 pale dwell=.5
+path "M5.7 29.873 5.7 42" tool=pale110 ink=pale
+path "M6.56 30.173 6.56 42" tool=pale110 ink=pale
+path "M7.42 30.328 7.42 42" tool=pale110 ink=pale
+path "M8.28 30.735 8.28 42" tool=pale110 ink=pale
+path "M9.14 31.838 9.14 42" tool=pale110 ink=pale
+path "M10 32.253 10 42" tool=pale110 ink=pale
+path "M10.909 32.329 10.909 42" tool=pale110 ink=pale
+path "M11.818 33.445 11.818 42" tool=pale110 ink=pale
+path "M12.727 33.758 12.727 42" tool=pale110 ink=pale
+path "M13.636 34.168 13.636 42" tool=pale110 ink=pale
+path "M14.545 34.359 14.545 42" tool=pale110 ink=pale
+path "M15.455 35.645 15.455 42" tool=pale110 ink=pale
+path "M16.364 35.544 16.364 42" tool=pale110 ink=pale
+path "M17.273 35.992 17.273 42" tool=pale110 ink=pale
+path "M18.182 36.81 18.182 42" tool=pale110 ink=pale
+path "M19.091 37.075 19.091 42" tool=pale110 ink=pale
+path "M20 37.547 20 42" tool=pale110 ink=pale
+path "M20.929 37.99 20.929 42" tool=pale110 ink=pale
+path "M21.857 38.519 21.857 42" tool=pale110 ink=pale
+path "M22.786 38.63 22.786 42" tool=pale110 ink=pale
+path "M23.714 38.68 23.714 42" tool=pale110 ink=pale
+path "M24.643 39.008 24.643 42" tool=pale110 ink=pale
+path "M25.571 38.788 25.571 42" tool=pale110 ink=pale
+path "M26.5 39.377 26.5 42" tool=pale110 ink=pale
+path "M27.429 39.109 27.429 42" tool=pale110 ink=pale
+path "M28.357 38.989 28.357 42" tool=pale110 ink=pale
+path "M29.286 39.58 29.286 42" tool=pale110 ink=pale
+path "M30.214 39.445 30.214 42" tool=pale110 ink=pale
+path "M31.143 39.688 31.143 42" tool=pale110 ink=pale
+path "M32.071 39.919 32.071 42" tool=pale110 ink=pale
+path "M33 40.255 33 42" tool=pale110 ink=pale
+path "M33.9 40.352 33.9 42" tool=pale110 ink=pale
+path "M34.8 40.235 34.8 42" tool=pale110 ink=pale
+path "M35.7 40.693 35.7 42" tool=pale110 ink=pale
+path "M36.6 40.307 36.6 42" tool=pale110 ink=pale
+path "M37.5 40.741 37.5 42" tool=pale110 ink=pale
+path "M38.4 40.189 38.4 42" tool=pale110 ink=pale
+path "M39.3 40.391 39.3 42" tool=pale110 ink=pale
+path "M40.2 40.71 40.2 42" tool=pale110 ink=pale
+path "M41.1 41.106 41.1 42" tool=pale110 ink=pale
+path "M42 41.032 42 42" tool=pale110 ink=pale
+path "M42.947 41.097 42.947 42" tool=pale110 ink=pale
+path "M43.895 40.81 43.895 42" tool=pale110 ink=pale
+path "M44.842 41.106 44.842 42" tool=pale110 ink=pale
+path "M45.789 41.041 45.789 42" tool=pale110 ink=pale
+path "M46.737 41.491 46.737 42" tool=pale110 ink=pale
+path "M47.684 41.351 47.684 42" tool=pale110 ink=pale
+path "M48.632 41.012 48.632 42" tool=pale110 ink=pale
+path "M49.579 41.697 49.579 42" tool=pale110 ink=pale
+path "M50.526 41.547 50.526 42" tool=pale110 ink=pale
+path "M51.474 41.164 51.474 42" tool=pale110 ink=pale
+path "M52.421 41.39 52.421 42" tool=pale110 ink=pale
+path "M53.368 41.15 53.368 42" tool=pale110 ink=pale
+path "M54.316 41.96 54.316 42" tool=pale110 ink=pale
+path "M55.263 41.681 55.263 42" tool=pale110 ink=pale
+path "M56.211 41.536 56.211 42" tool=pale110 ink=pale
+path "M57.158 41.525 57.158 42" tool=pale110 ink=pale
+path "M58.105 41.705 58.105 42" tool=pale110 ink=pale
+path "M59.053 41.5 59.053 42" tool=pale110 ink=pale
+path "M60 41.539 60 42" tool=pale110 ink=pale
+path "M60.95 42.202 60.95 42" tool=pale110 ink=pale
+path "M61.9 41.663 61.9 42" tool=pale110 ink=pale
+path "M62.85 41.618 62.85 42" tool=pale110 ink=pale
+path "M63.8 41.681 63.8 42" tool=pale110 ink=pale
+path "M64.75 41.907 64.75 42" tool=pale110 ink=pale
+path "M65.7 41.594 65.7 42" tool=pale110 ink=pale
+path "M66.65 41.77 66.65 42" tool=pale110 ink=pale
+path "M67.6 41.926 67.6 42" tool=pale110 ink=pale
+path "M68.55 41.718 68.55 42" tool=pale110 ink=pale
+path "M69.5 41.458 69.5 42" tool=pale110 ink=pale
+path "M70.45 41.349 70.45 42" tool=pale110 ink=pale
+path "M71.4 41.363 71.4 42" tool=pale110 ink=pale
+path "M72.35 40.978 72.35 42" tool=pale110 ink=pale
+path "M73.3 41.557 73.3 42" tool=pale110 ink=pale
+path "M74.25 40.982 74.25 42" tool=pale110 ink=pale
+path "M75.2 41.421 75.2 42" tool=pale110 ink=pale
+path "M76.15 41.282 76.15 42" tool=pale110 ink=pale
+path "M77.1 41.418 77.1 42" tool=pale110 ink=pale
+path "M78.05 40.634 78.05 42" tool=pale110 ink=pale
+path "M79 41.242 79 42" tool=pale110 ink=pale
+path "M79.941 40.822 79.941 42" tool=pale110 ink=pale
+path "M80.882 41.037 80.882 42" tool=pale110 ink=pale
+path "M81.824 41.171 81.824 42" tool=pale110 ink=pale
+path "M82.765 41.154 82.765 42" tool=pale110 ink=pale
+path "M83.706 40.763 83.706 42" tool=pale110 ink=pale
+path "M84.647 41.012 84.647 42" tool=pale110 ink=pale
+path "M85.588 40.764 85.588 42" tool=pale110 ink=pale
+path "M86.529 40.402 86.529 42" tool=pale110 ink=pale
+path "M87.471 40.134 87.471 42" tool=pale110 ink=pale
+path "M88.412 40.077 88.412 42" tool=pale110 ink=pale
+path "M89.353 40.296 89.353 42" tool=pale110 ink=pale
+path "M90.294 40.558 90.294 42" tool=pale110 ink=pale
+path "M91.235 40.128 91.235 42" tool=pale110 ink=pale
+path "M92.176 40.537 92.176 42" tool=pale110 ink=pale
+path "M93.118 40.154 93.118 42" tool=pale110 ink=pale
+path "M94.059 40.343 94.059 42" tool=pale110 ink=pale
+path "M95 40.387 95 42" tool=pale110 ink=pale
+path "M95.9 39.963 95.9 42" tool=pale110 ink=pale
+path "M96.8 39.41 96.8 42" tool=pale110 ink=pale
+path "M97.7 38.834 97.7 42" tool=pale110 ink=pale
+path "M98.6 37.962 98.6 42" tool=pale110 ink=pale
+path "M99.5 37.838 99.5 42" tool=pale110 ink=pale
+path "M100.4 37.853 100.4 42" tool=pale110 ink=pale
+path "M101.3 36.828 101.3 42" tool=pale110 ink=pale
+path "M102.2 36.486 102.2 42" tool=pale110 ink=pale
+path "M103.1 36.584 103.1 42" tool=pale110 ink=pale
+path "M104 36.087 104 42" tool=pale110 ink=pale
+path "M104.909 35.318 104.909 42" tool=pale110 ink=pale
+path "M105.818 34.558 105.818 42" tool=pale110 ink=pale
+path "M106.727 34.191 106.727 42" tool=pale110 ink=pale
+path "M107.636 32.813 107.636 42" tool=pale110 ink=pale
+path "M108.545 32.588 108.545 42" tool=pale110 ink=pale
+path "M109.455 31.865 109.455 42" tool=pale110 ink=pale
+path "M110.364 30.516 110.364 42" tool=pale110 ink=pale
+path "M111.273 29.81 111.273 42" tool=pale110 ink=pale
+path "M112.182 29.266 112.182 42" tool=pale110 ink=pale
+path "M113.091 28.554 113.091 42" tool=pale110 ink=pale
+refill coal26 coal dwell=.5
+path "M110.373 41.5 110.373 29.718" tool=coal26 ink=coal
+refill coalquill coal dwell=.5
+path "M110.373 29.836 109.342 33.606" tool=coalquill ink=coal F=[0:0.018 0.5:0.456 1:0.142]
+path "M110.373 29.836 111.526 33.606" tool=coalquill ink=coal F=[0:0.018 0.5:0.456 1:0.142]
+path "M110.373 31.721 108.829 35.491" tool=coalquill ink=coal F=[0:0.018 0.5:0.531 1:0.142]
+path "M110.373 31.721 111.722 35.491" tool=coalquill ink=coal F=[0:0.018 0.5:0.531 1:0.142]
+path "M110.373 33.606 108.611 37.376" tool=coalquill ink=coal F=[0:0.018 0.5:0.597 1:0.142]
+path "M110.373 33.606 111.566 37.376" tool=coalquill ink=coal F=[0:0.018 0.5:0.597 1:0.142]
+path "M110.373 35.491 108.851 39.262" tool=coalquill ink=coal F=[0:0.018 0.5:0.658 1:0.142]
+path "M110.373 35.491 112.35 39.262" tool=coalquill ink=coal F=[0:0.018 0.5:0.658 1:0.142]
+path "M110.373 37.376 108.585 41.147" tool=coalquill ink=coal F=[0:0.018 0.5:0.715 1:0.142]
+path "M110.373 37.376 112.53 41.147" tool=coalquill ink=coal F=[0:0.018 0.5:0.715 1:0.142]
+path "M14.498 41.5 14.498 33.089" tool=coal26 ink=coal
+path "M14.498 33.173 13.804 35.865" tool=coalquill ink=coal F=[0:0.018 0.5:0.365 1:0.142]
+path "M14.498 33.173 15.259 35.865" tool=coalquill ink=coal F=[0:0.018 0.5:0.365 1:0.142]
+path "M14.498 34.519 13.495 37.21" tool=coalquill ink=coal F=[0:0.018 0.5:0.43 1:0.142]
+path "M14.498 34.519 15.616 37.21" tool=coalquill ink=coal F=[0:0.018 0.5:0.43 1:0.142]
+path "M14.498 35.865 13.676 38.556" tool=coalquill ink=coal F=[0:0.018 0.5:0.487 1:0.142]
+path "M14.498 35.865 15.914 38.556" tool=coalquill ink=coal F=[0:0.018 0.5:0.487 1:0.142]
+path "M14.498 37.21 12.84 39.902" tool=coalquill ink=coal F=[0:0.018 0.5:0.539 1:0.142]
+path "M14.498 37.21 15.848 39.902" tool=coalquill ink=coal F=[0:0.018 0.5:0.539 1:0.142]
+path "M14.498 38.556 12.517 41.248" tool=coalquill ink=coal F=[0:0.018 0.5:0.587 1:0.142]
+path "M14.498 38.556 15.756 41.248" tool=coalquill ink=coal F=[0:0.018 0.5:0.587 1:0.142]
+path "M107.699 41.5 107.699 32.106" tool=coal26 ink=coal
+path "M107.699 32.2 106.824 35.206" tool=coalquill ink=coal F=[0:0.018 0.5:0.394 1:0.142]
+path "M107.699 32.2 108.36 35.206" tool=coalquill ink=coal F=[0:0.018 0.5:0.394 1:0.142]
+path "M107.699 33.703 106.409 36.709" tool=coalquill ink=coal F=[0:0.018 0.5:0.462 1:0.142]
+path "M107.699 33.703 108.929 36.709" tool=coalquill ink=coal F=[0:0.018 0.5:0.462 1:0.142]
+path "M107.699 35.206 106.647 38.212" tool=coalquill ink=coal F=[0:0.018 0.5:0.522 1:0.142]
+path "M107.699 35.206 108.571 38.212" tool=coalquill ink=coal F=[0:0.018 0.5:0.522 1:0.142]
+path "M107.699 36.709 105.906 39.715" tool=coalquill ink=coal F=[0:0.018 0.5:0.576 1:0.142]
+path "M107.699 36.709 109.466 39.715" tool=coalquill ink=coal F=[0:0.018 0.5:0.576 1:0.142]
+path "M107.699 38.212 105.599 41.218" tool=coalquill ink=coal F=[0:0.018 0.5:0.626 1:0.142]
+path "M107.699 38.212 109.89 41.218" tool=coalquill ink=coal F=[0:0.018 0.5:0.626 1:0.142]
+path "M9.727 41.5 9.727 24.67" tool=coal26 ink=coal
+path "M9.727 24.839 8.284 30.224" tool=coalquill ink=coal F=[0:0.018 0.5:0.567 1:0.142]
+path "M9.727 24.839 10.632 30.224" tool=coalquill ink=coal F=[0:0.018 0.5:0.567 1:0.142]
+path "M9.727 27.531 7.922 32.917" tool=coalquill ink=coal F=[0:0.018 0.5:0.656 1:0.142]
+path "M9.727 27.531 11.58 32.917" tool=coalquill ink=coal F=[0:0.018 0.5:0.656 1:0.142]
+path "M9.727 30.224 7.016 35.61" tool=coalquill ink=coal F=[0:0.018 0.5:0.736 1:0.142]
+path "M9.727 30.224 12.066 35.61" tool=coalquill ink=coal F=[0:0.018 0.5:0.736 1:0.142]
+path "M9.727 32.917 7.544 38.302" tool=coalquill ink=coal F=[0:0.018 0.5:0.81 1:0.142]
+path "M9.727 32.917 11.501 38.302" tool=coalquill ink=coal F=[0:0.018 0.5:0.81 1:0.142]
+path "M9.727 35.61 5.949 40.995" tool=coalquill ink=coal F=[0:0.018 0.5:0.879 1:0.142]
+path "M9.727 35.61 11.861 40.995" tool=coalquill ink=coal F=[0:0.018 0.5:0.879 1:0.142]
+path "M107.634 41.5 107.634 29.951" tool=coal26 ink=coal
+path "M107.634 30.066 106.879 33.762" tool=coalquill ink=coal F=[0:0.018 0.5:0.45 1:0.142]
+path "M107.634 30.066 108.811 33.762" tool=coalquill ink=coal F=[0:0.018 0.5:0.45 1:0.142]
+path "M107.634 31.914 106.155 35.61" tool=coalquill ink=coal F=[0:0.018 0.5:0.524 1:0.142]
+path "M107.634 31.914 108.492 35.61" tool=coalquill ink=coal F=[0:0.018 0.5:0.524 1:0.142]
+path "M107.634 33.762 105.782 37.458" tool=coalquill ink=coal F=[0:0.018 0.5:0.59 1:0.142]
+path "M107.634 33.762 109.05 37.458" tool=coalquill ink=coal F=[0:0.018 0.5:0.59 1:0.142]
+path "M107.634 35.61 106.016 39.306" tool=coalquill ink=coal F=[0:0.018 0.5:0.651 1:0.142]
+path "M107.634 35.61 109.782 39.306" tool=coalquill ink=coal F=[0:0.018 0.5:0.651 1:0.142]
+path "M107.634 37.458 105.228 41.154" tool=coalquill ink=coal F=[0:0.018 0.5:0.707 1:0.142]
+path "M107.634 37.458 109.992 41.154" tool=coalquill ink=coal F=[0:0.018 0.5:0.707 1:0.142]
+path "M11.946 41.5 11.946 30.848" tool=coal26 ink=coal
+path "M11.946 30.955 10.851 34.363" tool=coalquill ink=coal F=[0:0.018 0.5:0.427 1:0.142]
+path "M11.946 30.955 12.559 34.363" tool=coalquill ink=coal F=[0:0.018 0.5:0.427 1:0.142]
+path "M11.946 32.659 10.603 36.068" tool=coalquill ink=coal F=[0:0.018 0.5:0.499 1:0.142]
+path "M11.946 32.659 12.806 36.068" tool=coalquill ink=coal F=[0:0.018 0.5:0.499 1:0.142]
+path "M11.946 34.363 10.131 37.772" tool=coalquill ink=coal F=[0:0.018 0.5:0.563 1:0.142]
+path "M11.946 34.363 13.277 37.772" tool=coalquill ink=coal F=[0:0.018 0.5:0.563 1:0.142]
+path "M11.946 36.068 10.795 39.476" tool=coalquill ink=coal F=[0:0.018 0.5:0.621 1:0.142]
+path "M11.946 36.068 13.899 39.476" tool=coalquill ink=coal F=[0:0.018 0.5:0.621 1:0.142]
+path "M11.946 37.772 9.814 41.18" tool=coalquill ink=coal F=[0:0.018 0.5:0.674 1:0.142]
+path "M11.946 37.772 14.234 41.18" tool=coalquill ink=coal F=[0:0.018 0.5:0.674 1:0.142]
+path "M108.781 41.5 108.781 32.67" tool=coal26 ink=coal
+path "M108.781 32.758 108.26 35.584" tool=coalquill ink=coal F=[0:0.018 0.5:0.378 1:0.142]
+path "M108.781 32.758 109.258 35.584" tool=coalquill ink=coal F=[0:0.018 0.5:0.378 1:0.142]
+path "M108.781 34.171 107.827 36.997" tool=coalquill ink=coal F=[0:0.018 0.5:0.444 1:0.142]
+path "M108.781 34.171 109.944 36.997" tool=coalquill ink=coal F=[0:0.018 0.5:0.444 1:0.142]
+path "M108.781 35.584 107.57 38.409" tool=coalquill ink=coal F=[0:0.018 0.5:0.502 1:0.142]
+path "M108.781 35.584 109.712 38.409" tool=coalquill ink=coal F=[0:0.018 0.5:0.502 1:0.142]
+path "M108.781 36.997 107.641 39.822" tool=coalquill ink=coal F=[0:0.018 0.5:0.555 1:0.142]
+path "M108.781 36.997 110.077 39.822" tool=coalquill ink=coal F=[0:0.018 0.5:0.555 1:0.142]
+path "M108.781 38.409 106.877 41.235" tool=coalquill ink=coal F=[0:0.018 0.5:0.604 1:0.142]
+path "M108.781 38.409 109.934 41.235" tool=coalquill ink=coal F=[0:0.018 0.5:0.604 1:0.142]
+path "M19.555 41.5 19.555 36.79" tool=coal26 ink=coal
+path "M19.555 36.837 19.224 38.344" tool=coalquill ink=coal F=[0:0.018 0.5:0.231 1:0.142]
+path "M19.555 36.837 19.905 38.344" tool=coalquill ink=coal F=[0:0.018 0.5:0.231 1:0.142]
+path "M19.555 37.591 18.927 39.098" tool=coalquill ink=coal F=[0:0.018 0.5:0.286 1:0.142]
+path "M19.555 37.591 20.151 39.098" tool=coalquill ink=coal F=[0:0.018 0.5:0.286 1:0.142]
+path "M19.555 38.344 18.857 39.852" tool=coalquill ink=coal F=[0:0.018 0.5:0.332 1:0.142]
+path "M19.555 38.344 20.247 39.852" tool=coalquill ink=coal F=[0:0.018 0.5:0.332 1:0.142]
+path "M19.555 39.098 18.675 40.605" tool=coalquill ink=coal F=[0:0.018 0.5:0.373 1:0.142]
+path "M19.555 39.098 20.194 40.605" tool=coalquill ink=coal F=[0:0.018 0.5:0.373 1:0.142]
+path "M19.555 39.852 18.809 41.359" tool=coalquill ink=coal F=[0:0.018 0.5:0.41 1:0.142]
+path "M19.555 39.852 20.2 41.359" tool=coalquill ink=coal F=[0:0.018 0.5:0.41 1:0.142]
+path "M102.842 41.5 102.842 35.915" tool=coal26 ink=coal
+path "M102.842 35.971 102.455 37.758" tool=coalquill ink=coal F=[0:0.018 0.5:0.268 1:0.142]
+path "M102.842 35.971 103.36 37.758" tool=coalquill ink=coal F=[0:0.018 0.5:0.268 1:0.142]
+path "M102.842 36.865 102.318 38.652" tool=coalquill ink=coal F=[0:0.018 0.5:0.326 1:0.142]
+path "M102.842 36.865 103.574 38.652" tool=coalquill ink=coal F=[0:0.018 0.5:0.326 1:0.142]
+path "M102.842 37.758 101.974 39.545" tool=coalquill ink=coal F=[0:0.018 0.5:0.374 1:0.142]
+path "M102.842 37.758 103.747 39.545" tool=coalquill ink=coal F=[0:0.018 0.5:0.374 1:0.142]
+path "M102.842 38.652 101.722 40.439" tool=coalquill ink=coal F=[0:0.018 0.5:0.418 1:0.142]
+path "M102.842 38.652 103.714 40.439" tool=coalquill ink=coal F=[0:0.018 0.5:0.418 1:0.142]
+path "M102.842 39.545 101.814 41.332" tool=coalquill ink=coal F=[0:0.018 0.5:0.457 1:0.142]
+path "M102.842 39.545 103.924 41.332" tool=coalquill ink=coal F=[0:0.018 0.5:0.457 1:0.142]
+path "M18.476 41.5 18.476 33.772" tool=coal26 ink=coal
+path "M18.476 33.85 17.992 36.322" tool=coalquill ink=coal F=[0:0.018 0.5:0.344 1:0.142]
+path "M18.476 33.85 19.276 36.322" tool=coalquill ink=coal F=[0:0.018 0.5:0.344 1:0.142]
+path "M18.476 35.086 17.924 37.559" tool=coalquill ink=coal F=[0:0.018 0.5:0.407 1:0.142]
+path "M18.476 35.086 19.206 37.559" tool=coalquill ink=coal F=[0:0.018 0.5:0.407 1:0.142]
+path "M18.476 36.322 17.696 38.795" tool=coalquill ink=coal F=[0:0.018 0.5:0.462 1:0.142]
+path "M18.476 36.322 19.164 38.795" tool=coalquill ink=coal F=[0:0.018 0.5:0.462 1:0.142]
+path "M18.476 37.559 17.303 40.032" tool=coalquill ink=coal F=[0:0.018 0.5:0.512 1:0.142]
+path "M18.476 37.559 19.405 40.032" tool=coalquill ink=coal F=[0:0.018 0.5:0.512 1:0.142]
+path "M18.476 38.795 16.841 41.268" tool=coalquill ink=coal F=[0:0.018 0.5:0.558 1:0.142]
+path "M18.476 38.795 19.458 41.268" tool=coalquill ink=coal F=[0:0.018 0.5:0.558 1:0.142]
+path "M106.407 41.5 106.407 30.27" tool=coal26 ink=coal
+path "M106.407 30.382 105.799 33.976" tool=coalquill ink=coal F=[0:0.018 0.5:0.442 1:0.142]
+path "M106.407 30.382 107.23 33.976" tool=coalquill ink=coal F=[0:0.018 0.5:0.442 1:0.142]
+path "M106.407 32.179 105.589 35.773" tool=coalquill ink=coal F=[0:0.018 0.5:0.516 1:0.142]
+path "M106.407 32.179 107.309 35.773" tool=coalquill ink=coal F=[0:0.018 0.5:0.516 1:0.142]
+path "M106.407 33.976 105.413 37.569" tool=coalquill ink=coal F=[0:0.018 0.5:0.581 1:0.142]
+path "M106.407 33.976 108.005 37.569" tool=coalquill ink=coal F=[0:0.018 0.5:0.581 1:0.142]
+path "M106.407 35.773 104.902 39.366" tool=coalquill ink=coal F=[0:0.018 0.5:0.64 1:0.142]
+path "M106.407 35.773 108.164 39.366" tool=coalquill ink=coal F=[0:0.018 0.5:0.64 1:0.142]
+path "M106.407 37.569 104.583 41.163" tool=coalquill ink=coal F=[0:0.018 0.5:0.695 1:0.142]
+path "M106.407 37.569 108.509 41.163" tool=coalquill ink=coal F=[0:0.018 0.5:0.695 1:0.142]
+path "M15.91 41.5 15.91 35.727" tool=coal26 ink=coal
+path "M15.91 35.784 15.588 37.632" tool=coalquill ink=coal F=[0:0.018 0.5:0.276 1:0.142]
+path "M15.91 35.784 16.291 37.632" tool=coalquill ink=coal F=[0:0.018 0.5:0.276 1:0.142]
+path "M15.91 36.708 15.207 38.556" tool=coalquill ink=coal F=[0:0.018 0.5:0.334 1:0.142]
+path "M15.91 36.708 16.51 38.556" tool=coalquill ink=coal F=[0:0.018 0.5:0.334 1:0.142]
+path "M15.91 37.632 15.039 39.479" tool=coalquill ink=coal F=[0:0.018 0.5:0.383 1:0.142]
+path "M15.91 37.632 16.571 39.479" tool=coalquill ink=coal F=[0:0.018 0.5:0.383 1:0.142]
+path "M15.91 38.556 14.864 40.403" tool=coalquill ink=coal F=[0:0.018 0.5:0.427 1:0.142]
+path "M15.91 38.556 16.585 40.403" tool=coalquill ink=coal F=[0:0.018 0.5:0.427 1:0.142]
+path "M15.91 39.479 14.674 41.327" tool=coalquill ink=coal F=[0:0.018 0.5:0.467 1:0.142]
+path "M15.91 39.479 17.13 41.327" tool=coalquill ink=coal F=[0:0.018 0.5:0.467 1:0.142]
+path "M107.881 41.5 107.881 30.234" tool=coal26 ink=coal
+path "M107.881 30.347 107.263 33.952" tool=coalquill ink=coal F=[0:0.018 0.5:0.443 1:0.142]
+path "M107.881 30.347 108.83 33.952" tool=coalquill ink=coal F=[0:0.018 0.5:0.443 1:0.142]
+path "M107.881 32.149 106.828 35.754" tool=coalquill ink=coal F=[0:0.018 0.5:0.517 1:0.142]
+path "M107.881 32.149 108.82 35.754" tool=coalquill ink=coal F=[0:0.018 0.5:0.517 1:0.142]
+path "M107.881 33.952 106.06 37.557" tool=coalquill ink=coal F=[0:0.018 0.5:0.582 1:0.142]
+path "M107.881 33.952 109.204 37.557" tool=coalquill ink=coal F=[0:0.018 0.5:0.582 1:0.142]
+path "M107.881 35.754 106.313 39.36" tool=coalquill ink=coal F=[0:0.018 0.5:0.641 1:0.142]
+path "M107.881 35.754 109.352 39.36" tool=coalquill ink=coal F=[0:0.018 0.5:0.641 1:0.142]
+path "M107.881 37.557 106.071 41.162" tool=coalquill ink=coal F=[0:0.018 0.5:0.697 1:0.142]
+path "M107.881 37.557 110.575 41.162" tool=coalquill ink=coal F=[0:0.018 0.5:0.697 1:0.142]
+path "M16.443 41.5 16.443 31.989" tool=coal26 ink=coal
+path "M16.443 32.084 15.86 35.128" tool=coalquill ink=coal F=[0:0.018 0.5:0.397 1:0.142]
+path "M16.443 32.084 17.004 35.128" tool=coalquill ink=coal F=[0:0.018 0.5:0.397 1:0.142]
+path "M16.443 33.606 15.665 36.649" tool=coalquill ink=coal F=[0:0.018 0.5:0.465 1:0.142]
+path "M16.443 33.606 17.172 36.649" tool=coalquill ink=coal F=[0:0.018 0.5:0.465 1:0.142]
+path "M16.443 35.128 15.019 38.171" tool=coalquill ink=coal F=[0:0.018 0.5:0.526 1:0.142]
+path "M16.443 35.128 17.706 38.171" tool=coalquill ink=coal F=[0:0.018 0.5:0.526 1:0.142]
+path "M16.443 36.649 14.856 39.693" tool=coalquill ink=coal F=[0:0.018 0.5:0.58 1:0.142]
+path "M16.443 36.649 18.237 39.693" tool=coalquill ink=coal F=[0:0.018 0.5:0.58 1:0.142]
+path "M16.443 38.171 15.133 41.215" tool=coalquill ink=coal F=[0:0.018 0.5:0.631 1:0.142]
+path "M16.443 38.171 18.497 41.215" tool=coalquill ink=coal F=[0:0.018 0.5:0.631 1:0.142]
+path "M104.912 41.5 104.912 30.563" tool=coal26 ink=coal
+path "M104.912 30.672 104.139 34.172" tool=coalquill ink=coal F=[0:0.018 0.5:0.435 1:0.142]
+path "M104.912 30.672 105.659 34.172" tool=coalquill ink=coal F=[0:0.018 0.5:0.435 1:0.142]
+path "M104.912 32.422 103.714 35.922" tool=coalquill ink=coal F=[0:0.018 0.5:0.507 1:0.142]
+path "M104.912 32.422 106.273 35.922" tool=coalquill ink=coal F=[0:0.018 0.5:0.507 1:0.142]
+path "M104.912 34.172 103.576 37.672" tool=coalquill ink=coal F=[0:0.018 0.5:0.572 1:0.142]
+path "M104.912 34.172 106.561 37.672" tool=coalquill ink=coal F=[0:0.018 0.5:0.572 1:0.142]
+path "M104.912 35.922 103.315 39.422" tool=coalquill ink=coal F=[0:0.018 0.5:0.63 1:0.142]
+path "M104.912 35.922 106.229 39.422" tool=coalquill ink=coal F=[0:0.018 0.5:0.63 1:0.142]
+path "M104.912 37.672 102.748 41.172" tool=coalquill ink=coal F=[0:0.018 0.5:0.685 1:0.142]
+path "M104.912 37.672 107.092 41.172" tool=coalquill ink=coal F=[0:0.018 0.5:0.685 1:0.142]
+path "M11.555 41.5 11.555 30.348" tool=coal26 ink=coal
+path "M11.555 30.46 10.727 34.028" tool=coalquill ink=coal F=[0:0.018 0.5:0.44 1:0.142]
+path "M11.555 30.46 12.349 34.028" tool=coalquill ink=coal F=[0:0.018 0.5:0.44 1:0.142]
+path "M11.555 32.244 10.76 35.813" tool=coalquill ink=coal F=[0:0.018 0.5:0.513 1:0.142]
+path "M11.555 32.244 12.924 35.813" tool=coalquill ink=coal F=[0:0.018 0.5:0.513 1:0.142]
+path "M11.555 34.028 10.227 37.597" tool=coalquill ink=coal F=[0:0.018 0.5:0.578 1:0.142]
+path "M11.555 34.028 12.682 37.597" tool=coalquill ink=coal F=[0:0.018 0.5:0.578 1:0.142]
+path "M11.555 35.813 10.028 39.381" tool=coalquill ink=coal F=[0:0.018 0.5:0.638 1:0.142]
+path "M11.555 35.813 13.443 39.381" tool=coalquill ink=coal F=[0:0.018 0.5:0.638 1:0.142]
+path "M11.555 37.597 10.198 41.165" tool=coalquill ink=coal F=[0:0.018 0.5:0.693 1:0.142]
+path "M11.555 37.597 12.975 41.165" tool=coalquill ink=coal F=[0:0.018 0.5:0.693 1:0.142]
+path "M109.739 41.5 109.739 28.555" tool=coal26 ink=coal
+path "M109.739 28.684 108.547 32.827" tool=coalquill ink=coal F=[0:0.018 0.5:0.483 1:0.142]
+path "M109.739 28.684 110.974 32.827" tool=coalquill ink=coal F=[0:0.018 0.5:0.483 1:0.142]
+path "M109.739 30.755 108.185 34.898" tool=coalquill ink=coal F=[0:0.018 0.5:0.562 1:0.142]
+path "M109.739 30.755 110.662 34.898" tool=coalquill ink=coal F=[0:0.018 0.5:0.562 1:0.142]
+path "M109.739 32.827 108.09 36.969" tool=coalquill ink=coal F=[0:0.018 0.5:0.632 1:0.142]
+path "M109.739 32.827 111.467 36.969" tool=coalquill ink=coal F=[0:0.018 0.5:0.632 1:0.142]
+path "M109.739 34.898 107.199 39.04" tool=coalquill ink=coal F=[0:0.018 0.5:0.696 1:0.142]
+path "M109.739 34.898 111.346 39.04" tool=coalquill ink=coal F=[0:0.018 0.5:0.696 1:0.142]
+path "M109.739 36.969 107.598 41.112" tool=coalquill ink=coal F=[0:0.018 0.5:0.755 1:0.142]
+path "M109.739 36.969 112.769 41.112" tool=coalquill ink=coal F=[0:0.018 0.5:0.755 1:0.142]
+path "M14.303 41.5 14.303 33.39" tool=coal26 ink=coal
+path "M14.303 33.472 13.513 36.067" tool=coalquill ink=coal F=[0:0.018 0.5:0.356 1:0.142]
+path "M14.303 33.472 14.846 36.067" tool=coalquill ink=coal F=[0:0.018 0.5:0.356 1:0.142]
+path "M14.303 34.769 13.631 37.364" tool=coalquill ink=coal F=[0:0.018 0.5:0.42 1:0.142]
+path "M14.303 34.769 14.948 37.364" tool=coalquill ink=coal F=[0:0.018 0.5:0.42 1:0.142]
+path "M14.303 36.067 13.216 38.662" tool=coalquill ink=coal F=[0:0.018 0.5:0.477 1:0.142]
+path "M14.303 36.067 15.032 38.662" tool=coalquill ink=coal F=[0:0.018 0.5:0.477 1:0.142]
+path "M14.303 37.364 12.769 39.959" tool=coalquill ink=coal F=[0:0.018 0.5:0.527 1:0.142]
+path "M14.303 37.364 15.573 39.959" tool=coalquill ink=coal F=[0:0.018 0.5:0.527 1:0.142]
+path "M14.303 38.662 12.509 41.257" tool=coalquill ink=coal F=[0:0.018 0.5:0.574 1:0.142]
+path "M14.303 38.662 15.882 41.257" tool=coalquill ink=coal F=[0:0.018 0.5:0.574 1:0.142]
+path "M100.405 41.5 100.405 37.409" tool=coal26 ink=coal
+path "M100.405 37.45 99.986 38.759" tool=coalquill ink=coal F=[0:0.018 0.5:0.199 1:0.142]
+path "M100.405 37.45 100.658 38.759" tool=coalquill ink=coal F=[0:0.018 0.5:0.199 1:0.142]
+path "M100.405 38.104 99.893 39.414" tool=coalquill ink=coal F=[0:0.018 0.5:0.254 1:0.142]
+path "M100.405 38.104 100.884 39.414" tool=coalquill ink=coal F=[0:0.018 0.5:0.254 1:0.142]
+path "M100.405 38.759 99.727 40.068" tool=coalquill ink=coal F=[0:0.018 0.5:0.299 1:0.142]
+path "M100.405 38.759 100.97 40.068" tool=coalquill ink=coal F=[0:0.018 0.5:0.299 1:0.142]
+path "M100.405 39.414 99.95 40.723" tool=coalquill ink=coal F=[0:0.018 0.5:0.338 1:0.142]
+path "M100.405 39.414 101.135 40.723" tool=coalquill ink=coal F=[0:0.018 0.5:0.338 1:0.142]
+path "M100.405 40.068 99.846 41.377" tool=coalquill ink=coal F=[0:0.018 0.5:0.373 1:0.142]
+path "M100.405 40.068 101.057 41.377" tool=coalquill ink=coal F=[0:0.018 0.5:0.373 1:0.142]
+path "M10.976 41.5 10.976 24.781" tool=coal26 ink=coal
+path "M10.976 24.948 9.259 30.298" tool=coalquill ink=coal F=[0:0.018 0.5:0.565 1:0.142]
+path "M10.976 24.948 12.361 30.298" tool=coalquill ink=coal F=[0:0.018 0.5:0.565 1:0.142]
+path "M10.976 27.623 9.611 32.973" tool=coalquill ink=coal F=[0:0.018 0.5:0.654 1:0.142]
+path "M10.976 27.623 13.227 32.973" tool=coalquill ink=coal F=[0:0.018 0.5:0.654 1:0.142]
+path "M10.976 30.298 8.49 35.648" tool=coalquill ink=coal F=[0:0.018 0.5:0.733 1:0.142]
+path "M10.976 30.298 13.233 35.648" tool=coalquill ink=coal F=[0:0.018 0.5:0.733 1:0.142]
+path "M10.976 32.973 7.882 38.323" tool=coalquill ink=coal F=[0:0.018 0.5:0.807 1:0.142]
+path "M10.976 32.973 13.529 38.323" tool=coalquill ink=coal F=[0:0.018 0.5:0.807 1:0.142]
+path "M10.976 35.648 8.323 40.998" tool=coalquill ink=coal F=[0:0.018 0.5:0.876 1:0.142]
+path "M10.976 35.648 13.032 40.998" tool=coalquill ink=coal F=[0:0.018 0.5:0.876 1:0.142]
+path "M108.886 41.5 108.886 28.806" tool=coal26 ink=coal
+path "M108.886 28.933 107.944 32.995" tool=coalquill ink=coal F=[0:0.018 0.5:0.478 1:0.142]
+path "M108.886 28.933 109.931 32.995" tool=coalquill ink=coal F=[0:0.018 0.5:0.478 1:0.142]
+path "M108.886 30.964 107.57 35.026" tool=coalquill ink=coal F=[0:0.018 0.5:0.555 1:0.142]
+path "M108.886 30.964 110.283 35.026" tool=coalquill ink=coal F=[0:0.018 0.5:0.555 1:0.142]
+path "M108.886 32.995 106.773 37.057" tool=coalquill ink=coal F=[0:0.018 0.5:0.624 1:0.142]
+path "M108.886 32.995 110.196 37.057" tool=coalquill ink=coal F=[0:0.018 0.5:0.624 1:0.142]
+path "M108.886 35.026 107.132 39.088" tool=coalquill ink=coal F=[0:0.018 0.5:0.688 1:0.142]
+path "M108.886 35.026 111.278 39.088" tool=coalquill ink=coal F=[0:0.018 0.5:0.688 1:0.142]
+path "M108.886 37.057 106.859 41.119" tool=coalquill ink=coal F=[0:0.018 0.5:0.747 1:0.142]
+path "M108.886 37.057 111.574 41.119" tool=coalquill ink=coal F=[0:0.018 0.5:0.747 1:0.142]
+path "M18.77 41.5 18.77 35.897" tool=coal26 ink=coal
+path "M18.77 35.953 18.239 37.746" tool=coalquill ink=coal F=[0:0.018 0.5:0.269 1:0.142]
+path "M18.77 35.953 19.181 37.746" tool=coalquill ink=coal F=[0:0.018 0.5:0.269 1:0.142]
+path "M18.77 36.85 18.239 38.643" tool=coalquill ink=coal F=[0:0.018 0.5:0.326 1:0.142]
+path "M18.77 36.85 19.538 38.643" tool=coalquill ink=coal F=[0:0.018 0.5:0.326 1:0.142]
+path "M18.77 37.746 18.09 39.539" tool=coalquill ink=coal F=[0:0.018 0.5:0.375 1:0.142]
+path "M18.77 37.746 19.702 39.539" tool=coalquill ink=coal F=[0:0.018 0.5:0.375 1:0.142]
+path "M18.77 38.643 17.873 40.435" tool=coalquill ink=coal F=[0:0.018 0.5:0.418 1:0.142]
+path "M18.77 38.643 19.4 40.435" tool=coalquill ink=coal F=[0:0.018 0.5:0.418 1:0.142]
+path "M18.77 39.539 17.444 41.332" tool=coalquill ink=coal F=[0:0.018 0.5:0.458 1:0.142]
+path "M18.77 39.539 19.865 41.332" tool=coalquill ink=coal F=[0:0.018 0.5:0.458 1:0.142]
+path "M100.849 41.5 100.849 35.714" tool=coal26 ink=coal
+path "M100.849 35.772 100.42 37.623" tool=coalquill ink=coal F=[0:0.018 0.5:0.276 1:0.142]
+path "M100.849 35.772 101.441 37.623" tool=coalquill ink=coal F=[0:0.018 0.5:0.276 1:0.142]
+path "M100.849 36.697 100.415 38.549" tool=coalquill ink=coal F=[0:0.018 0.5:0.334 1:0.142]
+path "M100.849 36.697 101.372 38.549" tool=coalquill ink=coal F=[0:0.018 0.5:0.334 1:0.142]
+path "M100.849 37.623 100.337 39.475" tool=coalquill ink=coal F=[0:0.018 0.5:0.383 1:0.142]
+path "M100.849 37.623 101.518 39.475" tool=coalquill ink=coal F=[0:0.018 0.5:0.383 1:0.142]
+path "M100.849 38.549 99.684 40.401" tool=coalquill ink=coal F=[0:0.018 0.5:0.427 1:0.142]
+path "M100.849 38.549 101.878 40.401" tool=coalquill ink=coal F=[0:0.018 0.5:0.427 1:0.142]
+path "M100.849 39.475 99.522 41.326" tool=coalquill ink=coal F=[0:0.018 0.5:0.467 1:0.142]
+path "M100.849 39.475 102.202 41.326" tool=coalquill ink=coal F=[0:0.018 0.5:0.467 1:0.142]
+path "M10.085 41.5 10.085 32.202" tool=coal26 ink=coal
+path "M10.085 32.295 9.17 35.27" tool=coalquill ink=coal F=[0:0.018 0.5:0.391 1:0.142]
+path "M10.085 32.295 11.039 35.27" tool=coalquill ink=coal F=[0:0.018 0.5:0.391 1:0.142]
+path "M10.085 33.783 9.428 36.758" tool=coalquill ink=coal F=[0:0.018 0.5:0.459 1:0.142]
+path "M10.085 33.783 11.27 36.758" tool=coalquill ink=coal F=[0:0.018 0.5:0.459 1:0.142]
+path "M10.085 35.27 8.498 38.246" tool=coalquill ink=coal F=[0:0.018 0.5:0.518 1:0.142]
+path "M10.085 35.27 11.26 38.246" tool=coalquill ink=coal F=[0:0.018 0.5:0.518 1:0.142]
+path "M10.085 36.758 8.568 39.733" tool=coalquill ink=coal F=[0:0.018 0.5:0.573 1:0.142]
+path "M10.085 36.758 11.936 39.733" tool=coalquill ink=coal F=[0:0.018 0.5:0.573 1:0.142]
+path "M10.085 38.246 7.995 41.221" tool=coalquill ink=coal F=[0:0.018 0.5:0.623 1:0.142]
+path "M10.085 38.246 12.044 41.221" tool=coalquill ink=coal F=[0:0.018 0.5:0.623 1:0.142]
+path "M110.366 41.5 110.366 30.481" tool=coal26 ink=coal
+path "M110.366 30.591 109.29 34.117" tool=coalquill ink=coal F=[0:0.018 0.5:0.437 1:0.142]
+path "M110.366 30.591 111.379 34.117" tool=coalquill ink=coal F=[0:0.018 0.5:0.437 1:0.142]
+path "M110.366 32.354 109.177 35.88" tool=coalquill ink=coal F=[0:0.018 0.5:0.51 1:0.142]
+path "M110.366 32.354 111.333 35.88" tool=coalquill ink=coal F=[0:0.018 0.5:0.51 1:0.142]
+path "M110.366 34.117 109.118 37.643" tool=coalquill ink=coal F=[0:0.018 0.5:0.574 1:0.142]
+path "M110.366 34.117 111.406 37.643" tool=coalquill ink=coal F=[0:0.018 0.5:0.574 1:0.142]
+path "M110.366 35.88 108.609 39.406" tool=coalquill ink=coal F=[0:0.018 0.5:0.633 1:0.142]
+path "M110.366 35.88 111.941 39.406" tool=coalquill ink=coal F=[0:0.018 0.5:0.633 1:0.142]
+path "M110.366 37.643 108.608 41.169" tool=coalquill ink=coal F=[0:0.018 0.5:0.688 1:0.142]
+path "M110.366 37.643 111.795 41.169" tool=coalquill ink=coal F=[0:0.018 0.5:0.688 1:0.142]
+path "M16.444 41.5 16.444 35.718" tool=coal26 ink=coal
+path "M16.444 35.776 15.96 37.626" tool=coalquill ink=coal F=[0:0.018 0.5:0.276 1:0.142]
+path "M16.444 35.776 16.995 37.626" tool=coalquill ink=coal F=[0:0.018 0.5:0.276 1:0.142]
+path "M16.444 36.701 15.664 38.551" tool=coalquill ink=coal F=[0:0.018 0.5:0.334 1:0.142]
+path "M16.444 36.701 16.908 38.551" tool=coalquill ink=coal F=[0:0.018 0.5:0.334 1:0.142]
+path "M16.444 37.626 15.7 39.476" tool=coalquill ink=coal F=[0:0.018 0.5:0.383 1:0.142]
+path "M16.444 37.626 17.151 39.476" tool=coalquill ink=coal F=[0:0.018 0.5:0.383 1:0.142]
+path "M16.444 38.551 15.411 40.401" tool=coalquill ink=coal F=[0:0.018 0.5:0.427 1:0.142]
+path "M16.444 38.551 17.622 40.401" tool=coalquill ink=coal F=[0:0.018 0.5:0.427 1:0.142]
+path "M16.444 39.476 15.183 41.327" tool=coalquill ink=coal F=[0:0.018 0.5:0.467 1:0.142]
+path "M16.444 39.476 17.293 41.327" tool=coalquill ink=coal F=[0:0.018 0.5:0.467 1:0.142]
+path "M106.581 41.5 106.581 29.389" tool=coal26 ink=coal
+path "M106.581 29.51 105.48 33.386" tool=coalquill ink=coal F=[0:0.018 0.5:0.464 1:0.142]
+path "M106.581 29.51 107.232 33.386" tool=coalquill ink=coal F=[0:0.018 0.5:0.464 1:0.142]
+path "M106.581 31.448 104.987 35.323" tool=coalquill ink=coal F=[0:0.018 0.5:0.54 1:0.142]
+path "M106.581 31.448 108.227 35.323" tool=coalquill ink=coal F=[0:0.018 0.5:0.54 1:0.142]
+path "M106.581 33.386 105.146 37.261" tool=coalquill ink=coal F=[0:0.018 0.5:0.607 1:0.142]
+path "M106.581 33.386 108.523 37.261" tool=coalquill ink=coal F=[0:0.018 0.5:0.607 1:0.142]
+path "M106.581 35.323 104.44 39.199" tool=coalquill ink=coal F=[0:0.018 0.5:0.669 1:0.142]
+path "M106.581 35.323 109.065 39.199" tool=coalquill ink=coal F=[0:0.018 0.5:0.669 1:0.142]
+path "M106.581 37.261 104.389 41.137" tool=coalquill ink=coal F=[0:0.018 0.5:0.727 1:0.142]
+path "M106.581 37.261 108.289 41.137" tool=coalquill ink=coal F=[0:0.018 0.5:0.727 1:0.142]
+path "M9.925 41.5 9.925 23.881" tool=coal26 ink=coal
+path "M9.925 24.058 8.249 29.696" tool=coalquill ink=coal F=[0:0.018 0.5:0.583 1:0.142]
+path "M9.925 24.058 11.674 29.696" tool=coalquill ink=coal F=[0:0.018 0.5:0.583 1:0.142]
+path "M9.925 26.877 7.521 32.515" tool=coalquill ink=coal F=[0:0.018 0.5:0.674 1:0.142]
+path "M9.925 26.877 11.544 32.515" tool=coalquill ink=coal F=[0:0.018 0.5:0.674 1:0.142]
+path "M9.925 29.696 6.981 35.333" tool=coalquill ink=coal F=[0:0.018 0.5:0.756 1:0.142]
+path "M9.925 29.696 11.882 35.333" tool=coalquill ink=coal F=[0:0.018 0.5:0.756 1:0.142]
+path "M9.925 32.515 7.016 38.152" tool=coalquill ink=coal F=[0:0.018 0.5:0.832 1:0.142]
+path "M9.925 32.515 12.3 38.152" tool=coalquill ink=coal F=[0:0.018 0.5:0.832 1:0.142]
+path "M9.925 35.333 5.756 40.971" tool=coalquill ink=coal F=[0:0.018 0.5:0.903 1:0.142]
+path "M9.925 35.333 14 40.971" tool=coalquill ink=coal F=[0:0.018 0.5:0.903 1:0.142]
+path "M107.185 41.5 107.185 33.203" tool=coal26 ink=coal
+path "M107.185 33.286 106.477 35.941" tool=coalquill ink=coal F=[0:0.018 0.5:0.362 1:0.142]
+path "M107.185 33.286 108.027 35.941" tool=coalquill ink=coal F=[0:0.018 0.5:0.362 1:0.142]
+path "M107.185 34.613 106.302 37.268" tool=coalquill ink=coal F=[0:0.018 0.5:0.427 1:0.142]
+path "M107.185 34.613 107.947 37.268" tool=coalquill ink=coal F=[0:0.018 0.5:0.427 1:0.142]
+path "M107.185 35.941 106.042 38.596" tool=coalquill ink=coal F=[0:0.018 0.5:0.483 1:0.142]
+path "M107.185 35.941 108.365 38.596" tool=coalquill ink=coal F=[0:0.018 0.5:0.483 1:0.142]
+path "M107.185 37.268 105.92 39.924" tool=coalquill ink=coal F=[0:0.018 0.5:0.535 1:0.142]
+path "M107.185 37.268 108.669 39.924" tool=coalquill ink=coal F=[0:0.018 0.5:0.535 1:0.142]
+path "M107.185 38.596 106.07 41.251" tool=coalquill ink=coal F=[0:0.018 0.5:0.582 1:0.142]
+path "M107.185 38.596 108.728 41.251" tool=coalquill ink=coal F=[0:0.018 0.5:0.582 1:0.142]
+path "M10.604 41.5 10.604 28.666" tool=coal26 ink=coal
+path "M10.604 28.794 9.491 32.901" tool=coalquill ink=coal F=[0:0.018 0.5:0.481 1:0.142]
+path "M10.604 28.794 11.576 32.901" tool=coalquill ink=coal F=[0:0.018 0.5:0.481 1:0.142]
+path "M10.604 30.848 9.488 34.955" tool=coalquill ink=coal F=[0:0.018 0.5:0.559 1:0.142]
+path "M10.604 30.848 12.069 34.955" tool=coalquill ink=coal F=[0:0.018 0.5:0.559 1:0.142]
+path "M10.604 32.901 9.437 37.008" tool=coalquill ink=coal F=[0:0.018 0.5:0.628 1:0.142]
+path "M10.604 32.901 11.797 37.008" tool=coalquill ink=coal F=[0:0.018 0.5:0.628 1:0.142]
+path "M10.604 34.955 8.091 39.062" tool=coalquill ink=coal F=[0:0.018 0.5:0.692 1:0.142]
+path "M10.604 34.955 13.004 39.062" tool=coalquill ink=coal F=[0:0.018 0.5:0.692 1:0.142]
+path "M10.604 37.008 8.71 41.115" tool=coalquill ink=coal F=[0:0.018 0.5:0.752 1:0.142]
+path "M10.604 37.008 13.071 41.115" tool=coalquill ink=coal F=[0:0.018 0.5:0.752 1:0.142]
+path "M102.231 41.5 102.231 33.084" tool=coal26 ink=coal
+path "M102.231 33.168 101.615 35.861" tool=coalquill ink=coal F=[0:0.018 0.5:0.366 1:0.142]
+path "M102.231 33.168 102.947 35.861" tool=coalquill ink=coal F=[0:0.018 0.5:0.366 1:0.142]
+path "M102.231 34.514 101.148 37.208" tool=coalquill ink=coal F=[0:0.018 0.5:0.431 1:0.142]
+path "M102.231 34.514 103.201 37.208" tool=coalquill ink=coal F=[0:0.018 0.5:0.431 1:0.142]
+path "M102.231 35.861 101.247 38.554" tool=coalquill ink=coal F=[0:0.018 0.5:0.488 1:0.142]
+path "M102.231 35.861 103.221 38.554" tool=coalquill ink=coal F=[0:0.018 0.5:0.488 1:0.142]
+path "M102.231 37.208 101.086 39.901" tool=coalquill ink=coal F=[0:0.018 0.5:0.539 1:0.142]
+path "M102.231 37.208 103.498 39.901" tool=coalquill ink=coal F=[0:0.018 0.5:0.539 1:0.142]
+path "M102.231 38.554 100.336 41.248" tool=coalquill ink=coal F=[0:0.018 0.5:0.587 1:0.142]
+path "M102.231 38.554 104.13 41.248" tool=coalquill ink=coal F=[0:0.018 0.5:0.587 1:0.142]
+path "M17.781 41.5 17.781 34.839" tool=coal26 ink=coal
+path "M17.781 34.905 17.371 37.037" tool=coalquill ink=coal F=[0:0.018 0.5:0.309 1:0.142]
+path "M17.781 34.905 18.276 37.037" tool=coalquill ink=coal F=[0:0.018 0.5:0.309 1:0.142]
+path "M17.781 35.971 16.992 38.103" tool=coalquill ink=coal F=[0:0.018 0.5:0.369 1:0.142]
+path "M17.781 35.971 18.606 38.103" tool=coalquill ink=coal F=[0:0.018 0.5:0.369 1:0.142]
+path "M17.781 37.037 16.851 39.169" tool=coalquill ink=coal F=[0:0.018 0.5:0.421 1:0.142]
+path "M17.781 37.037 18.721 39.169" tool=coalquill ink=coal F=[0:0.018 0.5:0.421 1:0.142]
+path "M17.781 38.103 16.809 40.234" tool=coalquill ink=coal F=[0:0.018 0.5:0.467 1:0.142]
+path "M17.781 38.103 18.824 40.234" tool=coalquill ink=coal F=[0:0.018 0.5:0.467 1:0.142]
+path "M17.781 39.169 16.206 41.3" tool=coalquill ink=coal F=[0:0.018 0.5:0.51 1:0.142]
+path "M17.781 39.169 18.856 41.3" tool=coalquill ink=coal F=[0:0.018 0.5:0.51 1:0.142]
+path "M107.365 41.5 107.365 29.752" tool=coal26 ink=coal
+path "M107.365 29.87 106.407 33.629" tool=coalquill ink=coal F=[0:0.018 0.5:0.455 1:0.142]
+path "M107.365 29.87 108.465 33.629" tool=coalquill ink=coal F=[0:0.018 0.5:0.455 1:0.142]
+path "M107.365 31.75 106.348 35.509" tool=coalquill ink=coal F=[0:0.018 0.5:0.53 1:0.142]
+path "M107.365 31.75 108.38 35.509" tool=coalquill ink=coal F=[0:0.018 0.5:0.53 1:0.142]
+path "M107.365 33.629 105.967 37.388" tool=coalquill ink=coal F=[0:0.018 0.5:0.596 1:0.142]
+path "M107.365 33.629 109.353 37.388" tool=coalquill ink=coal F=[0:0.018 0.5:0.596 1:0.142]
+path "M107.365 35.509 105.589 39.268" tool=coalquill ink=coal F=[0:0.018 0.5:0.657 1:0.142]
+path "M107.365 35.509 109.605 39.268" tool=coalquill ink=coal F=[0:0.018 0.5:0.657 1:0.142]
+path "M107.365 37.388 105.586 41.148" tool=coalquill ink=coal F=[0:0.018 0.5:0.714 1:0.142]
+path "M107.365 37.388 109.06 41.148" tool=coalquill ink=coal F=[0:0.018 0.5:0.714 1:0.142]
+path "M17.634 41.5 17.634 36.669" tool=coal26 ink=coal
+path "M17.634 36.717 17.222 38.263" tool=coalquill ink=coal F=[0:0.018 0.5:0.236 1:0.142]
+path "M17.634 36.717 17.987 38.263" tool=coalquill ink=coal F=[0:0.018 0.5:0.236 1:0.142]
+path "M17.634 37.49 17.23 39.036" tool=coalquill ink=coal F=[0:0.018 0.5:0.292 1:0.142]
+path "M17.634 37.49 18.148 39.036" tool=coalquill ink=coal F=[0:0.018 0.5:0.292 1:0.142]
+path "M17.634 38.263 17.038 39.809" tool=coalquill ink=coal F=[0:0.018 0.5:0.338 1:0.142]
+path "M17.634 38.263 18.136 39.809" tool=coalquill ink=coal F=[0:0.018 0.5:0.338 1:0.142]
+path "M17.634 39.036 17.047 40.582" tool=coalquill ink=coal F=[0:0.018 0.5:0.379 1:0.142]
+path "M17.634 39.036 18.62 40.582" tool=coalquill ink=coal F=[0:0.018 0.5:0.379 1:0.142]
+path "M17.634 39.809 16.772 41.355" tool=coalquill ink=coal F=[0:0.018 0.5:0.417 1:0.142]
+path "M17.634 39.809 18.222 41.355" tool=coalquill ink=coal F=[0:0.018 0.5:0.417 1:0.142]
+path "M104.071 41.5 104.071 35.365" tool=coal26 ink=coal
+path "M104.071 35.426 103.598 37.39" tool=coalquill ink=coal F=[0:0.018 0.5:0.29 1:0.142]
+path "M104.071 35.426 104.556 37.39" tool=coalquill ink=coal F=[0:0.018 0.5:0.29 1:0.142]
+path "M104.071 36.408 103.431 38.371" tool=coalquill ink=coal F=[0:0.018 0.5:0.348 1:0.142]
+path "M104.071 36.408 104.833 38.371" tool=coalquill ink=coal F=[0:0.018 0.5:0.348 1:0.142]
+path "M104.071 37.39 103.349 39.353" tool=coalquill ink=coal F=[0:0.018 0.5:0.399 1:0.142]
+path "M104.071 37.39 105.081 39.353" tool=coalquill ink=coal F=[0:0.018 0.5:0.399 1:0.142]
+path "M104.071 38.371 103.178 40.334" tool=coalquill ink=coal F=[0:0.018 0.5:0.444 1:0.142]
+path "M104.071 38.371 104.8 40.334" tool=coalquill ink=coal F=[0:0.018 0.5:0.444 1:0.142]
+path "M104.071 39.353 102.899 41.316" tool=coalquill ink=coal F=[0:0.018 0.5:0.485 1:0.142]
+path "M104.071 39.353 105.503 41.316" tool=coalquill ink=coal F=[0:0.018 0.5:0.485 1:0.142]
+path "M19.488 41.5 19.488 34.668" tool=coal26 ink=coal
+path "M19.488 34.736 19.026 36.922" tool=coalquill ink=coal F=[0:0.018 0.5:0.315 1:0.142]
+path "M19.488 34.736 19.871 36.922" tool=coalquill ink=coal F=[0:0.018 0.5:0.315 1:0.142]
+path "M19.488 35.829 18.918 38.016" tool=coalquill ink=coal F=[0:0.018 0.5:0.375 1:0.142]
+path "M19.488 35.829 20.126 38.016" tool=coalquill ink=coal F=[0:0.018 0.5:0.375 1:0.142]
+path "M19.488 36.922 18.326 39.109" tool=coalquill ink=coal F=[0:0.018 0.5:0.428 1:0.142]
+path "M19.488 36.922 20.126 39.109" tool=coalquill ink=coal F=[0:0.018 0.5:0.428 1:0.142]
+path "M19.488 38.016 18.513 40.202" tool=coalquill ink=coal F=[0:0.018 0.5:0.475 1:0.142]
+path "M19.488 38.016 20.872 40.202" tool=coalquill ink=coal F=[0:0.018 0.5:0.475 1:0.142]
+path "M19.488 39.109 18.214 41.295" tool=coalquill ink=coal F=[0:0.018 0.5:0.518 1:0.142]
+path "M19.488 39.109 20.469 41.295" tool=coalquill ink=coal F=[0:0.018 0.5:0.518 1:0.142]
+path "M109.198 41.5 109.198 27.313" tool=coal26 ink=coal
+path "M109.198 27.455 108.273 31.995" tool=coalquill ink=coal F=[0:0.018 0.5:0.511 1:0.142]
+path "M109.198 27.455 110.056 31.995" tool=coalquill ink=coal F=[0:0.018 0.5:0.511 1:0.142]
+path "M109.198 29.725 108.065 34.265" tool=coalquill ink=coal F=[0:0.018 0.5:0.593 1:0.142]
+path "M109.198 29.725 111.006 34.265" tool=coalquill ink=coal F=[0:0.018 0.5:0.593 1:0.142]
+path "M109.198 31.995 106.832 36.534" tool=coalquill ink=coal F=[0:0.018 0.5:0.666 1:0.142]
+path "M109.198 31.995 110.899 36.534" tool=coalquill ink=coal F=[0:0.018 0.5:0.666 1:0.142]
+path "M109.198 34.265 107.23 38.804" tool=coalquill ink=coal F=[0:0.018 0.5:0.734 1:0.142]
+path "M109.198 34.265 112.015 38.804" tool=coalquill ink=coal F=[0:0.018 0.5:0.734 1:0.142]
+path "M109.198 36.534 106.034 41.074" tool=coalquill ink=coal F=[0:0.018 0.5:0.796 1:0.142]
+path "M109.198 36.534 111.502 41.074" tool=coalquill ink=coal F=[0:0.018 0.5:0.796 1:0.142]
+path "M13.572 41.5 13.572 30.109" tool=coal26 ink=coal
+path "M13.572 30.223 12.433 33.868" tool=coalquill ink=coal F=[0:0.018 0.5:0.446 1:0.142]
+path "M13.572 30.223 14.56 33.868" tool=coalquill ink=coal F=[0:0.018 0.5:0.446 1:0.142]
+path "M13.572 32.046 12.29 35.691" tool=coalquill ink=coal F=[0:0.018 0.5:0.52 1:0.142]
+path "M13.572 32.046 14.944 35.691" tool=coalquill ink=coal F=[0:0.018 0.5:0.52 1:0.142]
+path "M13.572 33.868 11.949 37.513" tool=coalquill ink=coal F=[0:0.018 0.5:0.586 1:0.142]
+path "M13.572 33.868 15.186 37.513" tool=coalquill ink=coal F=[0:0.018 0.5:0.586 1:0.142]
+path "M13.572 35.691 11.601 39.336" tool=coalquill ink=coal F=[0:0.018 0.5:0.646 1:0.142]
+path "M13.572 35.691 15.686 39.336" tool=coalquill ink=coal F=[0:0.018 0.5:0.646 1:0.142]
+path "M13.572 37.513 10.939 41.158" tool=coalquill ink=coal F=[0:0.018 0.5:0.701 1:0.142]
+path "M13.572 37.513 15.339 41.158" tool=coalquill ink=coal F=[0:0.018 0.5:0.701 1:0.142]
+path "M107.675 41.5 107.675 32.767" tool=coal26 ink=coal
+path "M107.675 32.855 106.816 35.649" tool=coalquill ink=coal F=[0:0.018 0.5:0.375 1:0.142]
+path "M107.675 32.855 108.325 35.649" tool=coalquill ink=coal F=[0:0.018 0.5:0.375 1:0.142]
+path "M107.675 34.252 106.493 37.046" tool=coalquill ink=coal F=[0:0.018 0.5:0.441 1:0.142]
+path "M107.675 34.252 108.501 37.046" tool=coalquill ink=coal F=[0:0.018 0.5:0.441 1:0.142]
+path "M107.675 35.649 106.547 38.444" tool=coalquill ink=coal F=[0:0.018 0.5:0.499 1:0.142]
+path "M107.675 35.649 108.934 38.444" tool=coalquill ink=coal F=[0:0.018 0.5:0.499 1:0.142]
+path "M107.675 37.046 106.746 39.841" tool=coalquill ink=coal F=[0:0.018 0.5:0.551 1:0.142]
+path "M107.675 37.046 109.229 39.841" tool=coalquill ink=coal F=[0:0.018 0.5:0.551 1:0.142]
+path "M107.675 38.444 106.391 41.238" tool=coalquill ink=coal F=[0:0.018 0.5:0.6 1:0.142]
+path "M107.675 38.444 109.025 41.238" tool=coalquill ink=coal F=[0:0.018 0.5:0.6 1:0.142]
+path "M17.709 41.5 17.709 32.846" tool=coal26 ink=coal
+path "M17.709 32.933 16.818 35.702" tool=coalquill ink=coal F=[0:0.018 0.5:0.373 1:0.142]
+path "M17.709 32.933 18.234 35.702" tool=coalquill ink=coal F=[0:0.018 0.5:0.373 1:0.142]
+path "M17.709 34.317 16.592 37.086" tool=coalquill ink=coal F=[0:0.018 0.5:0.438 1:0.142]
+path "M17.709 34.317 18.605 37.086" tool=coalquill ink=coal F=[0:0.018 0.5:0.438 1:0.142]
+path "M17.709 35.702 16.656 38.471" tool=coalquill ink=coal F=[0:0.018 0.5:0.496 1:0.142]
+path "M17.709 35.702 19.018 38.471" tool=coalquill ink=coal F=[0:0.018 0.5:0.496 1:0.142]
+path "M17.709 37.086 16.349 39.856" tool=coalquill ink=coal F=[0:0.018 0.5:0.548 1:0.142]
+path "M17.709 37.086 18.755 39.856" tool=coalquill ink=coal F=[0:0.018 0.5:0.548 1:0.142]
+path "M17.709 38.471 15.912 41.24" tool=coalquill ink=coal F=[0:0.018 0.5:0.597 1:0.142]
+path "M17.709 38.471 19.135 41.24" tool=coalquill ink=coal F=[0:0.018 0.5:0.597 1:0.142]
+path "M109.07 41.5 109.07 27.416" tool=coal26 ink=coal
+path "M109.07 27.557 108.233 32.064" tool=coalquill ink=coal F=[0:0.018 0.5:0.509 1:0.142]
+path "M109.07 27.557 109.83 32.064" tool=coalquill ink=coal F=[0:0.018 0.5:0.509 1:0.142]
+path "M109.07 29.81 107.908 34.317" tool=coalquill ink=coal F=[0:0.018 0.5:0.591 1:0.142]
+path "M109.07 29.81 110.307 34.317" tool=coalquill ink=coal F=[0:0.018 0.5:0.591 1:0.142]
+path "M109.07 32.064 107.547 36.571" tool=coalquill ink=coal F=[0:0.018 0.5:0.664 1:0.142]
+path "M109.07 32.064 110.983 36.571" tool=coalquill ink=coal F=[0:0.018 0.5:0.664 1:0.142]
+path "M109.07 34.317 107.025 38.824" tool=coalquill ink=coal F=[0:0.018 0.5:0.731 1:0.142]
+path "M109.07 34.317 111.705 38.824" tool=coalquill ink=coal F=[0:0.018 0.5:0.731 1:0.142]
+path "M109.07 36.571 107.134 41.077" tool=coalquill ink=coal F=[0:0.018 0.5:0.793 1:0.142]
+path "M109.07 36.571 111.738 41.077" tool=coalquill ink=coal F=[0:0.018 0.5:0.793 1:0.142]
+path "M17.527 41.5 17.527 34.487" tool=coal26 ink=coal
+path "M17.527 34.557 17.021 36.801" tool=coalquill ink=coal F=[0:0.018 0.5:0.321 1:0.142]
+path "M17.527 34.557 18.223 36.801" tool=coalquill ink=coal F=[0:0.018 0.5:0.321 1:0.142]
+path "M17.527 35.679 16.809 37.923" tool=coalquill ink=coal F=[0:0.018 0.5:0.382 1:0.142]
+path "M17.527 35.679 18.025 37.923" tool=coalquill ink=coal F=[0:0.018 0.5:0.382 1:0.142]
+path "M17.527 36.801 16.784 39.045" tool=coalquill ink=coal F=[0:0.018 0.5:0.435 1:0.142]
+path "M17.527 36.801 18.51 39.045" tool=coalquill ink=coal F=[0:0.018 0.5:0.435 1:0.142]
+path "M17.527 37.923 16.687 40.167" tool=coalquill ink=coal F=[0:0.018 0.5:0.482 1:0.142]
+path "M17.527 37.923 18.434 40.167" tool=coalquill ink=coal F=[0:0.018 0.5:0.482 1:0.142]
+path "M17.527 39.045 16.669 41.29" tool=coalquill ink=coal F=[0:0.018 0.5:0.526 1:0.142]
+path "M17.527 39.045 18.454 41.29" tool=coalquill ink=coal F=[0:0.018 0.5:0.526 1:0.142]
+path "M104.23 41.5 104.23 34.195" tool=coal26 ink=coal
+path "M104.23 34.268 103.501 36.605" tool=coalquill ink=coal F=[0:0.018 0.5:0.331 1:0.142]
+path "M104.23 34.268 104.662 36.605" tool=coalquill ink=coal F=[0:0.018 0.5:0.331 1:0.142]
+path "M104.23 35.437 103.385 37.774" tool=coalquill ink=coal F=[0:0.018 0.5:0.393 1:0.142]
+path "M104.23 35.437 104.863 37.774" tool=coalquill ink=coal F=[0:0.018 0.5:0.393 1:0.142]
+path "M104.23 36.605 103.213 38.943" tool=coalquill ink=coal F=[0:0.018 0.5:0.446 1:0.142]
+path "M104.23 36.605 105.311 38.943" tool=coalquill ink=coal F=[0:0.018 0.5:0.446 1:0.142]
+path "M104.23 37.774 103.092 40.112" tool=coalquill ink=coal F=[0:0.018 0.5:0.495 1:0.142]
+path "M104.23 37.774 105.654 40.112" tool=coalquill ink=coal F=[0:0.018 0.5:0.495 1:0.142]
+path "M104.23 38.943 102.747 41.281" tool=coalquill ink=coal F=[0:0.018 0.5:0.539 1:0.142]
+path "M104.23 38.943 105.703 41.281" tool=coalquill ink=coal F=[0:0.018 0.5:0.539 1:0.142]
+path "M41.44 47.003 Q43.27 46.586 45.905 46.894" tool=coalquill ink=coal F=[0:0.08 0.5:0.259 1:0.018]
+refill palequill pale dwell=.5
+path "M95.663 49.602 Q96.947 49.899 98.794 49.518" tool=palequill ink=pale F=[0:0.08 0.5:0.442 1:0.018]
+path "M57.592 48.008 Q57.866 47.538 58.26 48.196" tool=palequill ink=pale F=[0:0.08 0.5:0.37 1:0.018]
+path "M70.94 53.888 Q73.077 53.771 76.153 53.991" tool=palequill ink=pale F=[0:0.08 0.5:0.496 1:0.018]
+refill bloodquill blood dwell=.5
+path "M78.117 54.239 Q80.588 53.91 84.144 54.399" tool=bloodquill ink=blood F=[0:0.08 0.5:0.288 1:0.018]
+path "M81.282 51.522 Q83.269 51.057 86.129 51.62" tool=bloodquill ink=blood F=[0:0.08 0.5:0.359 1:0.018]
+path "M39.79 49.276 Q40.441 49.47 41.377 49.412" tool=palequill ink=pale F=[0:0.08 0.5:0.325 1:0.018]
+path "M74.397 43.3 Q76.232 43.037 78.872 43.449" tool=palequill ink=pale F=[0:0.08 0.5:0.465 1:0.018]
+path "M34.883 51.408 Q36.739 51.016 39.41 51.475" tool=palequill ink=pale F=[0:0.08 0.5:0.476 1:0.018]
+path "M22.329 42.685 Q23.134 42.826 24.292 42.623" tool=palequill ink=pale F=[0:0.08 0.5:0.548 1:0.018]
+path "M77.031 51.126 Q79.995 50.764 84.261 51.32" tool=palequill ink=pale F=[0:0.08 0.5:0.197 1:0.018]
+path "M42.284 49.837 Q44.125 49.757 46.774 49.846" tool=palequill ink=pale F=[0:0.08 0.5:0.434 1:0.018]
+path "M66.703 48.972 Q67.702 48.73 69.139 49.095" tool=palequill ink=pale F=[0:0.08 0.5:0.422 1:0.018]
+path "M52.038 53.804 Q55.585 53.376 60.689 53.925" tool=coalquill ink=coal F=[0:0.08 0.5:0.207 1:0.018]
+path "M75.234 55.957 Q77.112 56.06 79.815 56.145" tool=coalquill ink=coal F=[0:0.08 0.5:0.507 1:0.018]
+path "M78.294 51.345 Q80.437 51.252 83.521 51.24" tool=bloodquill ink=blood F=[0:0.08 0.5:0.244 1:0.018]
+path "M113.33 49.989 Q113.83 50.018 114.55 49.98" tool=palequill ink=pale F=[0:0.08 0.5:0.405 1:0.018]
+path "M92.878 43.166 Q94.161 42.811 96.008 43.267" tool=bloodquill ink=blood F=[0:0.08 0.5:0.425 1:0.018]
+path "M106.126 45.991 Q106.95 46.208 108.136 45.927" tool=palequill ink=pale F=[0:0.08 0.5:0.515 1:0.018]
+path "M15.019 50.606 Q18.619 50.677 23.799 50.493" tool=palequill ink=pale F=[0:0.08 0.5:0.554 1:0.018]
+path "M35.572 52.614 Q36.933 52.319 38.89 52.65" tool=palequill ink=pale F=[0:0.08 0.5:0.48 1:0.018]
+path "M39.926 43.154 Q41.064 43.408 42.7 43.07" tool=coalquill ink=coal F=[0:0.08 0.5:0.548 1:0.018]
+path "M42.808 47.884 Q45.359 48.275 49.03 47.904" tool=palequill ink=pale F=[0:0.08 0.5:0.209 1:0.018]
+path "M88.974 51.511 Q90.837 51.458 93.517 51.447" tool=bloodquill ink=blood F=[0:0.08 0.5:0.357 1:0.018]
+path "M93.252 54.024 Q94.96 54.418 97.416 54.125" tool=bloodquill ink=blood F=[0:0.08 0.5:0.308 1:0.018]
+path "M18.074 51.228 Q18.538 51.523 19.205 51.069" tool=coalquill ink=coal F=[0:0.08 0.5:0.337 1:0.018]
+path "M80.965 56.756 Q81.801 56.428 83.004 56.804" tool=bloodquill ink=blood F=[0:0.08 0.5:0.205 1:0.018]
+path "M66.389 49.564 Q68.929 49.678 72.584 49.688" tool=palequill ink=pale F=[0:0.08 0.5:0.524 1:0.018]
+path "M32.925 49.179 Q35.542 48.958 39.307 49.256" tool=palequill ink=pale F=[0:0.08 0.5:0.409 1:0.018]
+path "M62.025 46.935 Q62.765 47.09 63.83 46.894" tool=palequill ink=pale F=[0:0.08 0.5:0.306 1:0.018]
+path "M62.223 42.109 Q62.867 42.017 63.794 41.952" tool=palequill ink=pale F=[0:0.08 0.5:0.4 1:0.018]
+path "M84.928 44.171 Q85.462 43.964 86.231 44.368" tool=bloodquill ink=blood F=[0:0.08 0.5:0.41 1:0.018]
+path "M95.726 49.823 Q96.571 50.057 97.788 49.833" tool=palequill ink=pale F=[0:0.08 0.5:0.218 1:0.018]
+path "M111.731 50.732 Q112.887 50.722 114.55 50.92" tool=palequill ink=pale F=[0:0.08 0.5:0.411 1:0.018]
+path "M47.32 45.035 Q49.976 44.696 53.799 45.187" tool=coalquill ink=coal F=[0:0.08 0.5:0.552 1:0.018]
+path "M65.863 42.984 Q67.669 43.42 70.268 42.946" tool=palequill ink=pale F=[0:0.08 0.5:0.439 1:0.018]
+path "M21.03 42.076 Q21.317 42.392 21.731 41.99" tool=coalquill ink=coal F=[0:0.08 0.5:0.313 1:0.018]
+path "M83.848 52.867 Q85.117 52.606 86.943 52.816" tool=bloodquill ink=blood F=[0:0.08 0.5:0.252 1:0.018]
+path "M107.936 46.995 Q109.195 47.199 111.006 47.162" tool=coalquill ink=coal F=[0:0.08 0.5:0.206 1:0.018]
+path "M107.782 50.859 Q110.336 50.771 114.011 50.998" tool=palequill ink=pale F=[0:0.08 0.5:0.54 1:0.018]
+path "M105.985 47.879 Q109.449 48.041 114.434 47.841" tool=palequill ink=pale F=[0:0.08 0.5:0.254 1:0.018]
+path "M70.411 47.349 Q71.967 47.048 74.206 47.296" tool=palequill ink=pale F=[0:0.08 0.5:0.505 1:0.018]
+path "M70.864 50.781 Q71.726 50.808 72.967 50.944" tool=palequill ink=pale F=[0:0.08 0.5:0.433 1:0.018]
+path "M86.855 45.796 Q89.438 45.674 93.155 45.81" tool=bloodquill ink=blood F=[0:0.08 0.5:0.417 1:0.018]
+path "M62.087 50.466 Q65.333 50.378 70.004 50.318" tool=palequill ink=pale F=[0:0.08 0.5:0.294 1:0.018]
+path "M77.332 44.635 Q80.047 44.861 83.953 44.772" tool=bloodquill ink=blood F=[0:0.08 0.5:0.409 1:0.018]
+path "M101.505 51.261 Q103.411 51.401 106.154 51.338" tool=coalquill ink=coal F=[0:0.08 0.5:0.545 1:0.018]
+path "M26.356 56.527 Q26.831 56.722 27.515 56.689" tool=palequill ink=pale F=[0:0.08 0.5:0.363 1:0.018]
+path "M41.46 49.678 Q42.757 49.989 44.623 49.649" tool=palequill ink=pale F=[0:0.08 0.5:0.554 1:0.018]
+path "M106.006 42.367 Q106.725 42.434 107.76 42.408" tool=palequill ink=pale F=[0:0.08 0.5:0.445 1:0.018]
+path "M78.879 42.532 Q82.357 42.355 87.363 42.336" tool=bloodquill ink=blood F=[0:0.08 0.5:0.422 1:0.018]
+path "M42.859 52.632 Q43.568 52.921 44.587 52.688" tool=coalquill ink=coal F=[0:0.08 0.5:0.554 1:0.018]
+path "M34.71 43.09 Q37.57 43.37 41.685 43.198" tool=palequill ink=pale F=[0:0.08 0.5:0.432 1:0.018]
+path "M51.114 49.635 Q53.213 49.385 56.233 49.707" tool=palequill ink=pale F=[0:0.08 0.5:0.367 1:0.018]
+path "M99.346 49.973 Q101.806 49.698 105.345 49.962" tool=palequill ink=pale F=[0:0.08 0.5:0.312 1:0.018]
+path "M63.587 54.254 Q66.952 53.843 71.793 54.417" tool=palequill ink=pale F=[0:0.08 0.5:0.495 1:0.018]
+path "M98.576 54.495 Q100.148 54.643 102.41 54.386" tool=coalquill ink=coal F=[0:0.08 0.5:0.454 1:0.018]
+path "M58.132 56.972 Q59.921 57.249 62.494 57.104" tool=palequill ink=pale F=[0:0.08 0.5:0.509 1:0.018]
+path "M29.086 54.841 Q30.84 54.472 33.364 54.797" tool=palequill ink=pale F=[0:0.08 0.5:0.376 1:0.018]
+path "M63.813 54.15 Q66.257 54.319 69.775 54.246" tool=palequill ink=pale F=[0:0.08 0.5:0.432 1:0.018]
+path "M30.854 49.705 Q34.253 49.742 39.145 49.751" tool=palequill ink=pale F=[0:0.08 0.5:0.526 1:0.018]
+path "M55.337 55.188 Q57.785 55.593 61.308 55.358" tool=palequill ink=pale F=[0:0.08 0.5:0.44 1:0.018]
+path "M70.783 52.186 Q73.612 52.251 77.683 52.345" tool=coalquill ink=coal F=[0:0.08 0.5:0.351 1:0.018]
+path "M39.608 49.834 Q40.791 49.968 42.493 49.721" tool=palequill ink=pale F=[0:0.08 0.5:0.279 1:0.018]
+path "M73.824 44.725 Q74.544 44.456 75.58 44.682" tool=palequill ink=pale F=[0:0.08 0.5:0.271 1:0.018]
+path "M91.787 55.8 Q93.822 55.357 96.751 55.837" tool=palequill ink=pale F=[0:0.08 0.5:0.28 1:0.018]
+path "M107.448 51.777 Q109.242 51.745 111.823 51.592" tool=palequill ink=pale F=[0:0.08 0.5:0.488 1:0.018]
+path "M76.025 45.534 Q79.202 45.15 83.773 45.335" tool=bloodquill ink=blood F=[0:0.08 0.5:0.466 1:0.018]
+path "M87.788 44.697 Q89.75 44.59 92.574 44.743" tool=bloodquill ink=blood F=[0:0.08 0.5:0.443 1:0.018]
+path "M30.049 55.969 Q30.664 55.766 31.549 55.85" tool=palequill ink=pale F=[0:0.08 0.5:0.359 1:0.018]
+path "M40.272 54.66 Q41.21 54.856 42.56 54.842" tool=coalquill ink=coal F=[0:0.08 0.5:0.455 1:0.018]
+path "M64.357 53.817 Q65.881 54.205 68.074 53.921" tool=palequill ink=pale F=[0:0.08 0.5:0.24 1:0.018]
+path "M105.307 54.104 Q108.459 54.378 112.995 54.04" tool=palequill ink=pale F=[0:0.08 0.5:0.438 1:0.018]
+path "M34.723 55.502 Q36.93 55.803 40.105 55.375" tool=coalquill ink=coal F=[0:0.08 0.5:0.436 1:0.018]
+path "M60.084 55.015 Q63.683 55.13 68.863 55.077" tool=palequill ink=pale F=[0:0.08 0.5:0.234 1:0.018]
+path "M81.937 45.743 Q85.485 45.621 90.59 45.907" tool=bloodquill ink=blood F=[0:0.08 0.5:0.517 1:0.018]
+path "M97.705 46.495 Q98.992 46.099 100.842 46.517" tool=palequill ink=pale F=[0:0.08 0.5:0.476 1:0.018]
+path "M71.042 48.674 Q71.512 48.831 72.189 48.625" tool=palequill ink=pale F=[0:0.08 0.5:0.395 1:0.018]
+path "M33.215 46.578 Q36.413 46.336 41.016 46.618" tool=palequill ink=pale F=[0:0.08 0.5:0.523 1:0.018]
+path "M108.632 47.179 Q109.521 47.079 110.801 47.059" tool=palequill ink=pale F=[0:0.08 0.5:0.285 1:0.018]
+path "M29.65 54.446 Q32.621 54.475 36.898 54.335" tool=palequill ink=pale F=[0:0.08 0.5:0.556 1:0.018]
+path "M7.161 51.951 Q8.007 52.248 9.226 52.078" tool=coalquill ink=coal F=[0:0.08 0.5:0.417 1:0.018]
+path "M103.767 55.434 Q104.861 55.125 106.434 55.585" tool=palequill ink=pale F=[0:0.08 0.5:0.445 1:0.018]
+path "M81.542 54.783 Q82.736 55.105 84.454 54.946" tool=bloodquill ink=blood F=[0:0.08 0.5:0.23 1:0.018]
+path "M64.406 44.01 Q67.073 44.065 70.911 43.842" tool=coalquill ink=coal F=[0:0.08 0.5:0.292 1:0.018]
+path "M110.365 43.275 Q112.081 43.079 114.55 43.434" tool=palequill ink=pale F=[0:0.08 0.5:0.446 1:0.018]
+path "M8.059 46.106 Q8.78 46.53 9.818 46.237" tool=palequill ink=pale F=[0:0.08 0.5:0.547 1:0.018]
+path "M35.854 45.389 Q37.003 45.333 38.657 45.553" tool=coalquill ink=coal F=[0:0.08 0.5:0.322 1:0.018]
+path "M8.483 46.506 Q11.893 46.084 16.799 46.491" tool=palequill ink=pale F=[0:0.08 0.5:0.509 1:0.018]
+path "M56.224 43.594 Q56.664 43.655 57.297 43.416" tool=palequill ink=pale F=[0:0.08 0.5:0.364 1:0.018]
+path "M91.375 42.026 Q94.79 41.953 99.706 42.163" tool=palequill ink=pale F=[0:0.08 0.5:0.342 1:0.018]
+path "M61.218 54.358 Q63.505 54.081 66.796 54.294" tool=coalquill ink=coal F=[0:0.08 0.5:0.534 1:0.018]
+path "M98.573 45.758 Q100.444 46.12 103.137 45.839" tool=palequill ink=pale F=[0:0.08 0.5:0.372 1:0.018]
+path "M40.546 43.323 Q41.783 42.881 43.563 43.131" tool=coalquill ink=coal F=[0:0.08 0.5:0.431 1:0.018]
+path "M96.466 51.176 Q99.59 51.166 104.086 51.309" tool=palequill ink=pale F=[0:0.08 0.5:0.404 1:0.018]
+path "M93.08 49.952 Q96.235 50.36 100.774 49.756" tool=palequill ink=pale F=[0:0.08 0.5:0.342 1:0.018]
+path "M72.288 45.321 Q73.625 45.601 75.548 45.505" tool=palequill ink=pale F=[0:0.08 0.5:0.485 1:0.018]
+path "M17.005 54.026 Q17.381 53.752 17.923 53.857" tool=coalquill ink=coal F=[0:0.08 0.5:0.376 1:0.018]
+path "M85.779 52.788 Q88.026 52.932 91.261 52.98" tool=bloodquill ink=blood F=[0:0.08 0.5:0.378 1:0.018]
+path "M39.33 49.651 Q39.608 49.469 40.008 49.496" tool=palequill ink=pale F=[0:0.08 0.5:0.557 1:0.018]
+path "M76.576 51.532 Q77.781 51.986 79.515 51.617" tool=palequill ink=pale F=[0:0.08 0.5:0.263 1:0.018]
+path "M12.101 49.743 Q13.479 49.523 15.463 49.644" tool=palequill ink=pale F=[0:0.08 0.5:0.44 1:0.018]
+path "M25.125 51.376 Q28.051 51.124 32.26 51.404" tool=coalquill ink=coal F=[0:0.08 0.5:0.294 1:0.018]
+path "M52.503 53.699 Q53.878 53.254 55.856 53.54" tool=coalquill ink=coal F=[0:0.08 0.5:0.5 1:0.018]
+path "M7.128 42.364 Q8.521 42.518 10.527 42.489" tool=palequill ink=pale F=[0:0.08 0.5:0.469 1:0.018]
+path "M101.895 42.681 Q105.511 42.819 110.715 42.793" tool=palequill ink=pale F=[0:0.08 0.5:0.533 1:0.018]
+path "M32.381 46.865 Q33.768 46.518 35.763 46.883" tool=palequill ink=pale F=[0:0.08 0.5:0.39 1:0.018]
+path "M29.894 47.241 Q30.747 47.245 31.975 47.424" tool=palequill ink=pale F=[0:0.08 0.5:0.487 1:0.018]
+path "M72.338 45.11 Q75.558 44.654 80.193 45.204" tool=coalquill ink=coal F=[0:0.08 0.5:0.313 1:0.018]
+path "M41.045 55.188 Q43.594 55.426 47.261 55.082" tool=palequill ink=pale F=[0:0.08 0.5:0.541 1:0.018]
+path "M69.429 51.705 Q72.176 51.317 76.128 51.72" tool=palequill ink=pale F=[0:0.08 0.5:0.464 1:0.018]
+path "M67.613 52.792 Q69.264 52.531 71.641 52.815" tool=palequill ink=pale F=[0:0.08 0.5:0.528 1:0.018]
+path "M58.035 55.446 Q59.753 55.61 62.227 55.591" tool=palequill ink=pale F=[0:0.08 0.5:0.48 1:0.018]
+path "M98.691 55.91 Q99.757 55.617 101.29 55.981" tool=coalquill ink=coal F=[0:0.08 0.5:0.364 1:0.018]
+path "M64.861 48.932 Q65.491 49.262 66.399 48.881" tool=palequill ink=pale F=[0:0.08 0.5:0.343 1:0.018]
+path "M71.28 48.751 Q71.638 48.476 72.153 48.609" tool=coalquill ink=coal F=[0:0.08 0.5:0.483 1:0.018]
+path "M24.326 49.452 Q25.109 49.622 26.236 49.512" tool=coalquill ink=coal F=[0:0.08 0.5:0.277 1:0.018]
+path "M7.213 43.179 Q10.229 43.139 14.568 43.102" tool=palequill ink=pale F=[0:0.08 0.5:0.556 1:0.018]
+path "M100.696 56.434 Q103.903 56.882 108.517 56.591" tool=palequill ink=pale F=[0:0.08 0.5:0.337 1:0.018]
+path "M17.721 56.507 Q18.411 56.865 19.406 56.307" tool=coalquill ink=coal F=[0:0.08 0.5:0.408 1:0.018]
+path "M32.824 46.587 Q33.337 46.592 34.076 46.406" tool=palequill ink=pale F=[0:0.08 0.5:0.452 1:0.018]
+path "M39.329 52.876 Q40.652 52.91 42.555 52.81" tool=palequill ink=pale F=[0:0.08 0.5:0.539 1:0.018]
+path "M69.937 44.134 Q72.15 43.773 75.335 43.943" tool=palequill ink=pale F=[0:0.08 0.5:0.372 1:0.018]
+path "M80.365 50.856 Q82.677 50.468 86.004 50.704" tool=bloodquill ink=blood F=[0:0.08 0.5:0.316 1:0.018]
+path "M106.252 42.671 Q107.317 42.626 108.849 42.757" tool=coalquill ink=coal F=[0:0.08 0.5:0.424 1:0.018]
+path "M52.855 42.319 Q55.895 42.704 60.27 42.178" tool=coalquill ink=coal F=[0:0.08 0.5:0.554 1:0.018]
+path "M21.766 52.846 Q23.072 53.063 24.953 52.748" tool=palequill ink=pale F=[0:0.08 0.5:0.3 1:0.018]
+path "M48.097 43.557 Q48.97 43.594 50.225 43.711" tool=coalquill ink=coal F=[0:0.08 0.5:0.273 1:0.018]
+path "M74.915 55.803 Q77.708 56.018 81.726 55.614" tool=bloodquill ink=blood F=[0:0.08 0.5:0.455 1:0.018]
+path "M32.237 56.561 Q34.354 56.464 37.4 56.611" tool=palequill ink=pale F=[0:0.08 0.5:0.517 1:0.018]
+path "M66.391 46.162 Q66.901 46.337 67.634 46.207" tool=palequill ink=pale F=[0:0.08 0.5:0.464 1:0.018]
+path "M67.412 56.558 Q68.06 56.448 68.993 56.595" tool=palequill ink=pale F=[0:0.08 0.5:0.485 1:0.018]
+path "M96.755 47.385 Q98.11 47.002 100.06 47.558" tool=palequill ink=pale F=[0:0.08 0.5:0.391 1:0.018]
+path "M102.001 44.299 Q105.686 43.985 110.99 44.425" tool=palequill ink=pale F=[0:0.08 0.5:0.515 1:0.018]
+path "M14.403 53.137 Q16.625 52.8 19.824 53.048" tool=palequill ink=pale F=[0:0.08 0.5:0.227 1:0.018]
+path "M88.349 48.572 Q88.756 48.633 89.342 48.532" tool=bloodquill ink=blood F=[0:0.08 0.5:0.444 1:0.018]
+path "M109.918 48.584 Q111.817 48.893 114.55 48.719" tool=palequill ink=pale F=[0:0.08 0.5:0.519 1:0.018]
+path "M33.216 43.208 Q36.151 43.275 40.374 43.132" tool=palequill ink=pale F=[0:0.08 0.5:0.357 1:0.018]
+path "M71.99 53.748 Q72.309 54.04 72.768 53.727" tool=coalquill ink=coal F=[0:0.08 0.5:0.323 1:0.018]
+path "M39.053 49.246 Q40.776 49.554 43.256 49.43" tool=palequill ink=pale F=[0:0.08 0.5:0.252 1:0.018]
+path "M86.697 44.867 Q89.764 44.454 94.178 45.041" tool=bloodquill ink=blood F=[0:0.08 0.5:0.29 1:0.018]
+path "M30.127 42.206 Q30.739 42.587 31.619 42.286" tool=palequill ink=pale F=[0:0.08 0.5:0.249 1:0.018]
+path "M52.157 42.285 Q54.109 42.302 56.919 42.286" tool=coalquill ink=coal F=[0:0.08 0.5:0.496 1:0.018]
+path "M16.909 42.775 Q19.375 43.143 22.923 42.781" tool=palequill ink=pale F=[0:0.08 0.5:0.319 1:0.018]
+path "M57.198 46.779 Q57.507 46.708 57.953 46.719" tool=palequill ink=pale F=[0:0.08 0.5:0.426 1:0.018]
+path "M19.371 52.153 Q22.767 52.27 27.655 52.137" tool=palequill ink=pale F=[0:0.08 0.5:0.278 1:0.018]
+path "M20.83 55.651 Q23.077 55.979 26.312 55.631" tool=coalquill ink=coal F=[0:0.08 0.5:0.376 1:0.018]
+path "M66.623 47.173 Q70.306 47.288 75.605 47.149" tool=palequill ink=pale F=[0:0.08 0.5:0.31 1:0.018]
+path "M17.638 46.132 Q19.25 46.028 21.571 45.942" tool=palequill ink=pale F=[0:0.08 0.5:0.352 1:0.018]
+path "M79.116 52.62 Q80.865 53.071 83.382 52.552" tool=palequill ink=pale F=[0:0.08 0.5:0.383 1:0.018]
+path "M105.36 42.427 Q107.583 42.737 110.781 42.368" tool=palequill ink=pale F=[0:0.08 0.5:0.541 1:0.018]
+path "M104.98 51.903 Q106.984 51.51 109.867 52.042" tool=palequill ink=pale F=[0:0.08 0.5:0.555 1:0.018]
+path "M32.422 52.818 Q34.264 53.137 36.915 52.81" tool=palequill ink=pale F=[0:0.08 0.5:0.285 1:0.018]
+path "M106.292 54.452 Q106.829 54.565 107.601 54.492" tool=palequill ink=pale F=[0:0.08 0.5:0.502 1:0.018]
+path "M50.03 46.787 Q50.278 47.145 50.634 46.966" tool=palequill ink=pale F=[0:0.08 0.5:0.426 1:0.018]
+path "M108.439 44.543 Q110.634 44.275 113.793 44.411" tool=coalquill ink=coal F=[0:0.08 0.5:0.234 1:0.018]
+path "M60.913 54.187 Q64.276 53.933 69.114 54.036" tool=coalquill ink=coal F=[0:0.08 0.5:0.275 1:0.018]
+path "M110.027 50.916 Q111.2 51.023 112.887 50.953" tool=palequill ink=pale F=[0:0.08 0.5:0.329 1:0.018]
+path "M17.889 48.539 Q18.753 48.288 19.997 48.611" tool=palequill ink=pale F=[0:0.08 0.5:0.441 1:0.018]
+path "M15.34 52.704 Q18.884 52.608 23.984 52.857" tool=coalquill ink=coal F=[0:0.08 0.5:0.307 1:0.018]
+path "M34.745 52.942 Q35.235 52.754 35.939 52.841" tool=coalquill ink=coal F=[0:0.08 0.5:0.279 1:0.018]
+path "M36.723 43.56 Q39.227 43.224 42.83 43.389" tool=palequill ink=pale F=[0:0.08 0.5:0.458 1:0.018]
+path "M19.333 56.839 Q22.768 57.136 27.712 56.648" tool=palequill ink=pale F=[0:0.08 0.5:0.204 1:0.018]
+path "M88.234 55.573 Q90.739 55.646 94.345 55.605" tool=bloodquill ink=blood F=[0:0.08 0.5:0.225 1:0.018]
+path "M51.215 43.757 Q53.356 43.957 56.438 43.769" tool=palequill ink=pale F=[0:0.08 0.5:0.467 1:0.018]
+path "M48.51 53.345 Q50.019 53.396 52.191 53.508" tool=palequill ink=pale F=[0:0.08 0.5:0.326 1:0.018]
+path "M16.273 43.544 Q17.044 43.453 18.153 43.64" tool=palequill ink=pale F=[0:0.08 0.5:0.547 1:0.018]
+path "M92.448 50.239 Q95.558 50.473 100.033 50.378" tool=palequill ink=pale F=[0:0.08 0.5:0.314 1:0.018]
+path "M71.918 53.925 Q72.239 54.196 72.7 54.12" tool=palequill ink=pale F=[0:0.08 0.5:0.537 1:0.018]
+path "M92.074 44.521 Q92.74 44.054 93.698 44.708" tool=bloodquill ink=blood F=[0:0.08 0.5:0.352 1:0.018]
+path "M76.598 45.286 Q77.388 45.295 78.525 45.415" tool=bloodquill ink=blood F=[0:0.08 0.5:0.402 1:0.018]
+path "M71.123 51.84 Q73.663 51.399 77.319 51.883" tool=palequill ink=pale F=[0:0.08 0.5:0.531 1:0.018]
+path "M49.595 54.49 Q51.231 54.473 53.585 54.651" tool=palequill ink=pale F=[0:0.08 0.5:0.383 1:0.018]
+path "M40.946 50.199 Q44.376 50.088 49.312 50.373" tool=coalquill ink=coal F=[0:0.08 0.5:0.26 1:0.018]
+path "M36.824 51.821 Q38.742 52.158 41.503 51.708" tool=palequill ink=pale F=[0:0.08 0.5:0.463 1:0.018]
+path "M111.25 51.798 Q112.603 51.707 114.55 51.659" tool=palequill ink=pale F=[0:0.08 0.5:0.46 1:0.018]
+path "M16.138 45.691 Q19.299 46.158 23.848 45.501" tool=palequill ink=pale F=[0:0.08 0.5:0.277 1:0.018]
+dip foam pale depth=5
+path "M29.183 48 Q44.913 48.54 60.644 48" tool=foam ink=pale F=[0:.017 .43:.27 1:.01] speed=90
+path "M48.425 48.63 Q56.336 49.17 64.248 48.63" tool=foam ink=pale F=[0:.017 .43:.27 1:.01] speed=90
+path "M78.162 49.26 Q90.25 49.8 102.338 49.26" tool=foam ink=pale F=[0:.017 .43:.27 1:.01] speed=90
+path "M56.087 49.89 Q66.452 50.43 76.818 49.89" tool=foam ink=pale F=[0:.017 .43:.27 1:.01] speed=90
+path "M33.545 50.52 Q44.956 51.06 56.368 50.52" tool=foam ink=pale F=[0:.017 .43:.27 1:.01] speed=90
+path "M21.939 51.15 Q33.81 51.69 45.681 51.15" tool=foam ink=pale F=[0:.017 .43:.27 1:.01] speed=90
+path "M32.299 51.78 Q42.315 52.32 52.332 51.78" tool=foam ink=pale F=[0:.017 .43:.27 1:.01] speed=90
+path "M17.892 52.41 Q28.252 52.95 38.612 52.41" tool=foam ink=pale F=[0:.017 .43:.27 1:.01] speed=90
+path "M18.289 53.04 Q27.945 53.58 37.602 53.04" tool=foam ink=pale F=[0:.017 .43:.27 1:.01] speed=90
+path "M14.255 53.67 Q27.828 54.21 41.4 53.67" tool=foam ink=pale F=[0:.017 .43:.27 1:.01] speed=90
+path "M22.722 54.3 Q31.978 54.84 41.234 54.3" tool=foam ink=pale F=[0:.017 .43:.27 1:.01] speed=90
+path "M58.072 54.93 Q72.596 55.47 87.12 54.93" tool=foam ink=pale F=[0:.017 .43:.27 1:.01] speed=90
+path "M8.322 55.56 Q15.679 56.1 23.035 55.56" tool=foam ink=pale F=[0:.017 .43:.27 1:.01] speed=90
+path "M6.215 56.19 Q18.814 56.73 31.413 56.19" tool=foam ink=pale F=[0:.017 .43:.27 1:.01] speed=90
+path "M76.982 42.3 97.54 42.3" tool=bloodquill ink=blood F=[0:0.018 0.5:0.673 1:0.105]
+path "M79.562 44.2 97.946 44.2" tool=bloodquill ink=blood F=[0:0.018 0.5:0.717 1:0.105]
+path "M83.563 46.1 94.424 46.1" tool=bloodquill ink=blood F=[0:0.018 0.5:0.821 1:0.105]
+path "M77.75 48 98.089 48" tool=bloodquill ink=blood F=[0:0.018 0.5:0.747 1:0.105]
+path "M78.751 49.9 94.039 49.9" tool=bloodquill ink=blood F=[0:0.018 0.5:0.796 1:0.105]
+path "M79.223 51.8 92.082 51.8" tool=bloodquill ink=blood F=[0:0.018 0.5:0.714 1:0.105]
+path "M80.748 53.7 96.099 53.7" tool=bloodquill ink=blood F=[0:0.018 0.5:0.786 1:0.105]
+path "M83.488 55.6 96.388 55.6" tool=bloodquill ink=blood F=[0:0.018 0.5:0.822 1:0.105]
+path "M29.47 36.33 Q28.96 40.41 25.798 44.49" tool=coalquill ink=coal F=[0:1.205 0.5:1.649 1:1.472]
+path "M29.98 37.35 Q29.98 41.94 31 43.98" tool=coalquill ink=coal F=[0:1.205 0.5:1.321 1:1.082]
+path "M26.41 41.94 L33.55 42.96 Q35.08 43.98 35.59 45.51" tool=coalquill ink=coal F=[0:1.389 0.333:1.181 0.667:0.978 1:0.635]
+path "M25.9 44.49 L35.08 45" tool=coalquill ink=coal F=[0:0.95 0.5:1.082 1:0.95]
+path "M29.47 32.76 L28.96 36.84" tool=coalquill ink=coal F=[0:1.082 0.5:0.95 1:0.95]
+path "M28.96 32.76 Q30.49 33.27 32.02 33.78 L31.51 34.8" tool=coalquill ink=coal F=[0:1.12 0.333:1.181 0.667:1.057 1:0.835]
+path "M31.51 32.76 L33.499 33.882 L31.51 34.086" tool=coalquill ink=coal F=[0:0.879 0.5:0.071 1:0.416]
+path "M31 34.29 Q32.275 35.31 31.714 35.82" tool=coalquill ink=coal F=[0:0.879 0.5:0.82 1:0.591]
+path "M27.94 33.27 L28.45 35.82 L29.98 34.8" tool=coalquill ink=coal F=[0:0.879 0.5:0.922 1:0.635]
+path "M24.37 33.27 Q28.45 31.23 35.59 33.27" tool=coalquill ink=coal F=[0:0.018 0.333:0.654 0.667:0.611 1:0.018]
+path "M27.43 31.74 Q29.47 28.68 32.02 31.74" tool=coalquill ink=coal F=[0:0.757 0.5:1.044 1:0.707]
+path "M26.92 32.25 Q28.96 30.21 32.53 32.25" tool=coalquill ink=coal F=[0:0.617 0.5:0.922 1:0.504]
+refill coal22 coal dwell=.5
+path "M28.45 31.23 Q24.37 26.64 24.37 30.72" tool=coal22 ink=coal
+path "M27.94 30.72 L23.35 28.68" tool=coalquill ink=coal F=[0:0.018 0.5:0.442 1:0.018]
+path "M28.45 36.33 Q25.9 35.82 23.86 36.84 Q22.84 37.35 21.31 35.82" tool=bloodquill ink=blood F=[0:0.635 0.333:0.773 0.667:0.672 1:0.018]
+path "M28.45 36.33 Q24.37 36.84 21.82 39.39" tool=bloodquill ink=blood F=[0:0.69 0.5:0.577 1:0.018]
+path "M27.94 37.35 Q31 37.35 32.02 36.33" tool=bloodquill ink=blood F=[0:0.672 0.5:0.724 1:0.018]
+path "M29.98 37.86 L33.04 40.92 L37.63 39.39" tool=coalquill ink=coal F=[0:0.908 0.25:0.879 0.5:0.908 0.75:0.757 1:0.416]
+path "M31.51 37.35 L35.08 39.39 L36.61 37.86" tool=coalquill ink=coal F=[0:0.908 0.5:0.804 1:0.577]
+path "M49.776 38.395 Q49.49 40.979 51.158 44.826" tool=coalquill ink=coal F=[0:1.029 0.5:1.29 1:1.428]
+path "M48.974 40.922 Q47.826 41.842 46.507 44.312" tool=coalquill ink=coal F=[0:0.919 0.5:1.17 1:0.814]
+path "M49.665 44.138 L43.462 43.453 Q42.889 43.912 42.774 44.946" tool=coalquill ink=coal F=[0:1.279 0.333:0.919 0.667:1.029 1:0.563]
+path "M48.454 36.156 L47.594 39.2" tool=coalquill ink=coal F=[0:0.961 1:0.933]
+path "M46.846 36.502 Q48.568 35.123 50.464 36.902 L50.35 37.935" tool=coalquill ink=coal F=[0:1.042 0.333:1.394 0.667:0.975 1:0.732]
+path "M50.464 36.902 L51.751 37.567 L50.35 37.935" tool=coalquill ink=coal F=[0:0.732 0.5:0.018 1:0.52]
+path "M48.799 37.764 L50.189 38.441" tool=coalquill ink=coal F=[0:1.016 1:0.851]
+path "M47.994 35.582 Q44.661 32.599 42.768 35.528 Q42.137 36.505 40.701 35.3" tool=coalquill ink=coal F=[0:0.643 0.25:1.12 0.5:0.989 0.75:0.692 1:0.018]
+path "M45.983 34.837 Q43.745 36.159 44.607 37.824" tool=coalquill ink=coal F=[0:0.447 0.5:0.643 1:0.018]
+path "M46.386 35.928 L47.188 33.401" tool=bloodquill ink=blood F=[0:0.421 0.5:0.904 1:0.018]
+path "M50.179 39.486 L53.968 38.335 L58.559 34.657" tool=coalquill ink=coal F=[0:0.814 0.333:0.749 0.667:0.604 1:0.239]
+path "M48.514 40.348 L45.184 42.073 L42.254 40.18" tool=coalquill ink=coal F=[0:0.814 0.5:0.624 1:0.473]
+refill coal43 coal dwell=.5
+path "M13.78 43.38 Q26.74 46.08 57.52 43.92 Q53.2 47.7 51.58 48.78 Q39.16 50.4 19.72 48.78 Z" tool=coal43 ink=coal
+refill coal25 coal dwell=.5
+path "M14.86 43.92 Q23.5 46.62 55.9 44.46" tool=coal25 ink=coal
+refill coal40 coal dwell=.5
+path "M16.48 45.54 Q22.96 47.7 55.36 45.54" tool=coal40 ink=coal
+refill coal97 coal dwell=.5
+path "M17.56 46.62 Q22.96 48.78 54.28 46.62" tool=coal97 ink=coal
+refill coal119 coal dwell=.5
+path "M18.64 47.7 Q22.96 49.86 52.66 47.7" tool=coal119 ink=coal
+path "M19.72 48.24 Q32.14 50.4 52.12 48.24" tool=coal119 ink=coal
+path "M15.4 43.92 Q32.68 46.62 56.98 44.46" tool=coalquill ink=coal F=[0:0.125 0.5:0.385 1:0.018]
+path "M17.02 48.78 Q32.14 50.94 59.14 48.78" tool=coalquill ink=coal F=[0:0.018 0.333:0.484 0.667:0.576 1:0.018]
+refill coal38 coal dwell=.5
+path "M35 41 Q50 18 68 32" tool=coal38 ink=coal
+refill coal16 coal dwell=.5
+path "M68 32 Q69 42 72 46" tool=coal16 ink=coal
+refill blood126 blood dwell=.5
+path "M71.979 46 72.022 46" tool=blood126 ink=blood speed=14
+path "M57 14 h7" tool=palequill ink=pale F=[0:0.018 0.5:0.512 1:0.018]
+path "M61 18 h14" tool=palequill ink=pale F=[0:0.018 0.5:0.512 1:0.018]
+path "M65 19 h6" tool=palequill ink=pale F=[0:0.018 0.5:0.512 1:0.018]
+path "M93 9 h12" tool=palequill ink=pale F=[0:0.018 0.5:0.512 1:0.018]
+path "M104 10 h7" tool=palequill ink=pale F=[0:0.018 0.5:0.512 1:0.018]
+path "M74 28 h4" tool=palequill ink=pale F=[0:0.018 0.5:0.512 1:0.018]
+path "M92 32 h14" tool=palequill ink=pale F=[0:0.018 0.5:0.512 1:0.018]
+refill coal42 coal dwell=.5
+path "M36 24 C15 26 7 22 7 15.5 C7 9 14 7 30 7 C45 7 54 9 54 15 C54 21 51 24 40 24 L44 28.5 Z" tool=coal42 ink=coal
+refill letter39 coal
+path "M14.854 14.651 15.082 11.385 16.649 11.408 17.162 11.884 17.152 12.488 16.567 12.992 14.99 13.031" tool=letter39 ink=coal speed=70 tilt=4
+path "M18.301 14.61 19.514 11.34 20.464 14.586" tool=letter39 ink=coal speed=70 tilt=4
+path "M18.86 13.562 19.983 13.535" tool=letter39 ink=coal speed=70 tilt=4
+path "M21.662 14.597 21.843 11.335 23.446 11.421 23.989 11.962 23.919 12.443 23.351 13.002 21.722 13.046" tool=letter39 ink=coal speed=70 tilt=4
+path "M25.033 14.593 26.277 11.368 27.213 14.665" tool=letter39 ink=coal speed=70 tilt=4
+path "M25.646 13.542 26.723 13.528" tool=letter39 ink=coal speed=70 tilt=4
+path "M28.718 14.58 28.095 15.13" tool=letter39 ink=coal speed=70 tilt=4
+path "M34.186 11.956 33.649 11.422 32.611 11.362 32.061 11.942 31.959 14.083 32.409 14.632 33.52 14.615 34.07 14.037" tool=letter39 ink=coal speed=70 tilt=4
+path "M35.301 14.63 36.509 11.397 37.457 14.592" tool=letter39 ink=coal speed=70 tilt=4
+path "M35.891 13.549 36.925 13.504" tool=letter39 ink=coal speed=70 tilt=4
+path "M38.684 14.636 38.829 11.377 40.843 14.59 41.003 11.387" tool=letter39 ink=coal speed=70 tilt=4
+path "M44.487 11.337 45.597 11.351" tool=letter39 ink=coal speed=70 tilt=4
+path "M45.058 11.375 44.852 14.639" tool=letter39 ink=coal speed=70 tilt=4
+path "M44.318 14.58 45.444 14.602" tool=letter39 ink=coal speed=70 tilt=4
+refill letter36 coal
+path "M11.384 17.187 11.234 20.047" tool=letter36 ink=coal speed=70 tilt=4
+path "M11.289 18.582 13.214 18.57" tool=letter36 ink=coal speed=70 tilt=4
+path "M13.346 17.147 13.202 20.058" tool=letter36 ink=coal speed=70 tilt=4
+path "M14.239 20.082 15.372 17.168 16.207 20.024" tool=letter36 ink=coal speed=70 tilt=4
+path "M14.789 19.072 15.76 19.126" tool=letter36 ink=coal speed=70 tilt=4
+path "M17.464 17.106 18.233 20.027 19.368 17.187" tool=letter36 ink=coal speed=70 tilt=4
+path "M22.394 17.139 20.477 17.105 20.296 20.091 22.265 20.046" tool=letter36 ink=coal speed=70 tilt=4
+path "M20.385 18.591 21.866 18.593" tool=letter36 ink=coal speed=70 tilt=4
+path "M25.081 17.125 26.999 17.136" tool=letter36 ink=coal speed=70 tilt=4
+path "M26.049 17.163 25.868 20.03" tool=letter36 ink=coal speed=70 tilt=4
+path "M28.064 17.177 27.924 20.076" tool=letter36 ink=coal speed=70 tilt=4
+path "M27.994 18.608 29.987 18.577" tool=letter36 ink=coal speed=70 tilt=4
+path "M30.055 17.108 29.91 20.04" tool=letter36 ink=coal speed=70 tilt=4
+path "M33.079 17.116 31.091 17.171 30.993 20.093 32.933 20.03" tool=letter36 ink=coal speed=70 tilt=4
+path "M31.016 18.61 32.525 18.57" tool=letter36 ink=coal speed=70 tilt=4
+path "M35.565 20.08 35.672 17.154 36.591 18.611 37.668 17.181 37.516 20.034" tool=letter36 ink=coal speed=70 tilt=4
+path "M39.232 17.126 40.202 17.165 40.635 17.62 40.542 19.55 40.029 20.06 39.09 20.081 38.628 19.536 38.718 17.663 39.209 17.137" tool=letter36 ink=coal speed=70 tilt=4
+path "M42.24 17.175 43.192 17.167 43.699 17.599 43.581 19.572 43.084 20.076 42.131 20.026 41.628 19.553 41.722 17.637 42.258 17.129" tool=letter36 ink=coal speed=70 tilt=4
+path "M44.649 20.065 44.792 17.142 46.615 20.025 46.731 17.127" tool=letter36 ink=coal speed=70 tilt=4
+path "M47.777 17.649 48.322 17.134 49.286 17.124 49.734 17.602 49.705 18.071 48.706 18.633 48.696 19.074" tool=letter36 ink=coal speed=70 tilt=4
+refill coal45 coal dwell=.5
+path "M48.649 20.093 48.692 20.093" tool=coal45 ink=coal speed=14
+refill coal65 coal dwell=.5
+path "M5 5 115 5 115 58 5 58 5 5" tool=coal65 ink=coal
+
+# II. Into the reflection.
+path "M7.84 89.859 Q11.449 89.809 16.642 90.057" tool=palequill ink=pale F=[0:0.08 0.5:0.369 1:0.018]
+path "M38.65 98.528 Q41.46 98.496 45.504 98.449" tool=coalquill ink=coal F=[0:0.08 0.5:0.382 1:0.018]
+path "M12.48 96.454 Q14.75 96.63 18.018 96.259" tool=palequill ink=pale F=[0:0.08 0.5:0.34 1:0.018]
+path "M41.624 98.07 Q43.644 98.332 46.55 97.918" tool=palequill ink=pale F=[0:0.08 0.5:0.551 1:0.018]
+path "M11.068 95.207 Q12.559 95.359 14.705 95.178" tool=palequill ink=pale F=[0:0.08 0.5:0.43 1:0.018]
+path "M27.433 86.831 Q29.271 86.743 31.915 86.882" tool=bloodquill ink=blood F=[0:0.08 0.5:0.392 1:0.018]
+path "M12.361 99.94 Q15.54 99.901 20.115 99.74" tool=bloodquill ink=blood F=[0:0.08 0.5:0.322 1:0.018]
+path "M19.224 96.86 Q20.055 96.797 21.25 96.831" tool=bloodquill ink=blood F=[0:0.08 0.5:0.499 1:0.018]
+path "M23.455 101.905 Q25.518 101.439 28.488 101.716" tool=bloodquill ink=blood F=[0:0.08 0.5:0.341 1:0.018]
+path "M28.529 101.692 Q31.722 101.59 36.316 101.555" tool=bloodquill ink=blood F=[0:0.08 0.5:0.549 1:0.018]
+path "M27.029 90.207 Q29.474 90.563 32.991 90.152" tool=bloodquill ink=blood F=[0:0.08 0.5:0.277 1:0.018]
+path "M11.275 85.195 Q11.68 85.57 12.263 85.089" tool=palequill ink=pale F=[0:0.08 0.5:0.474 1:0.018]
+path "M7.54 79.958 Q10.704 79.575 15.257 79.882" tool=palequill ink=pale F=[0:0.08 0.5:0.322 1:0.018]
+path "M32.798 100.372 Q35.563 100.494 39.542 100.283" tool=palequill ink=pale F=[0:0.08 0.5:0.362 1:0.018]
+path "M40.254 78.706 Q42.835 78.774 46.55 78.575" tool=palequill ink=pale F=[0:0.08 0.5:0.434 1:0.018]
+path "M38.572 75.37 Q39.208 75.291 40.122 75.35" tool=palequill ink=pale F=[0:0.08 0.5:0.332 1:0.018]
+path "M6.376 79.384 Q8.849 78.975 12.409 79.564" tool=palequill ink=pale F=[0:0.08 0.5:0.214 1:0.018]
+path "M19.846 89.048 Q20.438 88.626 21.288 88.929" tool=bloodquill ink=blood F=[0:0.08 0.5:0.452 1:0.018]
+path "M13.085 85.652 Q14.146 85.896 15.672 85.453" tool=palequill ink=pale F=[0:0.08 0.5:0.479 1:0.018]
+path "M30.743 89.903 Q32.75 89.669 35.638 89.764" tool=bloodquill ink=blood F=[0:0.08 0.5:0.272 1:0.018]
+path "M41.073 98.88 Q42.759 98.549 45.186 98.846" tool=palequill ink=pale F=[0:0.08 0.5:0.331 1:0.018]
+path "M11.18 81.239 Q14.623 81.168 19.578 81.164" tool=palequill ink=pale F=[0:0.08 0.5:0.209 1:0.018]
+path "M27.326 93.779 Q27.723 93.865 28.293 93.629" tool=bloodquill ink=blood F=[0:0.08 0.5:0.286 1:0.018]
+path "M22.306 96.207 Q23.382 96.446 24.93 96.368" tool=bloodquill ink=blood F=[0:0.08 0.5:0.311 1:0.018]
+path "M16.775 77.669 Q18.087 77.687 19.975 77.831" tool=coalquill ink=coal F=[0:0.08 0.5:0.208 1:0.018]
+path "M25.521 86.866 Q27.686 87.331 30.802 86.836" tool=bloodquill ink=blood F=[0:0.08 0.5:0.435 1:0.018]
+path "M19.199 87.379 Q22.855 87.1 28.117 87.341" tool=bloodquill ink=blood F=[0:0.08 0.5:0.362 1:0.018]
+path "M18.797 74.311 Q20.092 74.079 21.956 74.152" tool=bloodquill ink=blood F=[0:0.08 0.5:0.336 1:0.018]
+path "M15.968 94.231 Q16.874 94.394 18.177 94.135" tool=coalquill ink=coal F=[0:0.08 0.5:0.465 1:0.018]
+path "M37.728 93.551 Q38.34 93.928 39.222 93.364" tool=bloodquill ink=blood F=[0:0.08 0.5:0.524 1:0.018]
+path "M23.456 100.238 Q26.514 99.847 30.914 100.241" tool=bloodquill ink=blood F=[0:0.08 0.5:0.514 1:0.018]
+path "M8.231 92.477 Q8.645 92.021 9.24 92.31" tool=palequill ink=pale F=[0:0.08 0.5:0.503 1:0.018]
+path "M37.284 99.229 Q38.981 99.225 41.423 99.361" tool=coalquill ink=coal F=[0:0.08 0.5:0.536 1:0.018]
+path "M11.249 79.403 Q13.138 79.037 15.858 79.241" tool=palequill ink=pale F=[0:0.08 0.5:0.457 1:0.018]
+path "M24.119 96.288 Q25.181 96.389 26.709 96.148" tool=bloodquill ink=blood F=[0:0.08 0.5:0.485 1:0.018]
+path "M37.671 100.685 Q38.858 100.998 40.566 100.51" tool=palequill ink=pale F=[0:0.08 0.5:0.308 1:0.018]
+path "M42.172 92.639 Q43.967 92.624 46.55 92.61" tool=palequill ink=pale F=[0:0.08 0.5:0.45 1:0.018]
+path "M8.468 101.493 Q11.602 101.477 16.111 101.644" tool=palequill ink=pale F=[0:0.08 0.5:0.457 1:0.018]
+path "M36.573 85.449 Q39.084 85.808 42.698 85.515" tool=palequill ink=pale F=[0:0.08 0.5:0.528 1:0.018]
+path "M10.791 76.747 Q14.277 76.515 19.294 76.729" tool=coalquill ink=coal F=[0:0.08 0.5:0.213 1:0.018]
+path "M12.481 76.717 Q15.343 76.441 19.461 76.637" tool=bloodquill ink=blood F=[0:0.08 0.5:0.551 1:0.018]
+path "M43.566 92.205 Q44.783 91.795 46.534 92.299" tool=palequill ink=pale F=[0:0.08 0.5:0.557 1:0.018]
+path "M40.27 83.555 Q41.083 83.687 42.254 83.54" tool=coalquill ink=coal F=[0:0.08 0.5:0.449 1:0.018]
+path "M26.212 97.694 Q29.026 97.748 33.076 97.627" tool=bloodquill ink=blood F=[0:0.08 0.5:0.473 1:0.018]
+path "M38.118 87.834 Q39.136 88.187 40.601 87.987" tool=bloodquill ink=blood F=[0:0.08 0.5:0.403 1:0.018]
+path "M45.18 94.478 Q45.742 94.166 46.55 94.444" tool=coalquill ink=coal F=[0:0.08 0.5:0.429 1:0.018]
+path "M33.87 93.219 Q35.306 92.928 37.373 93.069" tool=bloodquill ink=blood F=[0:0.08 0.5:0.506 1:0.018]
+path "M34.895 74.668 Q35.574 75.056 36.551 74.546" tool=bloodquill ink=blood F=[0:0.08 0.5:0.405 1:0.018]
+path "M37.89 96.454 Q39.228 96.464 41.153 96.363" tool=bloodquill ink=blood F=[0:0.08 0.5:0.479 1:0.018]
+path "M6.292 85.662 Q7.21 85.606 8.532 85.593" tool=coalquill ink=coal F=[0:0.08 0.5:0.474 1:0.018]
+path "M36.073 89.552 Q39.345 89.386 44.053 89.746" tool=bloodquill ink=blood F=[0:0.08 0.5:0.527 1:0.018]
+path "M37.942 96.81 Q38.879 96.861 40.228 96.953" tool=coalquill ink=coal F=[0:0.08 0.5:0.476 1:0.018]
+path "M20.663 94.62 Q22.422 94.414 24.954 94.729" tool=bloodquill ink=blood F=[0:0.08 0.5:0.436 1:0.018]
+path "M41.309 80.393 Q42.77 79.944 44.871 80.484" tool=palequill ink=pale F=[0:0.08 0.5:0.466 1:0.018]
+path "M9.654 92.828 Q12.88 92.471 17.522 92.786" tool=bloodquill ink=blood F=[0:0.08 0.5:0.526 1:0.018]
+path "M17.824 96.533 Q19.203 96.896 21.186 96.728" tool=palequill ink=pale F=[0:0.08 0.5:0.37 1:0.018]
+path "M10.245 80.694 Q12.861 81.131 16.625 80.565" tool=bloodquill ink=blood F=[0:0.08 0.5:0.249 1:0.018]
+path "M9.75 95.151 Q12.722 95.27 16.999 94.986" tool=coalquill ink=coal F=[0:0.08 0.5:0.322 1:0.018]
+path "M21.322 92.306 Q22.219 92.606 23.512 92.495" tool=bloodquill ink=blood F=[0:0.08 0.5:0.413 1:0.018]
+path "M29.653 101.064 Q30.749 101.369 32.326 101.032" tool=bloodquill ink=blood F=[0:0.08 0.5:0.432 1:0.018]
+path "M38.256 92.947 Q41.543 93.331 46.272 93.119" tool=palequill ink=pale F=[0:0.08 0.5:0.507 1:0.018]
+path "M6.861 85.633 Q9.765 85.533 13.943 85.738" tool=coalquill ink=coal F=[0:0.08 0.5:0.497 1:0.018]
+path "M44.407 78.75 Q45.285 79.107 46.55 78.74" tool=coalquill ink=coal F=[0:0.08 0.5:0.348 1:0.018]
+path "M34.328 85.036 Q35.355 84.913 36.832 84.916" tool=palequill ink=pale F=[0:0.08 0.5:0.196 1:0.018]
+path "M15.045 81.231 Q16.44 80.927 18.449 81.121" tool=bloodquill ink=blood F=[0:0.08 0.5:0.211 1:0.018]
+path "M12.52 88.348 Q14.284 88.039 16.822 88.396" tool=palequill ink=pale F=[0:0.08 0.5:0.409 1:0.018]
+path "M15.849 86.987 Q16.19 87.303 16.68 87.175" tool=palequill ink=pale F=[0:0.08 0.5:0.36 1:0.018]
+path "M9.483 77 20 77.089" tool=bloodquill ink=blood F=[0:0.105 0.5:0.781 1:0.018]
+path "M32 77 39.864 77.089" tool=bloodquill ink=blood F=[0:0.105 0.5:0.793 1:0.018]
+path "M16.442 79.36 20 79.01" tool=bloodquill ink=blood F=[0:0.105 0.5:0.863 1:0.018]
+path "M32 79.36 38.846 79.01" tool=bloodquill ink=blood F=[0:0.105 0.5:0.876 1:0.018]
+path "M16.691 81.72 20 81.41" tool=bloodquill ink=blood F=[0:0.105 0.5:0.893 1:0.018]
+path "M32 81.72 38.612 81.41" tool=bloodquill ink=blood F=[0:0.105 0.5:0.907 1:0.018]
+path "M14.074 84.08 20 83.978" tool=bloodquill ink=blood F=[0:0.105 0.5:0.764 1:0.018]
+path "M32 84.08 39.983 83.978" tool=bloodquill ink=blood F=[0:0.105 0.5:0.776 1:0.018]
+path "M10.031 86.44 39.443 86.21" tool=bloodquill ink=blood F=[0:0.105 0.5:0.958 1:0.018]
+path "M13.278 88.8 38.917 88.78" tool=bloodquill ink=blood F=[0:0.105 0.5:0.927 1:0.018]
+path "M9.88 91.16 43.592 91.295" tool=bloodquill ink=blood F=[0:0.105 0.5:0.915 1:0.018]
+path "M9.667 93.52 36.568 93.242" tool=bloodquill ink=blood F=[0:0.105 0.5:0.774 1:0.018]
+path "M16.319 95.88 40.689 96.196" tool=bloodquill ink=blood F=[0:0.105 0.5:1.032 1:0.018]
+path "M11.644 98.24 41.265 98.197" tool=bloodquill ink=blood F=[0:0.105 0.5:0.772 1:0.018]
+path "M8 61 Q16 65 25 76" tool=coal25 ink=coal
+path "M25 76 L27 81" tool=coalquill ink=coal F=[0:0.269 0.5:0.489 1:0.57]
+path "M26 79 L27 81" tool=bloodquill ink=blood F=[0:1.119 0.333:1.459 0.667:1.624 1:1.372]
+refill coal48 coal dwell=.5
+path "M28.7 85 Q22 80 25 78 Q29 76 29 85 Z" tool=coal48 ink=coal
+refill coal37 coal dwell=.5
+path "M25.4 81 Q27 80 28.7 79" tool=coal37 ink=coal
+path "M26 82 Q28 81 28.8 81" tool=coalquill ink=coal F=[0:0.142 0.5:0.606 1:0.17]
+refill coal27 coal dwell=.5
+path "M23 85 A5 1.25 0 1 1 33 85 A5 1.25 0 1 1 23 85" tool=coal27 ink=coal
+path "M20 85 A8 2 0 1 1 36 85 A8 2 0 1 1 20 85" tool=coal27 ink=coal
+path "M15 85 A13 3.25 0 1 1 41 85 A13 3.25 0 1 1 15 85" tool=coal27 ink=coal
+path "M11 85 A17 4.25 0 1 1 45 85 A17 4.25 0 1 1 11 85" tool=coal27 ink=coal
+path "M20.767 82.863 15.343 81.154" tool=coalquill ink=coal F=[0:0.194 0.5:0.699 1:0.018]
+path "M22.322 81.478 18.063 78.66" tool=coalquill ink=coal F=[0:0.194 0.5:0.699 1:0.018]
+path "M31.557 80.522 34.225 76.939" tool=coalquill ink=coal F=[0:0.194 0.5:0.699 1:0.018]
+path "M34.735 82.302 39.787 80.143" tool=coalquill ink=coal F=[0:0.194 0.5:0.699 1:0.018]
+path "M35.643 83.522 41.375 82.34" tool=coalquill ink=coal F=[0:0.194 0.5:0.699 1:0.018]
+refill coal74 coal dwell=.5
+path "M24.54 73.445 24.445 69.005 26.57 68.58 27.315 69.115 27.343 69.856 26.555 70.7 24.47 71.232" tool=coal74 ink=coal
+path "M28.85 68.117 28.871 72.404 31.713 71.786" tool=coal74 ink=coal
+path "M33.957 66.991 35.354 66.711 36.067 67.224 36.081 70.153 35.347 71.042 33.966 71.329 33.26 70.799 33.218 67.886 33.986 67.002" tool=coal74 ink=coal
+path "M37.718 70.579 37.595 66.242 39.705 65.725 40.407 66.394 40.47 67.023 39.724 67.915 37.687 68.419" tool=coal74 ink=coal
+path "M42.285 65.183 42.418 68.138" tool=coal74 ink=coal
+refill coal92 coal dwell=.5
+path "M42.363 69.626 42.406 69.626" tool=coal92 ink=coal speed=14
+path "M5 61 47 61 47 104 5 104 5 61" tool=coal65 ink=coal
+
+# III. A great weight.
+path "M67.853 84.308 Q68.542 90.234 65.492 97.075" tool=coalquill ink=coal F=[0:1.51 0.5:2.121 1:1.87]
+path "M68.924 85.57 Q70.507 92.039 72.648 94.562" tool=coalquill ink=coal F=[0:1.51 0.5:1.665 1:1.35]
+path "M65.475 93.27 L75.89 92.245 Q78.399 93.155 79.645 95.136" tool=coalquill ink=coal F=[0:1.756 0.333:1.479 0.667:1.216 1:0.789]
+path "M65.636 97.04 L78.75 94.593" tool=coalquill ink=coal F=[0:1.181 0.5:1.35 1:1.181]
+path "M66.622 79.277 L67.31 85.203" tool=coalquill ink=coal F=[0:1.35 0.5:1.181 1:1.181]
+path "M65.903 79.453 Q68.236 79.644 70.568 79.835 L70.201 81.448" tool=coalquill ink=coal F=[0:1.399 0.333:1.479 0.667:1.317 1:1.036]
+path "M69.497 78.573 L72.687 79.468 L69.955 80.442" tool=coalquill ink=coal F=[0:1.092 0.5:0.177 1:0.525]
+path "M69.306 80.905 Q71.455 81.903 70.84 82.816" tool=coalquill ink=coal F=[0:1.092 0.5:1.017 1:0.735]
+path "M64.642 80.523 L66.24 83.941 L68.044 81.976" tool=coalquill ink=coal F=[0:1.092 0.5:1.146 1:0.789]
+path "M59.61 81.755 Q64.657 77.472 75.423 77.885" tool=coalquill ink=coal F=[0:0.146 0.333:0.812 0.667:0.759 1:0.018]
+path "M63.395 78.543 Q65.215 73.526 69.864 76.96" tool=coalquill ink=coal F=[0:0.939 0.5:1.301 1:0.877]
+path "M62.852 79.437 Q65.024 75.859 70.759 77.503" tool=coalquill ink=coal F=[0:0.766 0.5:1.146 1:0.63]
+path "M64.657 77.472 Q57.323 72.41 58.731 78.161" tool=coal22 ink=coal
+path "M63.762 76.929 L56.589 75.637" tool=coalquill ink=coal F=[0:0.018 0.5:0.556 1:0.018]
+path "M66.416 84.66 Q62.646 84.821 60.123 86.962 Q58.861 88.033 56.177 86.404" tool=bloodquill ink=blood F=[0:0.789 0.333:0.959 0.667:0.834 1:0.018]
+path "M66.416 84.66 Q60.841 86.786 58.127 91.26" tool=bloodquill ink=blood F=[0:0.856 0.5:0.718 1:0.018]
+path "M66.049 86.274 Q70.362 85.218 71.447 83.429" tool=bloodquill ink=blood F=[0:0.834 0.5:0.898 1:0.018]
+path "M69.819 86.113 L76.624 89.018 L80.249 82.037" tool=coalquill ink=coal F=[0:1.216 0.25:1.25 0.5:1.128 0.75:0.959 1:0.525]
+path "M71.08 85.042 L75.745 85.424 L81.159 79.529" tool=coalquill ink=coal F=[0:1.128 0.5:1.074 1:0.877]
+path "M78.811 82.389 Q80.073 81.318 80.6 83.474" tool=coalquill ink=coal F=[0:0.556 0.5:0.919 1:0.018]
+path "M80.983 78.81 Q82.596 79.177 82.229 80.79" tool=coalquill ink=coal F=[0:0.898 0.5:0.789 1:0.357]
+path "M77.68 93.331 Q80.364 94.96 82.314 99.815 L84.646 100.007" tool=coalquill ink=coal F=[0:1.317 0.333:1.146 0.667:0.877 1:0.018]
+path "M77 92 L81 80 C86 64 105 64 109 88" tool=coalquill ink=coal F=[0:0.826 0.25:0.722 0.5:0.546 0.75:0.399 1:0.205]
+refill coal23 coal dwell=.5
+path "M86 71 Q99 60 108 77" tool=coal23 ink=coal
+refill coal14 coal dwell=.5
+path "M95 65 Q102 64 107 72" tool=coal14 ink=coal
+path "M78.65 86.5 A1.75 1.75 0 1 1 82.15 86.5 A1.75 1.75 0 1 1 78.65 86.5" tool=coal48 ink=coal
+refill coal110 coal dwell=.5
+path "M80.379 86.5 80.422 86.5" tool=coal110 ink=coal speed=14
+refill coal29 coal dwell=.5
+path "M109 88 L109 101" tool=coal29 ink=coal
+path "M108 103 93.256 100.817" tool=bloodquill ink=blood F=[0:0.3 0.5:0.647 1:0.018]
+path "M108 103 99.972 99.54" tool=palequill ink=pale F=[0:0.3 0.5:0.649 1:0.018]
+path "M108 103 110.285 91.314" tool=coalquill ink=coal F=[0:0.3 0.5:0.74 1:0.018]
+path "M108 103 107.235 97.613" tool=bloodquill ink=blood F=[0:0.3 0.5:0.716 1:0.018]
+path "M108 103 104.061 98.782" tool=palequill ink=pale F=[0:0.3 0.5:0.474 1:0.018]
+path "M108 103 110.335 100.232" tool=coalquill ink=coal F=[0:0.3 0.5:0.669 1:0.018]
+path "M108 103 103.154 98.295" tool=palequill ink=pale F=[0:0.3 0.5:0.752 1:0.018]
+path "M108 103 106.512 98.424" tool=coalquill ink=coal F=[0:0.3 0.5:0.518 1:0.018]
+path "M108 103 105.252 98.209" tool=bloodquill ink=blood F=[0:0.3 0.5:0.564 1:0.018]
+path "M108 103 102.942 91.519" tool=bloodquill ink=blood F=[0:0.3 0.5:0.73 1:0.018]
+path "M108 103 107.666 93.434" tool=coalquill ink=coal F=[0:0.3 0.5:0.552 1:0.018]
+path "M108 103 110.714 101.883" tool=bloodquill ink=blood F=[0:0.3 0.5:0.608 1:0.018]
+path "M108 103 90.904 102.407" tool=coalquill ink=coal F=[0:0.3 0.5:0.698 1:0.018]
+path "M108 103 111.282 100.297" tool=coalquill ink=coal F=[0:0.3 0.5:0.632 1:0.018]
+path "M108 103 102.073 92.546" tool=bloodquill ink=blood F=[0:0.3 0.5:0.491 1:0.018]
+path "M108 103 101.149 92.122" tool=bloodquill ink=blood F=[0:0.3 0.5:0.444 1:0.018]
+path "M108 103 103.347 91.805" tool=palequill ink=pale F=[0:0.3 0.5:0.58 1:0.018]
+path "M108 103 103.751 96.256" tool=bloodquill ink=blood F=[0:0.3 0.5:0.635 1:0.018]
+path "M55.784 100.1 60.278 99.1" tool=coal22 ink=coal
+path "M58.355 88.028 64.863 87.028" tool=coal16 ink=coal
+path "M55.508 91.842 63.355 90.842" tool=coal22 ink=coal
+path "M56.344 99.26 64.186 98.26" tool=coal22 ink=coal
+path "M54.515 86.353 60.085 85.353" tool=coal38 ink=coal
+path "M58.495 86.238 62.978 85.238" tool=coal16 ink=coal
+path "M56.74 85.295 63.651 84.295" tool=coal16 ink=coal
+path "M55.284 88.847 60.563 87.847" tool=coal22 ink=coal
+path "M52.91 88.188 57.446 87.188" tool=coal22 ink=coal
+path "M57.465 89.592 64.624 88.592" tool=coal22 ink=coal
+path "M57.581 100.808 61.226 99.808" tool=coal22 ink=coal
+path "M52.067 91.416 60.058 90.416" tool=coal38 ink=coal
+path "M51.279 91.924 54.839 90.924" tool=coal38 ink=coal
+path "M57.779 98.484 63.488 97.484" tool=coal38 ink=coal
+path "M54.701 93.22 60.443 92.22" tool=coal38 ink=coal
+path "M58.626 86.911 62.432 85.911" tool=coal16 ink=coal
+path "M54.707 92.34 58.958 91.34" tool=coal22 ink=coal
+path "M54.502 99.697 60.886 98.697" tool=coal16 ink=coal
+path "M59.223 90.548 65.557 89.548" tool=coal16 ink=coal
+path "M52.692 93.688 56.365 92.688" tool=coal16 ink=coal
+path "M56.304 90.816 62.622 89.816" tool=coal38 ink=coal
+path "M59.069 86.861 62.634 85.861" tool=coal16 ink=coal
+refill coal41 coal dwell=.5
+path "M69 72.8 C49 73.8 50 62 70 63 C88 62 89 72.8 73 72.8 L74 76 Z" tool=coal41 ink=coal
+refill letter41 coal
+path "M57.799 66.319 57.597 69.734" tool=letter41 ink=coal speed=70 tilt=4
+path "M57.699 67.987 59.957 68.025" tool=letter41 ink=coal speed=70 tilt=4
+path "M60.02 66.335 59.883 69.698" tool=letter41 ink=coal speed=70 tilt=4
+path "M61.891 66.309 63.032 66.321 63.592 66.846 63.413 69.097 62.821 69.684 61.719 69.706 61.194 69.139 61.335 66.855 61.862 66.324" tool=letter41 ink=coal speed=70 tilt=4
+path "M64.83 66.309 64.71 69.701 66.979 69.743" tool=letter41 ink=coal speed=70 tilt=4
+path "M68.265 69.722 68.387 66.275 69.561 66.347 70.66 66.887 70.499 69.115 69.336 69.681 68.268 69.657" tool=letter41 ink=coal speed=70 tilt=4
+path "M74.297 66.314 75.472 66.252 75.976 66.898 75.899 69.17 75.296 69.656 74.172 69.7 73.644 69.174 73.772 66.911 74.364 66.31" tool=letter41 ink=coal speed=70 tilt=4
+path "M77.14 69.715 77.293 66.267 79.406 69.649 79.561 66.341" tool=letter41 ink=coal speed=70 tilt=4
+path "M81.108 66.276 80.987 68.558" tool=letter41 ink=coal speed=70 tilt=4
+refill coal51 coal dwell=.5
+path "M80.902 69.661 80.945 69.661" tool=coal51 ink=coal speed=14
+path "M51 99 Q73 103 96 95" tool=coalquill ink=coal F=[0:0.018 0.333:0.966 0.667:1.214 1:0.216]
+path "M51 102 Q75 104 96 96" tool=coalquill ink=coal F=[0:0.018 0.5:1.082 1:0.17]
+path "M50 61 115 61 115 104 50 104 50 61" tool=coal65 ink=coal
+
+# IV. The catch comes aboard.
+refill pale13 pale dwell=.5
+path "M38.652 126.903 13.996 108.312" tool=pale13 ink=pale
+refill pale19 pale dwell=.5
+path "M43.527 118.818 36.743 108.859" tool=pale19 ink=pale
+refill pale28 pale dwell=.5
+path "M39.115 127.363 33.017 122.797" tool=pale28 ink=pale
+path "M40.399 121.565 34.683 115.314" tool=pale28 ink=pale
+path "M48.323 116.989 45.16 109.942" tool=pale28 ink=pale
+path "M34.008 138.543 21.217 136.349" tool=pale28 ink=pale
+path "M49.794 121.858 43.67 109.172" tool=pale13 ink=pale
+path "M47.29 120.341 40.758 108.698" tool=pale19 ink=pale
+path "M46.88 119.259 41.882 110.215" tool=pale19 ink=pale
+path "M30.416 137.374 27.617 136.842" tool=pale13 ink=pale
+path "M60.435 120.644 60.565 113.975" tool=pale13 ink=pale
+path "M35.429 137.854 31.165 136.961" tool=pale13 ink=pale
+path "M62.446 121.134 63.36 112.971" tool=pale19 ink=pale
+path "M55.214 114.883 54.273 109.352" tool=pale28 ink=pale
+path "M30.661 137.68 18.918 135.551" tool=pale13 ink=pale
+path "M44.446 124.815 39.823 119.411" tool=pale19 ink=pale
+path "M58.168 119.435 57.688 113.268" tool=pale28 ink=pale
+path "M59.741 118.607 59.718 116.524" tool=pale19 ink=pale
+path "M58.561 113.813 58.35 109.515" tool=pale19 ink=pale
+path "M54.013 121.184 52.276 114.854" tool=pale13 ink=pale
+path "M60.963 112.022 61.032 109.814" tool=pale13 ink=pale
+path "M46.969 119.907 42.59 112.145" tool=pale28 ink=pale
+path "M31.732 138.367 26.922 137.579" tool=pale19 ink=pale
+path "M53.172 116.165 52.497 113.512" tool=pale28 ink=pale
+path "M53.279 119.926 50.085 108.961" tool=pale19 ink=pale
+path "M51.103 121.03 47.996 113.358" tool=pale28 ink=pale
+path "M45.976 119.443 40.554 110.335" tool=pale13 ink=pale
+path "M50.425 120.466 48.137 115.082" tool=pale13 ink=pale
+path "M47.54 123.104 41.954 114.184" tool=pale28 ink=pale
+path "M36.964 136.573 24.588 133.121" tool=pale13 ink=pale
+path "M51.821 122.224 46.833 109.556" tool=pale19 ink=pale
+path "M48.687 122.11 45.347 115.942" tool=pale13 ink=pale
+path "M63.66 116.458 64.075 113.446" tool=pale19 ink=pale
+path "M46.569 122.517 41.003 114.029" tool=pale28 ink=pale
+path "M53.91 119.475 52.447 113.825" tool=pale28 ink=pale
+path "M55.783 117.014 54.496 109.086" tool=pale28 ink=pale
+path "M32.481 139.213 13.22 136.562" tool=pale28 ink=pale
+path "M31.74 137.921 15.2 134.948" tool=pale28 ink=pale
+path "M33.633 128.835 27.386 125.479" tool=pale13 ink=pale
+path "M41.55 122.003 36.484 116.238" tool=pale19 ink=pale
+path "M45.086 124.673 40.002 118.427" tool=pale28 ink=pale
+path "M47.512 121.366 45.13 117.239" tool=pale13 ink=pale
+path "M61.281 114.14 61.399 111.478" tool=pale19 ink=pale
+path "M42.484 126.163 32.172 116.25" tool=pale28 ink=pale
+path "M41.895 122.889 31.118 110.919" tool=pale28 ink=pale
+path "M63.738 114.775 64.165 111.553" tool=pale13 ink=pale
+path "M43.18 126.998 33.123 117.431" tool=pale19 ink=pale
+path "M44.954 118.837 38.97 109.227" tool=pale28 ink=pale
+path "M48.013 114.633 46.179 110.294" tool=pale28 ink=pale
+path "M40.667 130.025 32.125 124.292" tool=pale13 ink=pale
+path "M43.063 124.922 33.002 114.183" tool=pale28 ink=pale
+path "M47.348 121.963 42.337 113.632" tool=pale28 ink=pale
+path "M54.818 114.619 54.391 112.279" tool=pale13 ink=pale
+path "M62.982 117.518 63.42 113.774" tool=pale13 ink=pale
+path "M59.658 119.662 59.518 110.148" tool=pale13 ink=pale
+path "M61.851 117.793 62.317 111.448" tool=pale13 ink=pale
+path "M31.598 136.743 28.282 136.012" tool=pale13 ink=pale
+path "M33.292 136.885 14.141 132.501" tool=pale19 ink=pale
+path "M39.917 133.127 26.083 126.326" tool=pale28 ink=pale
+path "M50.694 114.761 49.937 112.464" tool=pale28 ink=pale
+path "M40.042 119.383 35.478 113.982" tool=pale28 ink=pale
+refill pearl150 pearl dwell=.5
+path "M5.6 136.919 5.6 156" tool=pearl150 ink=pearl
+path "M6.883 137.146 6.883 156" tool=pearl150 ink=pearl
+path "M8.167 137.5 8.167 156" tool=pearl150 ink=pearl
+path "M9.45 138.564 9.45 156" tool=pearl150 ink=pearl
+path "M10.733 139.048 10.733 156" tool=pearl150 ink=pearl
+path "M12.017 139.35 12.017 156" tool=pearl150 ink=pearl
+path "M13.3 139.479 13.3 156" tool=pearl150 ink=pearl
+path "M14.583 139.54 14.583 156" tool=pearl150 ink=pearl
+path "M15.867 140.064 15.867 156" tool=pearl150 ink=pearl
+path "M17.15 140.962 17.15 156" tool=pearl150 ink=pearl
+path "M18.433 141.384 18.433 156" tool=pearl150 ink=pearl
+path "M19.717 141.162 19.717 156" tool=pearl150 ink=pearl
+path "M21 141.848 21 156" tool=pearl150 ink=pearl
+path "M22.333 142.641 22.333 156" tool=pearl150 ink=pearl
+path "M23.667 143.174 23.667 156" tool=pearl150 ink=pearl
+path "M25 143.525 25 156" tool=pearl150 ink=pearl
+path "M26.333 144.817 26.333 156" tool=pearl150 ink=pearl
+path "M27.667 145.328 27.667 156" tool=pearl150 ink=pearl
+path "M29 145.984 29 156" tool=pearl150 ink=pearl
+path "M30.333 146.124 30.333 156" tool=pearl150 ink=pearl
+path "M31.667 146.411 31.667 156" tool=pearl150 ink=pearl
+path "M33 147.213 33 156" tool=pearl150 ink=pearl
+path "M34.333 148.479 34.333 156" tool=pearl150 ink=pearl
+path "M35.667 148.252 35.667 156" tool=pearl150 ink=pearl
+path "M37 148.981 37 156" tool=pearl150 ink=pearl
+path "M38.333 149.688 38.333 156" tool=pearl150 ink=pearl
+path "M39.667 150.473 39.667 156" tool=pearl150 ink=pearl
+path "M41 150.741 41 156" tool=pearl150 ink=pearl
+path "M42.333 151.591 42.333 156" tool=pearl150 ink=pearl
+path "M43.667 152.154 43.667 156" tool=pearl150 ink=pearl
+path "M45 152.624 45 156" tool=pearl150 ink=pearl
+path "M46.333 152.849 46.333 156" tool=pearl150 ink=pearl
+path "M47.667 153.532 47.667 156" tool=pearl150 ink=pearl
+path "M49 153.561 49 156" tool=pearl150 ink=pearl
+path "M50.333 154.086 50.333 156" tool=pearl150 ink=pearl
+path "M51.667 154.308 51.667 156" tool=pearl150 ink=pearl
+path "M53 154.673 53 156" tool=pearl150 ink=pearl
+path "M54.333 155.099 54.333 156" tool=pearl150 ink=pearl
+path "M55.667 154.767 55.667 156" tool=pearl150 ink=pearl
+path "M57 154.921 57 156" tool=pearl150 ink=pearl
+path "M58.333 155.466 58.333 156" tool=pearl150 ink=pearl
+path "M59.667 155.849 59.667 156" tool=pearl150 ink=pearl
+path "M61 155.558 61 156" tool=pearl150 ink=pearl
+path "M62.32 155.559 62.32 156" tool=pearl150 ink=pearl
+path "M63.64 155.572 63.64 156" tool=pearl150 ink=pearl
+path "M64.96 155.437 64.96 156" tool=pearl150 ink=pearl
+path "M66.28 155.279 66.28 156" tool=pearl150 ink=pearl
+path "M67.6 154.775 67.6 156" tool=pearl150 ink=pearl
+path "M68.92 154.344 68.92 156" tool=pearl150 ink=pearl
+path "M70.24 153.752 70.24 156" tool=pearl150 ink=pearl
+path "M71.56 153.549 71.56 156" tool=pearl150 ink=pearl
+path "M72.88 153.463 72.88 156" tool=pearl150 ink=pearl
+path "M74.2 153.239 74.2 156" tool=pearl150 ink=pearl
+path "M75.52 153.179 75.52 156" tool=pearl150 ink=pearl
+path "M76.84 152.333 76.84 156" tool=pearl150 ink=pearl
+path "M78.16 152.466 78.16 156" tool=pearl150 ink=pearl
+path "M79.48 151.863 79.48 156" tool=pearl150 ink=pearl
+path "M80.8 151.977 80.8 156" tool=pearl150 ink=pearl
+path "M82.12 151.785 82.12 156" tool=pearl150 ink=pearl
+path "M83.44 151.409 83.44 156" tool=pearl150 ink=pearl
+path "M84.76 150.934 84.76 156" tool=pearl150 ink=pearl
+path "M86.08 150.907 86.08 156" tool=pearl150 ink=pearl
+path "M87.4 150.295 87.4 156" tool=pearl150 ink=pearl
+path "M88.72 150.353 88.72 156" tool=pearl150 ink=pearl
+path "M90.04 149.424 90.04 156" tool=pearl150 ink=pearl
+path "M91.36 149.859 91.36 156" tool=pearl150 ink=pearl
+path "M92.68 149.139 92.68 156" tool=pearl150 ink=pearl
+path "M94 149.366 94 156" tool=pearl150 ink=pearl
+path "M95.25 148.573 95.25 156" tool=pearl150 ink=pearl
+path "M96.5 147.462 96.5 156" tool=pearl150 ink=pearl
+path "M97.75 146.685 97.75 156" tool=pearl150 ink=pearl
+path "M99 146.703 99 156" tool=pearl150 ink=pearl
+path "M100.25 145.985 100.25 156" tool=pearl150 ink=pearl
+path "M101.5 145.016 101.5 156" tool=pearl150 ink=pearl
+path "M102.75 144.374 102.75 156" tool=pearl150 ink=pearl
+path "M104 144.057 104 156" tool=pearl150 ink=pearl
+path "M105.25 142.965 105.25 156" tool=pearl150 ink=pearl
+path "M106.5 141.862 106.5 156" tool=pearl150 ink=pearl
+path "M107.75 141.931 107.75 156" tool=pearl150 ink=pearl
+path "M109 140.752 109 156" tool=pearl150 ink=pearl
+path "M110.25 140.767 110.25 156" tool=pearl150 ink=pearl
+path "M111.5 141.584 111.5 156" tool=pearl150 ink=pearl
+path "M112.75 141.958 112.75 156" tool=pearl150 ink=pearl
+path "M109.093 152.4 109.093 136.865" tool=coal26 ink=coal
+path "M109.093 137.021 107.933 141.992" tool=coalquill ink=coal F=[0:0.018 0.5:0.54 1:0.142]
+path "M109.093 137.021 110.004 141.992" tool=coalquill ink=coal F=[0:0.018 0.5:0.54 1:0.142]
+path "M109.093 139.506 107.744 144.477" tool=coalquill ink=coal F=[0:0.018 0.5:0.626 1:0.142]
+path "M109.093 139.506 110.424 144.477" tool=coalquill ink=coal F=[0:0.018 0.5:0.626 1:0.142]
+path "M109.093 141.992 106.967 146.963" tool=coalquill ink=coal F=[0:0.018 0.5:0.703 1:0.142]
+path "M109.093 141.992 110.837 146.963" tool=coalquill ink=coal F=[0:0.018 0.5:0.703 1:0.142]
+path "M109.093 144.477 106.449 149.448" tool=coalquill ink=coal F=[0:0.018 0.5:0.773 1:0.142]
+path "M109.093 144.477 112.102 149.448" tool=coalquill ink=coal F=[0:0.018 0.5:0.773 1:0.142]
+path "M109.093 146.963 105.606 151.934" tool=coalquill ink=coal F=[0:0.018 0.5:0.839 1:0.142]
+path "M109.093 146.963 112.064 151.934" tool=coalquill ink=coal F=[0:0.018 0.5:0.839 1:0.142]
+path "M11.035 152.4 11.035 139.423" tool=coal26 ink=coal
+path "M11.035 139.552 10.173 143.705" tool=coalquill ink=coal F=[0:0.018 0.5:0.484 1:0.142]
+path "M11.035 139.552 12.338 143.705" tool=coalquill ink=coal F=[0:0.018 0.5:0.484 1:0.142]
+path "M11.035 141.629 10.024 145.781" tool=coalquill ink=coal F=[0:0.018 0.5:0.563 1:0.142]
+path "M11.035 141.629 12.179 145.781" tool=coalquill ink=coal F=[0:0.018 0.5:0.563 1:0.142]
+path "M11.035 143.705 9.061 147.858" tool=coalquill ink=coal F=[0:0.018 0.5:0.633 1:0.142]
+path "M11.035 143.705 12.372 147.858" tool=coalquill ink=coal F=[0:0.018 0.5:0.633 1:0.142]
+path "M11.035 145.781 8.598 149.934" tool=coalquill ink=coal F=[0:0.018 0.5:0.697 1:0.142]
+path "M11.035 145.781 13.262 149.934" tool=coalquill ink=coal F=[0:0.018 0.5:0.697 1:0.142]
+path "M11.035 147.858 8.955 152.011" tool=coalquill ink=coal F=[0:0.018 0.5:0.756 1:0.142]
+path "M11.035 147.858 14.05 152.011" tool=coalquill ink=coal F=[0:0.018 0.5:0.756 1:0.142]
+path "M107.62 152.4 107.62 138.608" tool=coal26 ink=coal
+path "M107.62 138.746 106.363 143.159" tool=coalquill ink=coal F=[0:0.018 0.5:0.503 1:0.142]
+path "M107.62 138.746 108.953 143.159" tool=coalquill ink=coal F=[0:0.018 0.5:0.503 1:0.142]
+path "M107.62 140.952 105.925 145.366" tool=coalquill ink=coal F=[0:0.018 0.5:0.583 1:0.142]
+path "M107.62 140.952 109.264 145.366" tool=coalquill ink=coal F=[0:0.018 0.5:0.583 1:0.142]
+path "M107.62 143.159 105.46 147.573" tool=coalquill ink=coal F=[0:0.018 0.5:0.656 1:0.142]
+path "M107.62 143.159 109.089 147.573" tool=coalquill ink=coal F=[0:0.018 0.5:0.656 1:0.142]
+path "M107.62 145.366 105.275 149.779" tool=coalquill ink=coal F=[0:0.018 0.5:0.722 1:0.142]
+path "M107.62 145.366 109.676 149.779" tool=coalquill ink=coal F=[0:0.018 0.5:0.722 1:0.142]
+path "M107.62 147.573 105.079 151.986" tool=coalquill ink=coal F=[0:0.018 0.5:0.784 1:0.142]
+path "M107.62 147.573 110.077 151.986" tool=coalquill ink=coal F=[0:0.018 0.5:0.784 1:0.142]
+path "M10.593 152.4 10.593 133.252" tool=coal26 ink=coal
+path "M10.593 133.443 8.911 139.571" tool=coalquill ink=coal F=[0:0.018 0.5:0.612 1:0.142]
+path "M10.593 133.443 11.756 139.571" tool=coalquill ink=coal F=[0:0.018 0.5:0.612 1:0.142]
+path "M10.593 136.507 8.193 142.634" tool=coalquill ink=coal F=[0:0.018 0.5:0.707 1:0.142]
+path "M10.593 136.507 12.514 142.634" tool=coalquill ink=coal F=[0:0.018 0.5:0.707 1:0.142]
+path "M10.593 139.571 7.573 145.698" tool=coalquill ink=coal F=[0:0.018 0.5:0.793 1:0.142]
+path "M10.593 139.571 13.792 145.698" tool=coalquill ink=coal F=[0:0.018 0.5:0.793 1:0.142]
+path "M10.593 142.634 6.825 148.762" tool=coalquill ink=coal F=[0:0.018 0.5:0.873 1:0.142]
+path "M10.593 142.634 12.885 148.762" tool=coalquill ink=coal F=[0:0.018 0.5:0.873 1:0.142]
+path "M10.593 145.698 6.675 151.826" tool=coalquill ink=coal F=[0:0.018 0.5:0.947 1:0.142]
+path "M10.593 145.698 13.852 151.826" tool=coalquill ink=coal F=[0:0.018 0.5:0.947 1:0.142]
+path "M109.13 152.4 109.13 140.606" tool=coal26 ink=coal
+path "M109.13 140.724 108.408 144.498" tool=coalquill ink=coal F=[0:0.018 0.5:0.456 1:0.142]
+path "M109.13 140.724 110.153 144.498" tool=coalquill ink=coal F=[0:0.018 0.5:0.456 1:0.142]
+path "M109.13 142.611 107.558 146.385" tool=coalquill ink=coal F=[0:0.018 0.5:0.531 1:0.142]
+path "M109.13 142.611 110.288 146.385" tool=coalquill ink=coal F=[0:0.018 0.5:0.531 1:0.142]
+path "M109.13 144.498 108.086 148.272" tool=coalquill ink=coal F=[0:0.018 0.5:0.598 1:0.142]
+path "M109.13 144.498 110.174 148.272" tool=coalquill ink=coal F=[0:0.018 0.5:0.598 1:0.142]
+path "M109.13 146.385 106.957 150.159" tool=coalquill ink=coal F=[0:0.018 0.5:0.659 1:0.142]
+path "M109.13 146.385 110.403 150.159" tool=coalquill ink=coal F=[0:0.018 0.5:0.659 1:0.142]
+path "M109.13 148.272 106.498 152.046" tool=coalquill ink=coal F=[0:0.018 0.5:0.716 1:0.142]
+path "M109.13 148.272 111.053 152.046" tool=coalquill ink=coal F=[0:0.018 0.5:0.716 1:0.142]
+path "M12.64 152.4 12.64 139.263" tool=coal26 ink=coal
+path "M12.64 139.394 11.904 143.598" tool=coalquill ink=coal F=[0:0.018 0.5:0.488 1:0.142]
+path "M12.64 139.394 14.002 143.598" tool=coalquill ink=coal F=[0:0.018 0.5:0.488 1:0.142]
+path "M12.64 141.496 10.883 145.7" tool=coalquill ink=coal F=[0:0.018 0.5:0.567 1:0.142]
+path "M12.64 141.496 13.649 145.7" tool=coalquill ink=coal F=[0:0.018 0.5:0.567 1:0.142]
+path "M12.64 143.598 11.145 147.802" tool=coalquill ink=coal F=[0:0.018 0.5:0.637 1:0.142]
+path "M12.64 143.598 13.945 147.802" tool=coalquill ink=coal F=[0:0.018 0.5:0.637 1:0.142]
+path "M12.64 145.7 11.142 149.904" tool=coalquill ink=coal F=[0:0.018 0.5:0.702 1:0.142]
+path "M12.64 145.7 14.995 149.904" tool=coalquill ink=coal F=[0:0.018 0.5:0.702 1:0.142]
+path "M12.64 147.802 10.585 152.006" tool=coalquill ink=coal F=[0:0.018 0.5:0.762 1:0.142]
+path "M12.64 147.802 15.604 152.006" tool=coalquill ink=coal F=[0:0.018 0.5:0.762 1:0.142]
+path "M105.049 152.4 105.049 142.47" tool=coal26 ink=coal
+path "M105.049 142.569 104.498 145.747" tool=coalquill ink=coal F=[0:0.018 0.5:0.408 1:0.142]
+path "M105.049 142.569 105.95 145.747" tool=coalquill ink=coal F=[0:0.018 0.5:0.408 1:0.142]
+path "M105.049 144.158 104.195 147.335" tool=coalquill ink=coal F=[0:0.018 0.5:0.478 1:0.142]
+path "M105.049 144.158 106.122 147.335" tool=coalquill ink=coal F=[0:0.018 0.5:0.478 1:0.142]
+path "M105.049 145.747 103.972 148.924" tool=coalquill ink=coal F=[0:0.018 0.5:0.539 1:0.142]
+path "M105.049 145.747 105.957 148.924" tool=coalquill ink=coal F=[0:0.018 0.5:0.539 1:0.142]
+path "M105.049 147.335 103.835 150.513" tool=coalquill ink=coal F=[0:0.018 0.5:0.595 1:0.142]
+path "M105.049 147.335 106.606 150.513" tool=coalquill ink=coal F=[0:0.018 0.5:0.595 1:0.142]
+path "M105.049 148.924 103.071 152.102" tool=coalquill ink=coal F=[0:0.018 0.5:0.647 1:0.142]
+path "M105.049 148.924 107.104 152.102" tool=coalquill ink=coal F=[0:0.018 0.5:0.647 1:0.142]
+path "M11.412 152.4 11.412 138.222" tool=coal26 ink=coal
+path "M11.412 138.364 10.215 142.901" tool=coalquill ink=coal F=[0:0.018 0.5:0.511 1:0.142]
+path "M11.412 138.364 12.471 142.901" tool=coalquill ink=coal F=[0:0.018 0.5:0.511 1:0.142]
+path "M11.412 140.632 9.819 145.169" tool=coalquill ink=coal F=[0:0.018 0.5:0.593 1:0.142]
+path "M11.412 140.632 12.956 145.169" tool=coalquill ink=coal F=[0:0.018 0.5:0.593 1:0.142]
+path "M11.412 142.901 9.658 147.438" tool=coalquill ink=coal F=[0:0.018 0.5:0.666 1:0.142]
+path "M11.412 142.901 13.724 147.438" tool=coalquill ink=coal F=[0:0.018 0.5:0.666 1:0.142]
+path "M11.412 145.169 8.671 149.706" tool=coalquill ink=coal F=[0:0.018 0.5:0.733 1:0.142]
+path "M11.412 145.169 14.045 149.706" tool=coalquill ink=coal F=[0:0.018 0.5:0.733 1:0.142]
+path "M11.412 147.438 8.081 151.975" tool=coalquill ink=coal F=[0:0.018 0.5:0.796 1:0.142]
+path "M11.412 147.438 13.224 151.975" tool=coalquill ink=coal F=[0:0.018 0.5:0.796 1:0.142]
+path "M106.613 152.4 106.613 138.066" tool=coal26 ink=coal
+path "M106.613 138.209 105.181 142.796" tool=coalquill ink=coal F=[0:0.018 0.5:0.515 1:0.142]
+path "M106.613 138.209 107.921 142.796" tool=coalquill ink=coal F=[0:0.018 0.5:0.515 1:0.142]
+path "M106.613 140.502 105.364 145.089" tool=coalquill ink=coal F=[0:0.018 0.5:0.597 1:0.142]
+path "M106.613 140.502 107.635 145.089" tool=coalquill ink=coal F=[0:0.018 0.5:0.597 1:0.142]
+path "M106.613 142.796 104.639 147.383" tool=coalquill ink=coal F=[0:0.018 0.5:0.671 1:0.142]
+path "M106.613 142.796 108.112 147.383" tool=coalquill ink=coal F=[0:0.018 0.5:0.671 1:0.142]
+path "M106.613 145.089 104.683 149.676" tool=coalquill ink=coal F=[0:0.018 0.5:0.738 1:0.142]
+path "M106.613 145.089 109.501 149.676" tool=coalquill ink=coal F=[0:0.018 0.5:0.738 1:0.142]
+path "M106.613 147.383 103.815 151.97" tool=coalquill ink=coal F=[0:0.018 0.5:0.801 1:0.142]
+path "M106.613 147.383 108.878 151.97" tool=coalquill ink=coal F=[0:0.018 0.5:0.801 1:0.142]
+path "M10.355 152.4 10.355 141.029" tool=coal26 ink=coal
+path "M10.355 141.142 9.558 144.781" tool=coalquill ink=coal F=[0:0.018 0.5:0.446 1:0.142]
+path "M10.355 141.142 11.106 144.781" tool=coalquill ink=coal F=[0:0.018 0.5:0.446 1:0.142]
+path "M10.355 142.962 9.175 146.601" tool=coalquill ink=coal F=[0:0.018 0.5:0.519 1:0.142]
+path "M10.355 142.962 11.888 146.601" tool=coalquill ink=coal F=[0:0.018 0.5:0.519 1:0.142]
+path "M10.355 144.781 8.756 148.42" tool=coalquill ink=coal F=[0:0.018 0.5:0.585 1:0.142]
+path "M10.355 144.781 12.096 148.42" tool=coalquill ink=coal F=[0:0.018 0.5:0.585 1:0.142]
+path "M10.355 146.601 8.472 150.239" tool=coalquill ink=coal F=[0:0.018 0.5:0.645 1:0.142]
+path "M10.355 146.601 12.339 150.239" tool=coalquill ink=coal F=[0:0.018 0.5:0.645 1:0.142]
+path "M10.355 148.42 7.895 152.059" tool=coalquill ink=coal F=[0:0.018 0.5:0.701 1:0.142]
+path "M10.355 148.42 12.285 152.059" tool=coalquill ink=coal F=[0:0.018 0.5:0.701 1:0.142]
+path "M105.665 152.4 105.665 138.116" tool=coal26 ink=coal
+path "M105.665 138.259 104.334 142.83" tool=coalquill ink=coal F=[0:0.018 0.5:0.514 1:0.142]
+path "M105.665 138.259 106.449 142.83" tool=coalquill ink=coal F=[0:0.018 0.5:0.514 1:0.142]
+path "M105.665 140.544 103.874 145.115" tool=coalquill ink=coal F=[0:0.018 0.5:0.596 1:0.142]
+path "M105.665 140.544 107.376 145.115" tool=coalquill ink=coal F=[0:0.018 0.5:0.596 1:0.142]
+path "M105.665 142.83 104.096 147.401" tool=coalquill ink=coal F=[0:0.018 0.5:0.669 1:0.142]
+path "M105.665 142.83 107.871 147.401" tool=coalquill ink=coal F=[0:0.018 0.5:0.669 1:0.142]
+path "M105.665 145.115 103.552 149.686" tool=coalquill ink=coal F=[0:0.018 0.5:0.737 1:0.142]
+path "M105.665 145.115 108.038 149.686" tool=coalquill ink=coal F=[0:0.018 0.5:0.737 1:0.142]
+path "M105.665 147.401 103.402 151.971" tool=coalquill ink=coal F=[0:0.018 0.5:0.8 1:0.142]
+path "M105.665 147.401 108.664 151.971" tool=coalquill ink=coal F=[0:0.018 0.5:0.8 1:0.142]
+path "M11.565 152.4 11.565 137.491" tool=coal26 ink=coal
+path "M11.565 137.64 10.437 142.411" tool=coalquill ink=coal F=[0:0.018 0.5:0.527 1:0.142]
+path "M11.565 137.64 12.656 142.411" tool=coalquill ink=coal F=[0:0.018 0.5:0.527 1:0.142]
+path "M11.565 140.025 9.94 144.796" tool=coalquill ink=coal F=[0:0.018 0.5:0.611 1:0.142]
+path "M11.565 140.025 12.72 144.796" tool=coalquill ink=coal F=[0:0.018 0.5:0.611 1:0.142]
+path "M11.565 142.411 9.144 147.182" tool=coalquill ink=coal F=[0:0.018 0.5:0.686 1:0.142]
+path "M11.565 142.411 12.913 147.182" tool=coalquill ink=coal F=[0:0.018 0.5:0.686 1:0.142]
+path "M11.565 144.796 9.473 149.567" tool=coalquill ink=coal F=[0:0.018 0.5:0.755 1:0.142]
+path "M11.565 144.796 13.372 149.567" tool=coalquill ink=coal F=[0:0.018 0.5:0.755 1:0.142]
+path "M11.565 147.182 8.378 151.953" tool=coalquill ink=coal F=[0:0.018 0.5:0.82 1:0.142]
+path "M11.565 147.182 15.118 151.953" tool=coalquill ink=coal F=[0:0.018 0.5:0.82 1:0.142]
+path "M108.873 152.4 108.873 140.96" tool=coal26 ink=coal
+path "M108.873 141.074 107.932 144.735" tool=coalquill ink=coal F=[0:0.018 0.5:0.447 1:0.142]
+path "M108.873 141.074 109.604 144.735" tool=coalquill ink=coal F=[0:0.018 0.5:0.447 1:0.142]
+path "M108.873 142.905 107.561 146.566" tool=coalquill ink=coal F=[0:0.018 0.5:0.521 1:0.142]
+path "M108.873 142.905 110.071 146.566" tool=coalquill ink=coal F=[0:0.018 0.5:0.521 1:0.142]
+path "M108.873 144.735 107.132 148.396" tool=coalquill ink=coal F=[0:0.018 0.5:0.587 1:0.142]
+path "M108.873 144.735 110.487 148.396" tool=coalquill ink=coal F=[0:0.018 0.5:0.587 1:0.142]
+path "M108.873 146.566 107.214 150.226" tool=coalquill ink=coal F=[0:0.018 0.5:0.647 1:0.142]
+path "M108.873 146.566 110.809 150.226" tool=coalquill ink=coal F=[0:0.018 0.5:0.647 1:0.142]
+path "M108.873 148.396 106.523 152.057" tool=coalquill ink=coal F=[0:0.018 0.5:0.703 1:0.142]
+path "M108.873 148.396 111.085 152.057" tool=coalquill ink=coal F=[0:0.018 0.5:0.703 1:0.142]
+path "M11.514 152.4 11.514 141.826" tool=coal26 ink=coal
+path "M11.514 141.932 10.65 145.315" tool=coalquill ink=coal F=[0:0.018 0.5:0.425 1:0.142]
+path "M11.514 141.932 12.418 145.315" tool=coalquill ink=coal F=[0:0.018 0.5:0.425 1:0.142]
+path "M11.514 143.623 10.536 147.007" tool=coalquill ink=coal F=[0:0.018 0.5:0.497 1:0.142]
+path "M11.514 143.623 12.675 147.007" tool=coalquill ink=coal F=[0:0.018 0.5:0.497 1:0.142]
+path "M11.514 145.315 10.351 148.699" tool=coalquill ink=coal F=[0:0.018 0.5:0.56 1:0.142]
+path "M11.514 145.315 13.056 148.699" tool=coalquill ink=coal F=[0:0.018 0.5:0.56 1:0.142]
+path "M11.514 147.007 10.251 150.391" tool=coalquill ink=coal F=[0:0.018 0.5:0.618 1:0.142]
+path "M11.514 147.007 13.063 150.391" tool=coalquill ink=coal F=[0:0.018 0.5:0.618 1:0.142]
+path "M11.514 148.699 9.659 152.083" tool=coalquill ink=coal F=[0:0.018 0.5:0.671 1:0.142]
+path "M11.514 148.699 12.848 152.083" tool=coalquill ink=coal F=[0:0.018 0.5:0.671 1:0.142]
+path "M108.377 152.4 108.377 143.025" tool=coal26 ink=coal
+path "M108.377 143.118 107.472 146.118" tool=coalquill ink=coal F=[0:0.018 0.5:0.393 1:0.142]
+path "M108.377 143.118 108.959 146.118" tool=coalquill ink=coal F=[0:0.018 0.5:0.393 1:0.142]
+path "M108.377 144.618 107.501 147.619" tool=coalquill ink=coal F=[0:0.018 0.5:0.461 1:0.142]
+path "M108.377 144.618 109.611 147.619" tool=coalquill ink=coal F=[0:0.018 0.5:0.461 1:0.142]
+path "M108.377 146.118 107.465 149.119" tool=coalquill ink=coal F=[0:0.018 0.5:0.521 1:0.142]
+path "M108.377 146.118 109.323 149.119" tool=coalquill ink=coal F=[0:0.018 0.5:0.521 1:0.142]
+path "M108.377 147.619 106.656 150.619" tool=coalquill ink=coal F=[0:0.018 0.5:0.575 1:0.142]
+path "M108.377 147.619 109.803 150.619" tool=coalquill ink=coal F=[0:0.018 0.5:0.575 1:0.142]
+path "M108.377 149.119 106.748 152.119" tool=coalquill ink=coal F=[0:0.018 0.5:0.626 1:0.142]
+path "M108.377 149.119 109.681 152.119" tool=coalquill ink=coal F=[0:0.018 0.5:0.626 1:0.142]
+path "M13.119 152.4 13.119 136.757" tool=coal26 ink=coal
+path "M13.119 136.914 11.536 141.919" tool=coalquill ink=coal F=[0:0.018 0.5:0.543 1:0.142]
+path "M13.119 136.914 14.027 141.919" tool=coalquill ink=coal F=[0:0.018 0.5:0.543 1:0.142]
+path "M13.119 139.417 11.581 144.422" tool=coalquill ink=coal F=[0:0.018 0.5:0.628 1:0.142]
+path "M13.119 139.417 15.235 144.422" tool=coalquill ink=coal F=[0:0.018 0.5:0.628 1:0.142]
+path "M13.119 141.919 11.701 146.925" tool=coalquill ink=coal F=[0:0.018 0.5:0.706 1:0.142]
+path "M13.119 141.919 15.104 146.925" tool=coalquill ink=coal F=[0:0.018 0.5:0.706 1:0.142]
+path "M13.119 144.422 10.581 149.428" tool=coalquill ink=coal F=[0:0.018 0.5:0.776 1:0.142]
+path "M13.119 144.422 14.865 149.428" tool=coalquill ink=coal F=[0:0.018 0.5:0.776 1:0.142]
+path "M13.119 146.925 9.683 151.931" tool=coalquill ink=coal F=[0:0.018 0.5:0.843 1:0.142]
+path "M13.119 146.925 16.818 151.931" tool=coalquill ink=coal F=[0:0.018 0.5:0.843 1:0.142]
+path "M104.968 152.4 104.968 144.946" tool=coal26 ink=coal
+path "M104.968 145.021 104.307 147.406" tool=coalquill ink=coal F=[0:0.018 0.5:0.336 1:0.142]
+path "M104.968 145.021 105.5 147.406" tool=coalquill ink=coal F=[0:0.018 0.5:0.336 1:0.142]
+path "M104.968 146.214 104.153 148.599" tool=coalquill ink=coal F=[0:0.018 0.5:0.398 1:0.142]
+path "M104.968 146.214 105.558 148.599" tool=coalquill ink=coal F=[0:0.018 0.5:0.398 1:0.142]
+path "M104.968 147.406 103.71 149.791" tool=coalquill ink=coal F=[0:0.018 0.5:0.452 1:0.142]
+path "M104.968 147.406 106.078 149.791" tool=coalquill ink=coal F=[0:0.018 0.5:0.452 1:0.142]
+path "M104.968 148.599 103.49 150.984" tool=coalquill ink=coal F=[0:0.018 0.5:0.501 1:0.142]
+path "M104.968 148.599 106.235 150.984" tool=coalquill ink=coal F=[0:0.018 0.5:0.501 1:0.142]
+path "M104.968 149.791 103.379 152.176" tool=coalquill ink=coal F=[0:0.018 0.5:0.546 1:0.142]
+path "M104.968 149.791 106.491 152.176" tool=coalquill ink=coal F=[0:0.018 0.5:0.546 1:0.142]
+path "M11.957 152.4 11.957 140.368" tool=coal26 ink=coal
+path "M11.957 140.488 10.816 144.338" tool=coalquill ink=coal F=[0:0.018 0.5:0.462 1:0.142]
+path "M11.957 140.488 13.165 144.338" tool=coalquill ink=coal F=[0:0.018 0.5:0.462 1:0.142]
+path "M11.957 142.413 10.989 146.263" tool=coalquill ink=coal F=[0:0.018 0.5:0.538 1:0.142]
+path "M11.957 142.413 13.079 146.263" tool=coalquill ink=coal F=[0:0.018 0.5:0.538 1:0.142]
+path "M11.957 144.338 10.644 148.189" tool=coalquill ink=coal F=[0:0.018 0.5:0.605 1:0.142]
+path "M11.957 144.338 13.589 148.189" tool=coalquill ink=coal F=[0:0.018 0.5:0.605 1:0.142]
+path "M11.957 146.263 9.625 150.114" tool=coalquill ink=coal F=[0:0.018 0.5:0.667 1:0.142]
+path "M11.957 146.263 14.086 150.114" tool=coalquill ink=coal F=[0:0.018 0.5:0.667 1:0.142]
+path "M11.957 148.189 9.237 152.039" tool=coalquill ink=coal F=[0:0.018 0.5:0.724 1:0.142]
+path "M11.957 148.189 13.807 152.039" tool=coalquill ink=coal F=[0:0.018 0.5:0.724 1:0.142]
+path "M108.458 152.4 108.458 141.32" tool=coal26 ink=coal
+path "M108.458 141.431 107.308 144.976" tool=coalquill ink=coal F=[0:0.018 0.5:0.438 1:0.142]
+path "M108.458 141.431 109.057 144.976" tool=coalquill ink=coal F=[0:0.018 0.5:0.438 1:0.142]
+path "M108.458 143.203 107.219 146.749" tool=coalquill ink=coal F=[0:0.018 0.5:0.511 1:0.142]
+path "M108.458 143.203 109.297 146.749" tool=coalquill ink=coal F=[0:0.018 0.5:0.511 1:0.142]
+path "M108.458 144.976 106.698 148.522" tool=coalquill ink=coal F=[0:0.018 0.5:0.576 1:0.142]
+path "M108.458 144.976 110.357 148.522" tool=coalquill ink=coal F=[0:0.018 0.5:0.576 1:0.142]
+path "M108.458 146.749 106.416 150.295" tool=coalquill ink=coal F=[0:0.018 0.5:0.635 1:0.142]
+path "M108.458 146.749 109.937 150.295" tool=coalquill ink=coal F=[0:0.018 0.5:0.635 1:0.142]
+path "M108.458 148.522 106.132 152.068" tool=coalquill ink=coal F=[0:0.018 0.5:0.69 1:0.142]
+path "M108.458 148.522 110.639 152.068" tool=coalquill ink=coal F=[0:0.018 0.5:0.69 1:0.142]
+path "M10.201 152.4 10.201 133.702" tool=coal26 ink=coal
+path "M10.201 133.889 8.89 139.872" tool=coalquill ink=coal F=[0:0.018 0.5:0.604 1:0.142]
+path "M10.201 133.889 11.963 139.872" tool=coalquill ink=coal F=[0:0.018 0.5:0.604 1:0.142]
+path "M10.201 136.881 8.681 142.864" tool=coalquill ink=coal F=[0:0.018 0.5:0.698 1:0.142]
+path "M10.201 136.881 12.602 142.864" tool=coalquill ink=coal F=[0:0.018 0.5:0.698 1:0.142]
+path "M10.201 139.872 7.531 145.856" tool=coalquill ink=coal F=[0:0.018 0.5:0.782 1:0.142]
+path "M10.201 139.872 12.579 145.856" tool=coalquill ink=coal F=[0:0.018 0.5:0.782 1:0.142]
+path "M10.201 142.864 8.206 148.847" tool=coalquill ink=coal F=[0:0.018 0.5:0.861 1:0.142]
+path "M10.201 142.864 13.319 148.847" tool=coalquill ink=coal F=[0:0.018 0.5:0.861 1:0.142]
+path "M10.201 145.856 6.814 151.839" tool=coalquill ink=coal F=[0:0.018 0.5:0.934 1:0.142]
+path "M10.201 145.856 13.489 151.839" tool=coalquill ink=coal F=[0:0.018 0.5:0.934 1:0.142]
+path "M104.84 152.4 104.84 138.799" tool=coal26 ink=coal
+path "M104.84 138.935 103.705 143.287" tool=coalquill ink=coal F=[0:0.018 0.5:0.498 1:0.142]
+path "M104.84 138.935 105.566 143.287" tool=coalquill ink=coal F=[0:0.018 0.5:0.498 1:0.142]
+path "M104.84 141.111 103.395 145.464" tool=coalquill ink=coal F=[0:0.018 0.5:0.579 1:0.142]
+path "M104.84 141.111 106.212 145.464" tool=coalquill ink=coal F=[0:0.018 0.5:0.579 1:0.142]
+path "M104.84 143.287 103.169 147.64" tool=coalquill ink=coal F=[0:0.018 0.5:0.65 1:0.142]
+path "M104.84 143.287 106.763 147.64" tool=coalquill ink=coal F=[0:0.018 0.5:0.65 1:0.142]
+path "M104.84 145.464 102.822 149.816" tool=coalquill ink=coal F=[0:0.018 0.5:0.716 1:0.142]
+path "M104.84 145.464 106.672 149.816" tool=coalquill ink=coal F=[0:0.018 0.5:0.716 1:0.142]
+path "M104.84 147.64 101.887 151.992" tool=coalquill ink=coal F=[0:0.018 0.5:0.777 1:0.142]
+path "M104.84 147.64 107.425 151.992" tool=coalquill ink=coal F=[0:0.018 0.5:0.777 1:0.142]
+path "M13.208 152.4 13.208 140.655" tool=coal26 ink=coal
+path "M13.208 140.772 12.25 144.531" tool=coalquill ink=coal F=[0:0.018 0.5:0.455 1:0.142]
+path "M13.208 140.772 14.351 144.531" tool=coalquill ink=coal F=[0:0.018 0.5:0.455 1:0.142]
+path "M13.208 142.651 11.739 146.41" tool=coalquill ink=coal F=[0:0.018 0.5:0.53 1:0.142]
+path "M13.208 142.651 14.1 146.41" tool=coalquill ink=coal F=[0:0.018 0.5:0.53 1:0.142]
+path "M13.208 144.531 11.548 148.289" tool=coalquill ink=coal F=[0:0.018 0.5:0.596 1:0.142]
+path "M13.208 144.531 14.526 148.289" tool=coalquill ink=coal F=[0:0.018 0.5:0.596 1:0.142]
+path "M13.208 146.41 10.805 150.168" tool=coalquill ink=coal F=[0:0.018 0.5:0.657 1:0.142]
+path "M13.208 146.41 14.826 150.168" tool=coalquill ink=coal F=[0:0.018 0.5:0.657 1:0.142]
+path "M13.208 148.289 10.875 152.048" tool=coalquill ink=coal F=[0:0.018 0.5:0.714 1:0.142]
+path "M13.208 148.289 15.64 152.048" tool=coalquill ink=coal F=[0:0.018 0.5:0.714 1:0.142]
+path "M106.549 152.4 106.549 139.344" tool=coal26 ink=coal
+path "M106.549 139.475 105.539 143.652" tool=coalquill ink=coal F=[0:0.018 0.5:0.486 1:0.142]
+path "M106.549 139.475 107.429 143.652" tool=coalquill ink=coal F=[0:0.018 0.5:0.486 1:0.142]
+path "M106.549 141.564 104.826 145.741" tool=coalquill ink=coal F=[0:0.018 0.5:0.565 1:0.142]
+path "M106.549 141.564 108.221 145.741" tool=coalquill ink=coal F=[0:0.018 0.5:0.565 1:0.142]
+path "M106.549 143.652 105.246 147.83" tool=coalquill ink=coal F=[0:0.018 0.5:0.635 1:0.142]
+path "M106.549 143.652 107.879 147.83" tool=coalquill ink=coal F=[0:0.018 0.5:0.635 1:0.142]
+path "M106.549 145.741 104.572 149.919" tool=coalquill ink=coal F=[0:0.018 0.5:0.699 1:0.142]
+path "M106.549 145.741 109.199 149.919" tool=coalquill ink=coal F=[0:0.018 0.5:0.699 1:0.142]
+path "M106.549 147.83 104.819 152.008" tool=coalquill ink=coal F=[0:0.018 0.5:0.759 1:0.142]
+path "M106.549 147.83 109.638 152.008" tool=coalquill ink=coal F=[0:0.018 0.5:0.759 1:0.142]
+path "M11.212 152.4 11.212 140.039" tool=coal26 ink=coal
+path "M11.212 140.163 10.041 144.118" tool=coalquill ink=coal F=[0:0.018 0.5:0.47 1:0.142]
+path "M11.212 140.163 12.039 144.118" tool=coalquill ink=coal F=[0:0.018 0.5:0.47 1:0.142]
+path "M11.212 142.141 10.155 146.096" tool=coalquill ink=coal F=[0:0.018 0.5:0.546 1:0.142]
+path "M11.212 142.141 12.453 146.096" tool=coalquill ink=coal F=[0:0.018 0.5:0.546 1:0.142]
+path "M11.212 144.118 9.928 148.074" tool=coalquill ink=coal F=[0:0.018 0.5:0.615 1:0.142]
+path "M11.212 144.118 12.361 148.074" tool=coalquill ink=coal F=[0:0.018 0.5:0.615 1:0.142]
+path "M11.212 146.096 9.143 150.051" tool=coalquill ink=coal F=[0:0.018 0.5:0.677 1:0.142]
+path "M11.212 146.096 13.321 150.051" tool=coalquill ink=coal F=[0:0.018 0.5:0.677 1:0.142]
+path "M11.212 148.074 8.735 152.029" tool=coalquill ink=coal F=[0:0.018 0.5:0.735 1:0.142]
+path "M11.212 148.074 13.089 152.029" tool=coalquill ink=coal F=[0:0.018 0.5:0.735 1:0.142]
+path "M108.172 152.4 108.172 143.195" tool=coal26 ink=coal
+path "M108.172 143.287 107.636 146.232" tool=coalquill ink=coal F=[0:0.018 0.5:0.388 1:0.142]
+path "M108.172 143.287 108.764 146.232" tool=coalquill ink=coal F=[0:0.018 0.5:0.388 1:0.142]
+path "M108.172 144.76 107.342 147.705" tool=coalquill ink=coal F=[0:0.018 0.5:0.456 1:0.142]
+path "M108.172 144.76 109.167 147.705" tool=coalquill ink=coal F=[0:0.018 0.5:0.456 1:0.142]
+path "M108.172 146.232 107.171 149.178" tool=coalquill ink=coal F=[0:0.018 0.5:0.515 1:0.142]
+path "M108.172 146.232 109.335 149.178" tool=coalquill ink=coal F=[0:0.018 0.5:0.515 1:0.142]
+path "M108.172 147.705 106.931 150.651" tool=coalquill ink=coal F=[0:0.018 0.5:0.569 1:0.142]
+path "M108.172 147.705 109.283 150.651" tool=coalquill ink=coal F=[0:0.018 0.5:0.569 1:0.142]
+path "M108.172 149.178 106.193 152.124" tool=coalquill ink=coal F=[0:0.018 0.5:0.619 1:0.142]
+path "M108.172 149.178 109.892 152.124" tool=coalquill ink=coal F=[0:0.018 0.5:0.619 1:0.142]
+path "M10.856 152.4 10.856 135.522" tool=coal26 ink=coal
+path "M10.856 135.691 9.23 141.092" tool=coalquill ink=coal F=[0:0.018 0.5:0.568 1:0.142]
+path "M10.856 135.691 12.141 141.092" tool=coalquill ink=coal F=[0:0.018 0.5:0.568 1:0.142]
+path "M10.856 138.391 8.957 143.792" tool=coalquill ink=coal F=[0:0.018 0.5:0.657 1:0.142]
+path "M10.856 138.391 12.858 143.792" tool=coalquill ink=coal F=[0:0.018 0.5:0.657 1:0.142]
+path "M10.856 141.092 9.176 146.493" tool=coalquill ink=coal F=[0:0.018 0.5:0.737 1:0.142]
+path "M10.856 141.092 12.637 146.493" tool=coalquill ink=coal F=[0:0.018 0.5:0.737 1:0.142]
+path "M10.856 143.792 8.984 149.193" tool=coalquill ink=coal F=[0:0.018 0.5:0.811 1:0.142]
+path "M10.856 143.792 13.204 149.193" tool=coalquill ink=coal F=[0:0.018 0.5:0.811 1:0.142]
+path "M10.856 146.493 8.333 151.894" tool=coalquill ink=coal F=[0:0.018 0.5:0.881 1:0.142]
+path "M10.856 146.493 14.073 151.894" tool=coalquill ink=coal F=[0:0.018 0.5:0.881 1:0.142]
+path "M106.608 152.4 106.608 143.382" tool=coal26 ink=coal
+path "M106.608 143.472 105.772 146.358" tool=coalquill ink=coal F=[0:0.018 0.5:0.383 1:0.142]
+path "M106.608 143.472 107.237 146.358" tool=coalquill ink=coal F=[0:0.018 0.5:0.383 1:0.142]
+path "M106.608 144.915 105.486 147.801" tool=coalquill ink=coal F=[0:0.018 0.5:0.45 1:0.142]
+path "M106.608 144.915 107.334 147.801" tool=coalquill ink=coal F=[0:0.018 0.5:0.45 1:0.142]
+path "M106.608 146.358 105.244 149.244" tool=coalquill ink=coal F=[0:0.018 0.5:0.509 1:0.142]
+path "M106.608 146.358 107.433 149.244" tool=coalquill ink=coal F=[0:0.018 0.5:0.509 1:0.142]
+path "M106.608 147.801 105.586 150.687" tool=coalquill ink=coal F=[0:0.018 0.5:0.562 1:0.142]
+path "M106.608 147.801 108.061 150.687" tool=coalquill ink=coal F=[0:0.018 0.5:0.562 1:0.142]
+path "M106.608 149.244 104.526 152.129" tool=coalquill ink=coal F=[0:0.018 0.5:0.612 1:0.142]
+path "M106.608 149.244 108.636 152.129" tool=coalquill ink=coal F=[0:0.018 0.5:0.612 1:0.142]
+path "M12.914 152.4 12.914 141.065" tool=coal26 ink=coal
+path "M12.914 141.179 12.171 144.806" tool=coalquill ink=coal F=[0:0.018 0.5:0.445 1:0.142]
+path "M12.914 141.179 14.092 144.806" tool=coalquill ink=coal F=[0:0.018 0.5:0.445 1:0.142]
+path "M12.914 142.992 12.114 146.619" tool=coalquill ink=coal F=[0:0.018 0.5:0.518 1:0.142]
+path "M12.914 142.992 14.009 146.619" tool=coalquill ink=coal F=[0:0.018 0.5:0.518 1:0.142]
+path "M12.914 144.806 11.804 148.433" tool=coalquill ink=coal F=[0:0.018 0.5:0.584 1:0.142]
+path "M12.914 144.806 14.118 148.433" tool=coalquill ink=coal F=[0:0.018 0.5:0.584 1:0.142]
+path "M12.914 146.619 10.958 150.246" tool=coalquill ink=coal F=[0:0.018 0.5:0.644 1:0.142]
+path "M12.914 146.619 14.29 150.246" tool=coalquill ink=coal F=[0:0.018 0.5:0.644 1:0.142]
+path "M12.914 148.433 10.235 152.06" tool=coalquill ink=coal F=[0:0.018 0.5:0.699 1:0.142]
+path "M12.914 148.433 15.003 152.06" tool=coalquill ink=coal F=[0:0.018 0.5:0.699 1:0.142]
+path "M98 154 Q106 152 114.2 152" tool=coalquill ink=coal F=[0:0.018 0.333:0.795 0.667:0.745 1:0.018]
+path "M5.5 152 Q11 152 16 153" tool=coalquill ink=coal F=[0:0.018 0.5:0.78 1:0.018]
+path "M47.668 168.304 Q49.986 168.371 53.322 168.269" tool=coalquill ink=coal F=[0:0.08 0.5:0.495 1:0.018]
+path "M88.429 173.693 Q89.078 173.322 90.012 173.723" tool=palequill ink=pale F=[0:0.08 0.5:0.524 1:0.018]
+path "M95.837 156.833 Q96.802 156.735 98.19 156.74" tool=coalquill ink=coal F=[0:0.08 0.5:0.308 1:0.018]
+path "M102.947 166.749 Q105.69 166.957 109.638 166.897" tool=palequill ink=pale F=[0:0.08 0.5:0.35 1:0.018]
+path "M33.886 157.95 Q35.376 158.007 37.519 157.964" tool=palequill ink=pale F=[0:0.08 0.5:0.48 1:0.018]
+path "M13.571 170.605 Q14.621 170.964 16.131 170.688" tool=palequill ink=pale F=[0:0.08 0.5:0.333 1:0.018]
+path "M81.287 171.545 Q84.298 171.223 88.631 171.735" tool=coalquill ink=coal F=[0:0.08 0.5:0.453 1:0.018]
+path "M69.185 167.038 Q71.064 167.389 73.769 167.206" tool=bloodquill ink=blood F=[0:0.08 0.5:0.379 1:0.018]
+path "M54.54 164.608 Q55.267 164.83 56.313 164.571" tool=bloodquill ink=blood F=[0:0.08 0.5:0.376 1:0.018]
+path "M12.217 156.687 Q14.811 156.99 18.544 156.848" tool=palequill ink=pale F=[0:0.08 0.5:0.398 1:0.018]
+path "M68.322 170.869 Q69.044 170.819 70.082 170.972" tool=bloodquill ink=blood F=[0:0.08 0.5:0.25 1:0.018]
+path "M59.745 167.082 Q62.1 166.856 65.49 167.242" tool=bloodquill ink=blood F=[0:0.08 0.5:0.285 1:0.018]
+path "M68.577 159.244 Q70.189 159.523 72.509 159.194" tool=palequill ink=pale F=[0:0.08 0.5:0.459 1:0.018]
+path "M38.308 172.743 Q40.767 172.599 44.307 172.887" tool=bloodquill ink=blood F=[0:0.08 0.5:0.344 1:0.018]
+path "M10.745 156.665 Q13.946 156.405 18.551 156.689" tool=palequill ink=pale F=[0:0.08 0.5:0.451 1:0.018]
+path "M110.499 164.886 Q112.16 165.01 114.55 165.015" tool=palequill ink=pale F=[0:0.08 0.5:0.342 1:0.018]
+path "M89.502 162.268 Q91.028 162.114 93.224 162.143" tool=palequill ink=pale F=[0:0.08 0.5:0.465 1:0.018]
+path "M32.128 168.55 Q33.439 168.906 35.326 168.375" tool=palequill ink=pale F=[0:0.08 0.5:0.522 1:0.018]
+path "M101.64 160.582 Q104.466 160.437 108.532 160.738" tool=coalquill ink=coal F=[0:0.08 0.5:0.558 1:0.018]
+path "M57.352 157.67 Q59.855 157.38 63.458 157.833" tool=bloodquill ink=blood F=[0:0.08 0.5:0.484 1:0.018]
+path "M100.39 162.221 Q102.219 162.407 104.851 162.176" tool=coalquill ink=coal F=[0:0.08 0.5:0.521 1:0.018]
+path "M27.959 168.743 Q31.169 168.335 35.787 168.938" tool=palequill ink=pale F=[0:0.08 0.5:0.428 1:0.018]
+path "M39.038 168.105 Q40.344 168.441 42.224 168.249" tool=palequill ink=pale F=[0:0.08 0.5:0.465 1:0.018]
+path "M82.297 163.491 Q84.025 163.457 86.512 163.589" tool=palequill ink=pale F=[0:0.08 0.5:0.245 1:0.018]
+path "M58.366 168.447 Q59.6 168.682 61.375 168.599" tool=bloodquill ink=blood F=[0:0.08 0.5:0.261 1:0.018]
+path "M63.067 161.827 Q65.259 161.819 68.414 161.773" tool=bloodquill ink=blood F=[0:0.08 0.5:0.487 1:0.018]
+path "M104.698 160.016 Q108.386 160.258 113.692 159.837" tool=coalquill ink=coal F=[0:0.08 0.5:0.369 1:0.018]
+path "M33.875 163.115 Q35.571 163.566 38.011 163.186" tool=coalquill ink=coal F=[0:0.08 0.5:0.264 1:0.018]
+path "M90.614 159.776 Q90.994 160.022 91.543 159.974" tool=palequill ink=pale F=[0:0.08 0.5:0.422 1:0.018]
+path "M27.365 161.621 Q28.506 161.471 30.147 161.52" tool=palequill ink=pale F=[0:0.08 0.5:0.493 1:0.018]
+path "M58.726 171.874 Q59.493 171.926 60.597 171.925" tool=bloodquill ink=blood F=[0:0.08 0.5:0.286 1:0.018]
+path "M10.646 166.612 Q12.577 166.279 15.355 166.639" tool=coalquill ink=coal F=[0:0.08 0.5:0.473 1:0.018]
+path "M57.672 163.527 Q59.165 163.305 61.313 163.447" tool=bloodquill ink=blood F=[0:0.08 0.5:0.248 1:0.018]
+path "M27.969 155.534 Q31.548 155.351 36.7 155.434" tool=palequill ink=pale F=[0:0.08 0.5:0.467 1:0.018]
+path "M51.178 170.905 Q52.976 170.935 55.563 170.773" tool=bloodquill ink=blood F=[0:0.08 0.5:0.537 1:0.018]
+path "M41.7 161.771 Q44.203 162.221 47.804 161.691" tool=bloodquill ink=blood F=[0:0.08 0.5:0.482 1:0.018]
+path "M60.302 165.766 Q62.285 165.303 65.138 165.779" tool=bloodquill ink=blood F=[0:0.08 0.5:0.449 1:0.018]
+path "M6.855 171.681 Q9.178 172.027 12.521 171.721" tool=palequill ink=pale F=[0:0.08 0.5:0.393 1:0.018]
+path "M72.757 166.145 Q73.274 166.087 74.017 165.992" tool=palequill ink=pale F=[0:0.08 0.5:0.365 1:0.018]
+path "M87.156 167.149 Q89.843 167.028 93.709 167.232" tool=coalquill ink=coal F=[0:0.08 0.5:0.549 1:0.018]
+path "M79.993 171.169 Q82.277 171.105 85.563 171.322" tool=coalquill ink=coal F=[0:0.08 0.5:0.529 1:0.018]
+path "M34.466 164.385 Q37.594 164.682 42.096 164.506" tool=palequill ink=pale F=[0:0.08 0.5:0.53 1:0.018]
+path "M92.577 157.096 Q93.271 156.82 94.27 157.228" tool=palequill ink=pale F=[0:0.08 0.5:0.514 1:0.018]
+path "M72.612 155.848 Q75.419 155.39 79.457 155.67" tool=palequill ink=pale F=[0:0.08 0.5:0.438 1:0.018]
+path "M75.003 166.938 Q78.254 167.05 82.931 166.844" tool=palequill ink=pale F=[0:0.08 0.5:0.51 1:0.018]
+path "M38.17 171.671 Q39.776 171.468 42.087 171.804" tool=palequill ink=pale F=[0:0.08 0.5:0.239 1:0.018]
+path "M14.42 160.756 Q16.749 160.627 20.101 160.67" tool=palequill ink=pale F=[0:0.08 0.5:0.432 1:0.018]
+path "M69.041 168.661 Q72.019 168.817 76.305 168.77" tool=bloodquill ink=blood F=[0:0.08 0.5:0.406 1:0.018]
+path "M28.2 172.059 Q28.493 172.501 28.914 172.007" tool=palequill ink=pale F=[0:0.08 0.5:0.538 1:0.018]
+path "M95.381 173.507 Q96.325 173.945 97.683 173.663" tool=coalquill ink=coal F=[0:0.08 0.5:0.497 1:0.018]
+path "M60.793 166.851 Q63.511 166.784 67.422 167.04" tool=bloodquill ink=blood F=[0:0.08 0.5:0.33 1:0.018]
+path "M43.664 161.591 Q46.427 161.239 50.403 161.537" tool=bloodquill ink=blood F=[0:0.08 0.5:0.478 1:0.018]
+path "M52.376 155.997 Q56.022 155.942 61.27 155.854" tool=bloodquill ink=blood F=[0:0.08 0.5:0.539 1:0.018]
+path "M104.43 160.138 Q107.799 159.763 112.647 160.296" tool=palequill ink=pale F=[0:0.08 0.5:0.396 1:0.018]
+path "M80.516 172.392 Q84.056 172.197 89.15 172.277" tool=palequill ink=pale F=[0:0.08 0.5:0.464 1:0.018]
+path "M58.578 166.174 Q61.208 166.446 64.992 166.367" tool=bloodquill ink=blood F=[0:0.08 0.5:0.311 1:0.018]
+path "M76.026 167.488 Q76.901 167.183 78.161 167.441" tool=palequill ink=pale F=[0:0.08 0.5:0.544 1:0.018]
+path "M19.388 160.235 Q23.041 160.673 28.298 160.327" tool=palequill ink=pale F=[0:0.08 0.5:0.323 1:0.018]
+path "M26.066 163.078 Q29.581 163.468 34.637 163.004" tool=palequill ink=pale F=[0:0.08 0.5:0.547 1:0.018]
+path "M81.793 161.352 Q84.728 161.329 88.952 161.348" tool=coalquill ink=coal F=[0:0.08 0.5:0.436 1:0.018]
+path "M96.488 167.12 Q99.385 167.504 103.554 167.299" tool=palequill ink=pale F=[0:0.08 0.5:0.482 1:0.018]
+path "M8.387 162.797 Q9.033 162.521 9.963 162.97" tool=palequill ink=pale F=[0:0.08 0.5:0.263 1:0.018]
+path "M54.111 171.42 Q54.367 170.986 54.736 171.511" tool=bloodquill ink=blood F=[0:0.08 0.5:0.515 1:0.018]
+path "M73.856 172.793 Q77.495 172.63 82.731 172.609" tool=bloodquill ink=blood F=[0:0.08 0.5:0.305 1:0.018]
+path "M28.856 164.83 Q30.508 164.62 32.884 164.873" tool=palequill ink=pale F=[0:0.08 0.5:0.361 1:0.018]
+path "M11.37 165.129 Q12.981 165.055 15.299 164.988" tool=coalquill ink=coal F=[0:0.08 0.5:0.465 1:0.018]
+path "M20.096 163.676 Q20.686 163.837 21.536 163.548" tool=palequill ink=pale F=[0:0.08 0.5:0.253 1:0.018]
+path "M71.258 155.712 Q73.019 156.091 75.552 155.585" tool=coalquill ink=coal F=[0:0.08 0.5:0.276 1:0.018]
+path "M101.564 168.597 Q103.325 168.832 105.861 168.762" tool=palequill ink=pale F=[0:0.08 0.5:0.453 1:0.018]
+path "M107.579 166.671 Q108.657 166.877 110.208 166.588" tool=palequill ink=pale F=[0:0.08 0.5:0.361 1:0.018]
+path "M93.962 170.057 Q97.196 170.463 101.849 170.064" tool=palequill ink=pale F=[0:0.08 0.5:0.417 1:0.018]
+path "M57.749 171.395 Q60.066 171.475 63.401 171.422" tool=bloodquill ink=blood F=[0:0.08 0.5:0.226 1:0.018]
+path "M61.144 157.638 Q63.477 157.673 66.836 157.702" tool=bloodquill ink=blood F=[0:0.08 0.5:0.531 1:0.018]
+path "M95.493 164.186 Q96.946 164.242 99.037 164.064" tool=palequill ink=pale F=[0:0.08 0.5:0.539 1:0.018]
+path "M43.055 169.17 Q44.18 169.423 45.799 168.978" tool=palequill ink=pale F=[0:0.08 0.5:0.311 1:0.018]
+path "M55.362 163.372 Q56.97 163.639 59.284 163.247" tool=bloodquill ink=blood F=[0:0.08 0.5:0.304 1:0.018]
+path "M35.288 170.343 Q38.418 169.906 42.923 170.333" tool=palequill ink=pale F=[0:0.08 0.5:0.307 1:0.018]
+path "M89.871 164.862 Q90.666 165.13 91.81 164.989" tool=palequill ink=pale F=[0:0.08 0.5:0.436 1:0.018]
+path "M67.434 165.583 Q67.821 165.355 68.378 165.612" tool=bloodquill ink=blood F=[0:0.08 0.5:0.204 1:0.018]
+path "M86.571 156.735 Q88.465 156.917 91.19 156.748" tool=palequill ink=pale F=[0:0.08 0.5:0.286 1:0.018]
+path "M64.29 162.08 Q67.099 162.213 71.142 161.916" tool=palequill ink=pale F=[0:0.08 0.5:0.539 1:0.018]
+path "M99.976 165.659 Q102.855 166.12 106.999 165.49" tool=palequill ink=pale F=[0:0.08 0.5:0.523 1:0.018]
+path "M54.676 162.878 Q55.214 163.225 55.988 162.858" tool=bloodquill ink=blood F=[0:0.08 0.5:0.465 1:0.018]
+path "M24.351 155.179 Q27.616 154.775 32.315 155.371" tool=palequill ink=pale F=[0:0.08 0.5:0.271 1:0.018]
+path "M47.501 173.471 Q49.159 173.779 51.545 173.468" tool=bloodquill ink=blood F=[0:0.08 0.5:0.408 1:0.018]
+path "M100.235 167.428 Q102.079 167.813 104.731 167.496" tool=palequill ink=pale F=[0:0.08 0.5:0.301 1:0.018]
+path "M79.802 159.176 Q80.267 158.886 80.937 159.153" tool=palequill ink=pale F=[0:0.08 0.5:0.416 1:0.018]
+path "M43.545 172.165 Q45.945 171.961 49.398 172.222" tool=palequill ink=pale F=[0:0.08 0.5:0.334 1:0.018]
+path "M42.634 173.262 Q44.074 173.006 46.146 173.09" tool=coalquill ink=coal F=[0:0.08 0.5:0.51 1:0.018]
+path "M16.453 165.527 Q17.638 165.698 19.343 165.635" tool=palequill ink=pale F=[0:0.08 0.5:0.334 1:0.018]
+path "M53.946 155.842 Q54.556 155.903 55.434 155.887" tool=bloodquill ink=blood F=[0:0.08 0.5:0.293 1:0.018]
+path "M7.806 161.314 Q8.144 161.014 8.63 161.205" tool=palequill ink=pale F=[0:0.08 0.5:0.403 1:0.018]
+path "M12.152 159.862 Q14.679 159.954 18.317 160.048" tool=palequill ink=pale F=[0:0.08 0.5:0.543 1:0.018]
+path "M53.612 161.405 Q57.273 161.655 62.542 161.207" tool=bloodquill ink=blood F=[0:0.08 0.5:0.262 1:0.018]
+path "M80.539 173.724 Q83.77 173.884 88.419 173.844" tool=coalquill ink=coal F=[0:0.08 0.5:0.441 1:0.018]
+path "M17.879 166.701 Q19.975 166.827 22.991 166.638" tool=palequill ink=pale F=[0:0.08 0.5:0.421 1:0.018]
+path "M65.222 168.606 Q67.881 169.05 71.707 168.64" tool=palequill ink=pale F=[0:0.08 0.5:0.549 1:0.018]
+path "M28.017 155.795 Q28.735 155.391 29.768 155.82" tool=palequill ink=pale F=[0:0.08 0.5:0.386 1:0.018]
+path "M103.765 157.943 Q106.678 158.224 110.87 157.906" tool=coalquill ink=coal F=[0:0.08 0.5:0.35 1:0.018]
+path "M90.739 172.711 Q91.643 172.513 92.944 172.536" tool=palequill ink=pale F=[0:0.08 0.5:0.317 1:0.018]
+path "M13.148 155.484 Q14.169 155.729 15.638 155.655" tool=palequill ink=pale F=[0:0.08 0.5:0.238 1:0.018]
+path "M32.142 170.222 Q34.391 170.265 37.628 170.204" tool=palequill ink=pale F=[0:0.08 0.5:0.382 1:0.018]
+path "M34.069 160.36 Q37.439 160.014 42.287 160.44" tool=palequill ink=pale F=[0:0.08 0.5:0.469 1:0.018]
+path "M41.937 158.418 Q42.928 158.803 44.354 158.609" tool=coalquill ink=coal F=[0:0.08 0.5:0.261 1:0.018]
+path "M62.153 156.758 Q63.378 156.469 65.14 156.797" tool=bloodquill ink=blood F=[0:0.08 0.5:0.352 1:0.018]
+path "M80.167 165.071 Q82.07 164.858 84.809 165.199" tool=coalquill ink=coal F=[0:0.08 0.5:0.463 1:0.018]
+path "M21.026 164.909 Q23.788 164.607 27.764 165.048" tool=palequill ink=pale F=[0:0.08 0.5:0.55 1:0.018]
+path "M51.869 172.546 Q54.737 172.623 58.864 172.424" tool=bloodquill ink=blood F=[0:0.08 0.5:0.525 1:0.018]
+path "M104.948 156.534 Q108.479 157.004 113.56 156.543" tool=palequill ink=pale F=[0:0.08 0.5:0.482 1:0.018]
+path "M63.067 159.02 Q65.648 158.83 69.363 158.944" tool=bloodquill ink=blood F=[0:0.08 0.5:0.404 1:0.018]
+path "M72.292 156.852 Q75.51 156.928 80.141 156.979" tool=palequill ink=pale F=[0:0.08 0.5:0.288 1:0.018]
+path "M74.57 160.759 Q76.593 160.943 79.505 160.655" tool=bloodquill ink=blood F=[0:0.08 0.5:0.36 1:0.018]
+path "M62.28 172.475 Q65.263 172.092 69.555 172.614" tool=bloodquill ink=blood F=[0:0.08 0.5:0.359 1:0.018]
+path "M72.94 173.479 Q76.524 173.248 81.682 173.383" tool=palequill ink=pale F=[0:0.08 0.5:0.241 1:0.018]
+path "M99.242 169.885 Q102.3 169.708 106.7 169.871" tool=palequill ink=pale F=[0:0.08 0.5:0.309 1:0.018]
+path "M49.097 171.668 Q50.885 171.514 53.457 171.611" tool=palequill ink=pale F=[0:0.08 0.5:0.226 1:0.018]
+path "M33.204 167.989 Q34.217 168.252 35.673 168.075" tool=palequill ink=pale F=[0:0.08 0.5:0.54 1:0.018]
+path "M95.615 161.637 Q97.617 161.347 100.497 161.613" tool=palequill ink=pale F=[0:0.08 0.5:0.424 1:0.018]
+path "M9.872 168.688 Q10.996 169.071 12.614 168.498" tool=palequill ink=pale F=[0:0.08 0.5:0.349 1:0.018]
+path "M52.084 157.974 Q54.911 158.39 58.981 158.009" tool=bloodquill ink=blood F=[0:0.08 0.5:0.4 1:0.018]
+path "M58.716 168.109 Q62.073 168.102 66.903 167.923" tool=bloodquill ink=blood F=[0:0.08 0.5:0.331 1:0.018]
+path "M32.821 161.575 Q33.226 161.315 33.81 161.391" tool=palequill ink=pale F=[0:0.08 0.5:0.475 1:0.018]
+path "M84.242 171.519 Q84.82 171.302 85.651 171.365" tool=palequill ink=pale F=[0:0.08 0.5:0.506 1:0.018]
+path "M62.573 171.831 Q63.43 171.465 64.664 171.68" tool=bloodquill ink=blood F=[0:0.08 0.5:0.529 1:0.018]
+path "M89.063 162.284 Q89.679 162.677 90.565 162.116" tool=palequill ink=pale F=[0:0.08 0.5:0.215 1:0.018]
+path "M112.609 171.066 Q113.405 171.121 114.55 171.212" tool=palequill ink=pale F=[0:0.08 0.5:0.472 1:0.018]
+path "M55.323 160.376 Q58.248 160.641 62.456 160.518" tool=bloodquill ink=blood F=[0:0.08 0.5:0.542 1:0.018]
+path "M45.733 170.007 Q47.514 169.959 50.078 169.913" tool=palequill ink=pale F=[0:0.08 0.5:0.324 1:0.018]
+path "M85.175 167.032 Q88.815 166.604 94.053 166.978" tool=palequill ink=pale F=[0:0.08 0.5:0.281 1:0.018]
+path "M17.482 166.404 Q19.554 166.06 22.536 166.321" tool=palequill ink=pale F=[0:0.08 0.5:0.554 1:0.018]
+path "M58.19 166.198 Q59.644 165.858 61.737 166.21" tool=bloodquill ink=blood F=[0:0.08 0.5:0.472 1:0.018]
+path "M69.146 169.81 Q70.212 170 71.745 169.95" tool=bloodquill ink=blood F=[0:0.08 0.5:0.311 1:0.018]
+path "M28.6 163.467 Q30.308 163.07 32.766 163.476" tool=palequill ink=pale F=[0:0.08 0.5:0.349 1:0.018]
+path "M49.18 157.799 Q49.901 157.394 50.938 157.754" tool=palequill ink=pale F=[0:0.08 0.5:0.467 1:0.018]
+path "M66.962 156.928 Q70.11 156.866 74.641 156.93" tool=palequill ink=pale F=[0:0.08 0.5:0.446 1:0.018]
+path "M18.455 173.24 Q21.721 173.292 26.421 173.089" tool=palequill ink=pale F=[0:0.08 0.5:0.312 1:0.018]
+path "M26.912 164.31 Q29.83 164.127 34.029 164.313" tool=palequill ink=pale F=[0:0.08 0.5:0.29 1:0.018]
+path "M61.486 162.532 Q62.058 162.347 62.882 162.387" tool=bloodquill ink=blood F=[0:0.08 0.5:0.257 1:0.018]
+path "M83.212 158.207 Q84.26 157.829 85.767 158.038" tool=coalquill ink=coal F=[0:0.08 0.5:0.462 1:0.018]
+path "M17.51 160.535 Q20.937 160.157 25.87 160.517" tool=coalquill ink=coal F=[0:0.08 0.5:0.525 1:0.018]
+path "M55.77 165.599 Q57.877 165.504 60.909 165.403" tool=bloodquill ink=blood F=[0:0.08 0.5:0.434 1:0.018]
+path "M105.225 172.846 Q107.732 173.314 111.339 172.88" tool=palequill ink=pale F=[0:0.08 0.5:0.367 1:0.018]
+path "M18.058 166.448 Q20.348 166.267 23.643 166.249" tool=palequill ink=pale F=[0:0.08 0.5:0.542 1:0.018]
+path "M94.521 163.31 Q95.821 163.16 97.692 163.35" tool=palequill ink=pale F=[0:0.08 0.5:0.408 1:0.018]
+path "M110.622 156.189 Q112.066 155.913 114.146 156.13" tool=palequill ink=pale F=[0:0.08 0.5:0.487 1:0.018]
+path "M47.551 160.244 Q49.137 160.199 51.418 160.237" tool=palequill ink=pale F=[0:0.08 0.5:0.514 1:0.018]
+path "M68.85 164.751 Q70.261 164.947 72.292 164.793" tool=palequill ink=pale F=[0:0.08 0.5:0.236 1:0.018]
+path "M16.01 160.594 Q18.829 160.257 22.885 160.639" tool=palequill ink=pale F=[0:0.08 0.5:0.439 1:0.018]
+path "M7.239 173.941 Q9.103 173.51 11.786 173.875" tool=coalquill ink=coal F=[0:0.08 0.5:0.244 1:0.018]
+path "M111.862 173.915 Q112.964 173.944 114.55 173.925" tool=palequill ink=pale F=[0:0.08 0.5:0.557 1:0.018]
+path "M55.338 170.359 Q57.123 170.678 59.693 170.445" tool=bloodquill ink=blood F=[0:0.08 0.5:0.519 1:0.018]
+path "M59.488 172.741 Q60.309 172.447 61.489 172.571" tool=bloodquill ink=blood F=[0:0.08 0.5:0.364 1:0.018]
+path "M27.873 163.727 Q31.179 164.16 35.936 163.816" tool=coalquill ink=coal F=[0:0.08 0.5:0.534 1:0.018]
+path "M109.714 173.24 Q111.445 173.688 113.936 173.361" tool=coalquill ink=coal F=[0:0.08 0.5:0.466 1:0.018]
+path "M98.96 161.855 Q101.667 161.699 105.561 162.048" tool=palequill ink=pale F=[0:0.08 0.5:0.343 1:0.018]
+path "M105.872 159.221 Q108.292 158.858 111.773 159.053" tool=palequill ink=pale F=[0:0.08 0.5:0.21 1:0.018]
+path "M36.722 161.721 Q38.925 161.873 42.095 161.697" tool=palequill ink=pale F=[0:0.08 0.5:0.415 1:0.018]
+path "M59.5 140 59.558 140.008 59.612 140.033 59.659 140.072 59.696 140.125 59.721 140.19 59.73 140.263 59.722 140.341 59.696 140.422 59.651 140.501 59.587 140.575 59.506 140.64 59.407 140.692 59.294 140.728 59.17 140.745 59.037 140.74 58.899 140.711 58.761 140.658 58.627 140.579 58.501 140.475 58.389 140.346 58.293 140.194 58.22 140.023 58.172 139.834 58.153 139.632 58.165 139.422 58.21 139.209 58.291 138.997 58.406 138.793 58.555 138.602 58.737 138.43 58.949 138.282 59.188 138.164 59.449 138.08 59.728 138.035 60.019 138.03 60.315 138.07 60.61 138.155 60.897 138.286 61.168 138.461 61.417 138.68 61.637 138.938 61.821 139.233 61.963 139.559 62.059 139.91 62.104 140.279 62.094 140.659 62.029 141.042 61.906 141.419 61.726 141.781 61.492 142.121 61.205 142.429 60.87 142.698 60.494 142.92 60.081 143.088 59.641 143.197 59.181 143.243 58.711 143.222 58.242 143.132 57.782 142.973 57.343 142.745 56.934 142.453 56.565 142.099 56.246 141.689 55.985 141.231 55.789 140.732 55.665 140.203 55.617 139.653 55.648 139.093 55.761 138.536 55.955 137.993 56.229 137.476 56.579 136.997 56.999 136.566 57.483 136.196 58.022 135.894 58.606 135.669 59.224 135.528 59.865 135.476 60.514 135.516 61.159 135.65 61.786 135.878 62.382 136.197 62.932 136.602 63.426 137.087 63.849 137.644 64.194 138.263 64.449 138.933 64.608 139.64 64.666 140.371 64.618 141.11 64.464 141.844 64.204 142.556 63.842 143.23 63.382 143.853 62.833 144.41 62.204 144.889 61.505 145.276 60.751 145.564 59.956 145.743 59.135 145.808 58.305 145.755 57.482 145.582 56.685 145.292 55.93 144.887 55.234 144.375 54.612 143.762 54.078 143.061 53.645 142.284 53.324 141.446 53.124 140.562 53.05 139.651 53.107 138.73 53.296 137.819 53.616 136.936 54.061 136.101 54.626 135.33 55.3 134.641 56.072 134.05 56.927 133.571 57.849 133.215 58.82 132.992 59.821 132.908 60.832 132.967 61.833 133.172 62.802 133.519 63.72 134.004 64.566 134.619 65.322 135.354 65.971 136.195 66.498 137.127 66.891 138.132 67.139 139.191 67.234 140.282 67.174 141.384 66.956 142.475 66.583 143.531 66.06 144.531 65.395 145.453 64.601 146.278 63.691 146.986 62.683 147.563 61.595 147.993 60.45 148.267 59.268 148.376 58.075 148.317 56.895 148.087 55.751 147.689 54.668 147.129 53.669 146.417 52.774 145.564 52.005 144.586 51.378 143.503 50.908 142.333 50.606 141.101 50.482 139.83 50.539 138.546 50.78 137.275 51.2 136.043 51.795 134.876 52.555 133.799 53.465 132.834 54.509 132.003 55.667 131.323 56.918 130.812 58.237 130.482 59.597 130.341 60.972 130.394 62.334 130.643 63.654 131.086 64.905 131.715 66.062 132.519 67.099 133.485 67.993 134.595 68.726 135.827 69.279 137.159 69.641 138.563 69.8 140.013 69.752 141.479 69.495 142.931 69.033 144.34 68.372 145.677 67.523 146.914 66.502 148.023 65.328 148.982 64.022 149.77 62.611 150.367 61.121 150.761 59.582 150.94 58.026 150.899 56.482 150.637 54.983 150.156 53.561 149.464 52.244 148.572 51.06 147.498 50.035 146.26 49.192 144.882 48.549 143.391 48.122 141.817 47.921 140.189 47.953 138.541 48.22 136.906 48.718 135.318 49.439 133.809 50.372 132.41 51.499 131.151 52.799 130.06 54.248 129.159 55.818 128.47 57.477 128.007 59.193 127.783 60.932 127.805 62.658 128.074 64.337 128.588 65.933 129.337 67.414 130.31 68.749 131.488 69.908 132.85 70.868 134.369 71.605 136.016 72.105 137.759 72.353 139.564 72.343 141.393 72.073 143.211 71.546 144.981 70.77 146.665 69.759 148.229 68.53 149.641 67.109 150.869 65.52 151.889 63.796 152.676 61.969 153.214 60.077 153.488 58.156 153.492 56.246 153.223 54.386 152.683 52.613 151.882 50.965 150.833 49.476 149.557 48.177 148.076 47.096 146.419 46.258 144.618 45.68 142.708 45.378 140.728 45.359 138.717 45.626 136.715 46.177 134.764 47.001 132.902 48.086 131.169 49.41 129.601 50.949 128.23 52.673 127.087 54.55 126.196 56.542 125.578 58.609 125.246 60.711 125.21 62.805 125.474 64.848 126.033 66.799 126.88 68.617 127.999 70.266 129.369" tool=blood380 ink=blood
+path "M44.17 140 A15.33 15.33 0 1 1 74.83 140 A15.33 15.33 0 1 1 44.17 140" tool=blood360 ink=blood
+path "M65.495 145.41 65.538 145.41" tool=blood24 ink=blood speed=14
+path "M54.353 153.293 54.396 153.293" tool=blood24 ink=blood speed=14
+path "M68.625 152.308 68.668 152.308" tool=blood80 ink=blood speed=14
+path "M52.752 153.335 52.795 153.335" tool=blood24 ink=blood speed=14
+path "M60.452 151.873 60.495 151.873" tool=blood130 ink=blood speed=14
+path "M56.333 153.017 56.376 153.017" tool=blood130 ink=blood speed=14
+path "M47.858 149.635 47.901 149.635" tool=blood35 ink=blood speed=14
+path "M57.926 154.141 57.969 154.141" tool=blood130 ink=blood speed=14
+path "M55.185 146.767 55.228 146.767" tool=blood80 ink=blood speed=14
+path "M63.876 149.863 63.919 149.863" tool=blood80 ink=blood speed=14
+path "M64.644 146.138 64.687 146.138" tool=blood35 ink=blood speed=14
+path "M52.472 150.025 52.515 150.025" tool=blood24 ink=blood speed=14
+path "M69.661 146.161 69.704 146.161" tool=blood24 ink=blood speed=14
+path "M56.94 150.639 56.983 150.639" tool=blood35 ink=blood speed=14
+path "M64.192 152.729 64.235 152.729" tool=blood35 ink=blood speed=14
+path "M63.633 150.375 63.676 150.375" tool=blood35 ink=blood speed=14
+path "M70.705 147.41 70.748 147.41" tool=blood80 ink=blood speed=14
+path "M30.342 135.022 Q28.025 143.583 20.043 151.345" tool=coalquill ink=coal F=[0:1.956 0.5:3.004 1:2.512]
+path "M31.124 137.354 Q29.743 147.158 31.307 151.822" tool=coalquill ink=coal F=[0:1.956 0.5:2.184 1:1.731]
+path "M22.118 146.083 L37.06 150.411 Q40.021 153.05 40.65 156.471" tool=coalquill ink=coal F=[0:2.326 0.333:1.911 0.667:1.548 1:0.993]
+path "M20.261 151.376 L39.714 155.228" tool=coalquill ink=coal F=[0:1.502 0.5:1.731 1:1.502]
+path "M31.416 127.398 L29.099 135.958" tool=coalquill ink=coal F=[0:1.731 0.5:1.502 1:1.502]
+path "M30.327 127.244 Q33.441 128.794 36.555 130.344 L35.159 132.369" tool=coalquill ink=coal F=[0:1.799 0.333:1.911 0.667:1.686 1:1.31]
+path "M35.773 128.012 L39.684 131.007 L35.374 130.844" tool=coalquill ink=coal F=[0:1.383 0.5:0.265 1:0.664]
+path "M34.223 131.126 Q36.64 133.688 35.288 134.609" tool=coalquill ink=coal F=[0:1.383 0.5:1.285 1:0.925]
+path "M27.995 128.027 L28.317 133.626 L31.891 131.908" tool=coalquill ink=coal F=[0:1.383 0.5:1.455 1:0.993]
+path "M20.37 126.952 Q29.698 123.823 44.334 130.329" tool=coalquill ink=coal F=[0:0.237 0.333:1.021 0.667:0.955 1:0.15]
+path "M27.366 124.605 Q32.644 118.684 37.169 125.987" tool=coalquill ink=coal F=[0:1.184 0.5:1.663 1:1.104]
+path "M26.124 125.541 Q31.094 121.798 38.105 127.23" tool=coalquill ink=coal F=[0:0.964 0.5:1.455 1:0.794]
+path "M29.698 123.823 Q22.366 112.792 21.138 121.506" tool=coal22 ink=coal
+path "M28.763 122.58 L19.573 116.842" tool=coalquill ink=coal F=[0:0.112 0.5:0.702 1:0.112]
+path "M28.163 134.715 Q22.871 132.859 18.207 134.423 Q15.875 135.205 13.067 131.477" tool=bloodquill ink=blood F=[0:0.993 0.333:1.21 0.667:1.05 1:0.018]
+path "M28.163 134.715 Q19.296 134.577 13.082 139.255" tool=bloodquill ink=blood F=[0:1.077 0.5:0.903 1:0.037]
+path "M26.767 136.74 Q33.302 137.661 35.788 135.79" tool=bloodquill ink=blood F=[0:1.05 0.5:1.131 1:0.018]
+path "M27.703 137.983 Q31.46 150.732 46.235 148.371 L48.567 147.589" tool=coalquill ink=coal F=[0:1.686 0.25:1.663 0.5:1.431 0.75:1.158 1:1.027]
+path "M30.97 138.444 Q34.253 146.682 45.131 140.439" tool=coalquill ink=coal F=[0:1.383 0.5:1.26 1:0.84]
+path "M46.235 148.371 Q49.502 148.831 50.116 144.474" tool=coalquill ink=coal F=[0:1.05 0.5:0.872 1:0.086]
+path "M43.888 141.375 Q45.131 140.439 45.591 137.171" tool=coalquill ink=coal F=[0:1.05 0.5:0.872 1:0.132]
+refill coal32 coal dwell=.5
+path "M43.888 141.375 Q45.131 140.439 46.22 140.593" tool=coal32 ink=coal
+path "M43.888 141.375 Q45.131 140.439 46.696 139.815" tool=coal32 ink=coal
+path "M43.888 141.375 Q45.131 140.439 47.172 139.038" tool=coal32 ink=coal
+path "M47.324 148.524 Q49.426 149.376 50.918 149.031" tool=coal41 ink=coal
+path "M47.324 148.524 Q49.481 148.984 51.517 148.249" tool=coal41 ink=coal
+path "M47.324 148.524 Q49.536 148.592 52.116 147.467" tool=coal41 ink=coal
+path "M47.324 148.524 Q49.591 148.2 52.715 146.685" tool=coal41 ink=coal
+path "M87.9 140.987 Q88.724 146.096 93.966 152.589" tool=coalquill ink=coal F=[0:1.556 0.5:2.004 1:2.264]
+path "M87.703 146.261 Q85.989 148.634 84.77 154.073" tool=coalquill ink=coal F=[0:1.379 0.5:1.792 1:1.215]
+path "M90.736 152.062 L78.474 154.04 Q77.617 155.227 77.947 157.271" tool=coalquill ink=coal F=[0:1.982 0.333:1.379 0.667:1.556 1:0.842]
+path "M86.219 137.065 L88.23 143.031" tool=coalquill ink=coal F=[0:1.446 1:1.402]
+path "M89.449 137.592 Q85.889 135.021 82.296 138.746 L82.626 140.79" tool=coalquill ink=coal F=[0:1.578 0.333:2.198 0.667:1.469 1:1.091]
+path "M82.296 138.746 L79.805 140.197 L82.626 140.79" tool=coalquill ink=coal F=[0:1.091 0.5:0.018 1:0.78]
+path "M85.691 140.295 L82.995 141.779" tool=coalquill ink=coal F=[0:1.535 1:1.273]
+path "M87.075 135.878 Q93.403 129.615 97.458 135.251 Q98.81 137.13 101.545 134.591" tool=coalquill ink=coal F=[0:0.958 0.25:1.707 0.5:1.491 0.75:1.032 1:0.134]
+path "M90.998 134.197 Q95.579 136.603 94.031 139.998" tool=coalquill ink=coal F=[0:0.678 0.5:0.958 1:0.018]
+path "M90.306 136.405 L88.459 131.461" tool=bloodquill ink=blood F=[0:0.641 0.5:1.356 1:0.058]
+path "M87.373 144.217 L81.572 147.25 L74.617 143.131" tool=coalquill ink=coal F=[0:1.239 0.333:1.167 0.667:1.039 1:0.842]
+path "M88.724 146.096 L82.067 150.316 L74.584 149.426" tool=coalquill ink=coal F=[0:1.142 0.333:1.117 0.667:0.872 1:0.811]
+path "M75.803 143.988 Q73.595 143.296 73.536 141.628" tool=coal42 ink=coal
+path "M76.793 150.118 Q74.749 150.448 72.762 149.825" tool=coal41 ink=coal
+path "M75.803 143.988 Q73.595 143.296 74.101 140.908" tool=coal42 ink=coal
+path "M76.793 150.118 Q74.749 150.448 72.715 149.277" tool=coal41 ink=coal
+path "M75.803 143.988 Q73.595 143.296 74.666 140.187" tool=coal42 ink=coal
+path "M76.793 150.118 Q74.749 150.448 72.669 148.729" tool=coal41 ink=coal
+refill coal95 coal dwell=.5
+path "M11.83 152.43 Q40.39 158.38 108.22 153.62 Q98.7 161.95 95.13 164.33 Q67.76 167.9 24.92 164.33 Z" tool=coal95 ink=coal
+refill coal56 coal dwell=.5
+path "M14.21 153.62 Q33.25 159.57 104.65 154.81" tool=coal56 ink=coal
+refill coal88 coal dwell=.5
+path "M17.78 157.19 Q32.06 161.95 103.46 157.19" tool=coal88 ink=coal
+refill coal214 coal dwell=.5
+path "M20.16 159.57 Q32.06 164.33 101.08 159.57" tool=coal214 ink=coal
+refill coal262 coal dwell=.5
+path "M22.54 161.95 Q32.06 166.71 97.51 161.95" tool=coal262 ink=coal
+path "M24.92 163.14 Q52.29 167.9 96.32 163.14" tool=coal262 ink=coal
+path "M15.4 153.62 Q53.48 159.57 107.03 154.81" tool=coalquill ink=coal F=[0:0.125 0.5:0.628 1:0.018]
+path "M18.97 164.33 Q52.29 169.09 111.79 164.33" tool=coalquill ink=coal F=[0:0.018 0.333:0.773 0.667:0.913 1:0.018]
+dip foam pale depth=5
+path "M62.814 165 Q76.99 165.54 91.165 165" tool=foam ink=pale F=[0:.017 .43:.26 1:.01] speed=90
+path "M25.127 165.61 Q35.287 166.15 45.446 165.61" tool=foam ink=pale F=[0:.017 .43:.26 1:.01] speed=90
+path "M43.962 166.22 Q56.162 166.76 68.362 166.22" tool=foam ink=pale F=[0:.017 .43:.26 1:.01] speed=90
+path "M19.226 166.83 Q31.922 167.37 44.619 166.83" tool=foam ink=pale F=[0:.017 .43:.26 1:.01] speed=90
+path "M17.652 167.44 Q31.521 167.98 45.389 167.44" tool=foam ink=pale F=[0:.017 .43:.26 1:.01] speed=90
+path "M68.549 168.05 Q81.52 168.59 94.49 168.05" tool=foam ink=pale F=[0:.017 .43:.26 1:.01] speed=90
+path "M62.118 168.66 Q71.807 169.2 81.497 168.66" tool=foam ink=pale F=[0:.017 .43:.26 1:.01] speed=90
+path "M80.317 169.27 Q95.865 169.81 111.413 169.27" tool=foam ink=pale F=[0:.017 .43:.26 1:.01] speed=90
+path "M39.031 169.88 Q51.425 170.42 63.818 169.88" tool=foam ink=pale F=[0:.017 .43:.26 1:.01] speed=90
+path "M20.468 170.49 Q29.53 171.03 38.592 170.49" tool=foam ink=pale F=[0:.017 .43:.26 1:.01] speed=90
+path "M83.919 171.1 Q97.925 171.64 111.931 171.1" tool=foam ink=pale F=[0:.017 .43:.26 1:.01] speed=90
+path "M8.632 171.71 Q19.817 172.25 31.001 171.71" tool=foam ink=pale F=[0:.017 .43:.26 1:.01] speed=90
+path "M90 123 C64 126 60 108 88 109 C114 109 116 125 94 123 L90 129 Z" tool=coal48 ink=coal
+refill letter49 coal
+path "M72.41 114.35 73.704 114.435" tool=letter49 ink=coal speed=70 tilt=4
+path "M72.993 114.34 72.829 118.271" tool=letter49 ink=coal speed=70 tilt=4
+path "M72.185 118.271 73.503 118.277" tool=letter49 ink=coal speed=70 tilt=4
+path "M75.712 114.358 78.305 114.399" tool=letter49 ink=coal speed=70 tilt=4
+path "M76.99 114.341 76.868 118.172" tool=letter49 ink=coal speed=70 tilt=4
+path "M80.012 114.373 79.329 115.614" tool=letter49 ink=coal speed=70 tilt=4
+path "M84.284 114.99 83.712 114.324 82.432 114.431 81.775 115.043 81.766 115.623 83.588 116.989 84.207 116.995 84.182 117.597 83.553 118.265 82.232 118.199 81.646 117.617" tool=letter49 ink=coal speed=70 tilt=4
+path "M87.849 114.332 87.628 118.251 89.024 116.275 90.249 118.223 90.378 114.434" tool=letter49 ink=coal speed=70 tilt=4
+path "M91.633 118.274 93.102 114.356 94.239 118.185" tool=letter49 ink=coal speed=70 tilt=4
+path "M92.329 116.912 93.603 116.967" tool=letter49 ink=coal speed=70 tilt=4
+path "M95.684 118.254 95.82 114.377 97.728 114.426 98.359 114.964 98.336 115.68 97.622 116.307 95.707 116.301" tool=letter49 ink=coal speed=70 tilt=4
+path "M96.362 116.276 98.233 118.253" tool=letter49 ink=coal speed=70 tilt=4
+path "M99.669 118.239 99.801 114.376 101.035 116.329 102.421 114.346 102.204 118.249" tool=letter49 ink=coal speed=70 tilt=4
+refill coal61 coal dwell=.5
+path "M103.942 118.163 103.985 118.163" tool=coal61 ink=coal speed=14
+path "M5 107 115 107 115 175 5 175 5 107" tool=coal65 ink=coal

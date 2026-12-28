@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.csv -text
+*.png binary
+*.jpg binary
+*.webp binary
+*.pdf binary
+*.ttf binary
+examples/begets/*/*.nib -text
+examples/catchlight/*/*.nib -text
+site/fonts/*/OFL.txt -text

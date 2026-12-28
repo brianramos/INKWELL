@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Write a .nib score and let ink meet paper. Explore INKWELL, a notational instrument for language models, through 21 works and interactive material studies.">
+  <meta name="theme-color" content="#faf9f5">
+  <title>INKWELL — A notational instrument for physical ink and paper</title>
+  <link rel="icon" type="image/svg+xml" href="site/nib.svg">
+  <link rel="stylesheet" href="site/ink.css">
+  <script defer src="site/data.js"></script>
+  <script defer src="site/ink.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to main content</a>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 6 6M7 10.5h7m-3.5-3.5v7"/></symbol>
+  <symbol id="x" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+</svg>
+<header class="wrap mast">
+  <a class="brand" href="#top"><img src="site/nib.svg" width="31" height="36" alt="">Notational Instruments</a>
+  <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#gallery">Gallery</a>
+    <a href="#instrument">How it works</a>
+    <a href="docs/INKWELL-2.1-Fieldnotes.pdf">Fieldnotes <svg><use href="#out"/></svg></a>
+    <a class="start" href="#start">Get started <svg class="turn"><use href="#arrow"/></svg></a>
+  </nav>
+</header>
+<main id="main">
+  <section class="wrap hero" aria-labelledby="title">
+    <div class="intro">
+      <div class="eyebrow"><span class="dot"></span> Release 2.1.0</div>
+      <h1 id="title">INKWELL</h1>
+      <p class="subtitle">A notational instrument for physical ink and paper.</p>
+      <p class="brief">A language model writes a <code>.nib</code> score. The simulation follows the pen, from the first wet stroke to the moment the brush runs dry.</p>
+      <div class="actions"><a href="#gallery" class="button">Explore the gallery <svg class="turn"><use href="#arrow"/></svg></a><a href="#instrument" class="under">Try a material study</a></div>
+    </div>
+    <figure class="featured">
+      <button id="feature" class="print" aria-label="Open Phototaxis"><img src="site/plates/begets-03-view.webp" fetchpriority="high" alt="Eyes on the wings of a black moth"><svg><use href="#zoom"/></svg></button>
+      <figcaption class="rail"><span aria-live="polite" id="caption"><i>Phototaxis</i> / Ivory</span>
+      <span class="arrows"><button id="earlier" aria-label="Previous featured work"><svg class="left"><use href="#arrow"/></svg></button><button id="later" aria-label="Next featured work"><svg><use href="#arrow"/></svg></button></span></figcaption>
+    </figure>
+  </section>
+  <section id="gallery" class="wrap chapter" aria-labelledby="galleryTitle">
+    <div class="rail heading"><h2 id="galleryTitle">Gallery</h2>
+      <div class="switch" aria-label="Select collection" role="group">
+        <a id="begets" href="#begets" aria-current="true">Begets <sup>12</sup></a>
+        <a id="catchlight" href="#catchlight">Catchlight <sup>09</sup></a>
+      </div>
+    </div>
+    <div class="rail meta">
+      <p id="editionLabel" aria-live="polite">Four artists. Twelve works in black ink. 1,368,262 strokes.</p>
+      <div class="filters">
+        <label><span class="sr">Filter by form</span><select id="form"><option value="">All forms</option><option value="page">Graphic novel pages</option><option value="wall">Installations</option><option value="wild">Open works</option></select></label>
+        <label><span class="sr">Filter by artist</span><select id="artist"><option value="">All artists</option></select></label>
+      </div>
+    </div>
+    <noscript><p>For the interactive viewer, enable JavaScript. For all works open the <a href="examples/begets/INKWELL-Begets.pdf">Begets catalogue</a> and <a href="examples/catchlight/INKWELL-Catchlight.pdf">Catchlight catalogue</a>.</p></noscript>
+    <div id="plates"></div>
+    <div class="rail editions"><p id="shown" class="eyebrow" aria-live="polite"></p><div class="links"><a id="book" href="examples/begets/INKWELL-Begets.pdf">Catalogue PDF <svg><use href="#out"/></svg></a><a id="proofs" href="examples/begets/walls/Proofs-A4.pdf">A4 wall proofs <svg><use href="#out"/></svg></a></div></div>
+  </section>
+  <section id="instrument" class="chapter desk" aria-labelledby="how">
+    <div class="wrap">
+      <div class="eyebrow"><span class="dot"></span> Material studies</div>
+      <h2 id="how">How it works</h2>
+      <p class="lede">In a Notational Instrument, the score specifies an action. A physical simulation determines the mark. Change one decision and compare the resulting impressions.</p>
+      <div class="lab">
+        <div class="modes" role="group" aria-label="Study">
+          <button data-lab="0" aria-pressed="true"><span>01</span>Physical notation</button>
+          <button data-lab="1" aria-pressed="false"><span>02</span>Material resistance</button>
+          <button data-lab="2" aria-pressed="false"><span>03</span>Simulated providence</button>
+          <button data-lab="3" aria-pressed="false"><span>04</span>Synthetic proprioception</button>
+        </div>
+        <div id="study">
+          <div class="plate-window"><img id="trial" loading="lazy" src="examples/pressure/f0.48.png" alt="A single curved stroke of a sable brush"><span id="probe" hidden></span></div>
+          <div class="controls"><div id="options" role="group" aria-label="Choose impression"></div><a id="score" download href="examples/pressure/f0.48.nib">Score <svg><use href="#down"/></svg></a></div>
+          <div id="reading" aria-live="polite"></div>
+        </div>
+      </div>
+      <p class="fine">These studies switch between saved INKWELL impressions. Run the linked scores locally to make a new impression.</p>
+    </div>
+  </section>
+  <section id="start" class="wrap chapter install" aria-labelledby="getting">
+    <div>
+      <div class="eyebrow"><span class="dot"></span> From the repository</div>
+      <h2 id="getting">Get started</h2>
+      <a id="repo" hidden>Open the GitHub repository <svg><use href="#out"/></svg></a>
+      <p>From the INKWELL directory on Linux or WSL, use Python 3.10 or later, GCC with OpenMP and Make. A virtual environment keeps the dependencies together.</p>
+      <div class="links"><a href="docs/INKWELL-2.1-Fieldnotes.pdf">Fieldnotes <svg><use href="#out"/></svg></a><a href="AGENTS.md" download>Agent brief <svg><use href="#down"/></svg></a><a href="docs/NIB.md" download>NIB reference <svg><use href="#down"/></svg></a></div>
+    </div>
+    <div class="terminal">
+      <div class="rail"><span class="eyebrow">First impression · Shell</span><button id="copy" aria-live="polite">Copy commands</button></div>
+      <pre><code id="commands">python3 -m pip install -r requirements.txt
+make
+python3 -m inkwell check examples/providence.nib
+python3 -m inkwell render examples/providence.nib \
+  --entropy -o first.png
+python3 -m inkwell inspect first.png \
+  --crop 4,33,54,2 -o water.png</code></pre>
+    </div>
+  </section>
+</main>
+<footer class="wrap rail">
+  <a href="#top" class="brand"><img src="site/nib.svg" width="25" height="30" alt="">INKWELL</a>
+  <div class="links"><a href="LICENSE">MIT software</a><a href="ARTWORK.md">Artwork reserved</a><a href="#top">Back to top ↑</a></div>
+</footer>
+<dialog id="viewer" aria-labelledby="workTitle">
+  <div class="rail toolbar">
+    <div class="arrows"><button id="prev" aria-label="Previous work"><svg class="left"><use href="#arrow"/></svg></button><span id="count" class="eyebrow"></span><button id="next" aria-label="Next work"><svg><use href="#arrow"/></svg></button></div>
+    <div class="arrows"><button id="actual" aria-pressed="false">Actual pixels</button><button id="close" aria-label="Close viewer" autofocus><svg><use href="#x"/></svg></button></div>
+  </div>
+  <div class="inside">
+    <div id="stage" tabindex="0" aria-label="Artwork. Click to zoom or fit."><img id="full" alt=""></div>
+    <aside id="about" aria-live="polite"></aside>
+  </div>
+</dialog>
+</body></html>

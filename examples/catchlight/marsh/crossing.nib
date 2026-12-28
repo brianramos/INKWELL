@@ -1,0 +1,1124 @@
+nib 0
+page size=(208mm,120mm) dpi=300 title="Half a Second of Winter" author="Marsh" seed=3781 settle=18s
+paper stock = watercolor-hot { tone=#fff4d9 grain=6 tooth=.4 tooth_height=.0055 specks=.45 }
+ink night = india { tint_r=1.02 tint_g=0.91 tint_b=0.76 waterfast=1 optical_density=3.1 od_per_um=0.42 drying_rate=35 }
+ink flame = india { tint_r=0.003 tint_g=0.71 tint_b=1.08 waterfast=1 optical_density=3.1 od_per_um=0.42 drying_rate=35 }
+ink reed = india { tint_r=0.62 tint_g=0.44 tint_b=0.28 waterfast=1 optical_density=1.2 od_per_um=0.18 drying_rate=25 }
+ink ochre = india { tint_r=0.015 tint_g=0.22 tint_b=0.93 waterfast=1 optical_density=3.1 od_per_um=0.42 drying_rate=35 }
+ink mist = india { tint_r=0.41 tint_g=0.19 tint_b=0.13 waterfast=1 optical_density=0.8 od_per_um=0.084 drying_rate=29 }
+tool flame0x56 = felt { tip_shape=needle tip_diameter=0.521 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool flame0x13 = felt { tip_shape=needle tip_diameter=0.121 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool mistbrush = felt { tip_shape=brush tip_diameter=3.3 compression=.65 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool reedbrush = felt { tip_shape=brush tip_diameter=3.3 compression=.65 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool nightbrush = felt { tip_shape=brush tip_diameter=3.3 compression=.65 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool night0x17 = felt { tip_shape=needle tip_diameter=0.158 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool night0x18 = felt { tip_shape=needle tip_diameter=0.167 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool night1x6 = felt { tip_shape=needle tip_diameter=1.488 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool night1x4 = felt { tip_shape=needle tip_diameter=1.302 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool night0x14 = felt { tip_shape=needle tip_diameter=0.13 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool nightwide = felt { tip_shape=brush tip_diameter=8 compression=.55 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool night0x36 = felt { tip_shape=needle tip_diameter=0.335 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool night0x44 = felt { tip_shape=needle tip_diameter=0.409 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool night0x46 = felt { tip_shape=needle tip_diameter=0.428 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool night0x25 = felt { tip_shape=needle tip_diameter=0.233 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool night0x26 = felt { tip_shape=needle tip_diameter=0.242 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool flame0x35 = felt { tip_shape=needle tip_diameter=0.326 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool flame0x25 = felt { tip_shape=needle tip_diameter=0.233 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool night0x32 = felt { tip_shape=needle tip_diameter=0.298 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool night0x21 = felt { tip_shape=needle tip_diameter=0.195 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool night0x15 = felt { tip_shape=needle tip_diameter=0.14 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool ochre0x44 = felt { tip_shape=needle tip_diameter=0.409 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool night0x22 = felt { tip_shape=needle tip_diameter=0.205 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool night1x2 = felt { tip_shape=needle tip_diameter=1.116 wear=.003 reservoir=420 felt_capacity=2.2 capillary_feed=9 saturation_recovery=.06 }
+tool reednib = nikko-g { reservoir=180 feed=2 catch=.04 spatter=.15 }
+tool nightnib = nikko-g { reservoir=180 feed=2 catch=.04 spatter=.15 }
+
+hand tilt=8 az=16 lift=.022s travel=.08s speed=175mm/s
+
+# The red disc. Each course stops at the bird.
+refill flame0x56 flame dwell=.45s
+path "M122.411 6.81 127.589 6.81" tool=flame0x56 ink=flame F=0.25
+path "M118.807 7.238 131.193 7.238" tool=flame0x56 ink=flame F=0.25
+path "M116.655 7.666 133.345 7.666" tool=flame0x56 ink=flame F=0.25
+path "M114.972 8.094 135.028 8.094" tool=flame0x56 ink=flame F=0.25
+path "M113.55 8.522 136.45 8.522" tool=flame0x56 ink=flame F=0.25
+path "M112.3 8.95 137.7 8.95" tool=flame0x56 ink=flame F=0.25
+path "M111.176 9.378 138.824 9.378" tool=flame0x56 ink=flame F=0.25
+path "M110.148 9.806 139.852 9.806" tool=flame0x56 ink=flame F=0.25
+path "M109.2 10.234 140.8 10.234" tool=flame0x56 ink=flame F=0.25
+path "M108.315 10.662 141.685 10.662" tool=flame0x56 ink=flame F=0.25
+path "M107.486 11.09 142.514 11.09" tool=flame0x56 ink=flame F=0.25
+path "M106.705 11.518 143.295 11.518" tool=flame0x56 ink=flame F=0.25
+path "M105.965 11.946 144.035 11.946" tool=flame0x56 ink=flame F=0.25
+path "M105.262 12.374 144.738 12.374" tool=flame0x56 ink=flame F=0.25
+path "M104.592 12.802 145.408 12.802" tool=flame0x56 ink=flame F=0.25
+path "M103.952 13.23 146.048 13.23" tool=flame0x56 ink=flame F=0.25
+path "M103.34 13.658 146.66 13.658" tool=flame0x56 ink=flame F=0.25
+path "M102.753 14.086 147.247 14.086" tool=flame0x56 ink=flame F=0.25
+path "M102.188 14.514 147.812 14.514" tool=flame0x56 ink=flame F=0.25
+path "M101.646 14.942 148.354 14.942" tool=flame0x56 ink=flame F=0.25
+path "M101.123 15.37 148.877 15.37" tool=flame0x56 ink=flame F=0.25
+path "M100.619 15.798 149.381 15.798" tool=flame0x56 ink=flame F=0.25
+path "M100.132 16.226 149.868 16.226" tool=flame0x56 ink=flame F=0.25
+path "M99.662 16.654 150.338 16.654" tool=flame0x56 ink=flame F=0.25
+path "M99.208 17.082 150.792 17.082" tool=flame0x56 ink=flame F=0.25
+path "M98.769 17.51 151.231 17.51" tool=flame0x56 ink=flame F=0.25
+path "M98.343 17.938 151.657 17.938" tool=flame0x56 ink=flame F=0.25
+path "M97.932 18.366 152.068 18.366" tool=flame0x56 ink=flame F=0.25
+path "M97.533 18.794 152.467 18.794" tool=flame0x56 ink=flame F=0.25
+path "M97.146 19.222 152.854 19.222" tool=flame0x56 ink=flame F=0.25
+path "M96.771 19.65 153.229 19.65" tool=flame0x56 ink=flame F=0.25
+path "M96.407 20.078 153.593 20.078" tool=flame0x56 ink=flame F=0.25
+path "M96.055 20.506 153.945 20.506" tool=flame0x56 ink=flame F=0.25
+path "M95.712 20.934 154.288 20.934" tool=flame0x56 ink=flame F=0.25
+path "M95.38 21.362 154.62 21.362" tool=flame0x56 ink=flame F=0.25
+path "M95.058 21.79 154.942 21.79" tool=flame0x56 ink=flame F=0.25
+path "M94.745 22.218 155.255 22.218" tool=flame0x56 ink=flame F=0.25
+path "M94.442 22.646 155.558 22.646" tool=flame0x56 ink=flame F=0.25
+path "M94.147 23.074 155.853 23.074" tool=flame0x56 ink=flame F=0.25
+path "M93.861 23.502 156.139 23.502" tool=flame0x56 ink=flame F=0.25
+path "M93.584 23.93 156.416 23.93" tool=flame0x56 ink=flame F=0.25
+path "M93.314 24.358 156.686 24.358" tool=flame0x56 ink=flame F=0.25
+path "M93.053 24.786 156.947 24.786" tool=flame0x56 ink=flame F=0.25
+path "M92.799 25.214 157.201 25.214" tool=flame0x56 ink=flame F=0.25
+path "M92.553 25.642 157.447 25.642" tool=flame0x56 ink=flame F=0.25
+path "M92.315 26.07 157.685 26.07" tool=flame0x56 ink=flame F=0.25
+path "M92.084 26.498 157.916 26.498" tool=flame0x56 ink=flame F=0.25
+path "M91.86 26.926 158.14 26.926" tool=flame0x56 ink=flame F=0.25
+path "M91.643 27.354 158.357 27.354" tool=flame0x56 ink=flame F=0.25
+path "M91.433 27.782 158.567 27.782" tool=flame0x56 ink=flame F=0.25
+path "M91.229 28.21 158.771 28.21" tool=flame0x56 ink=flame F=0.25
+path "M91.032 28.638 158.968 28.638" tool=flame0x56 ink=flame F=0.25
+path "M90.842 29.066 159.158 29.066" tool=flame0x56 ink=flame F=0.25
+path "M90.658 29.494 159.342 29.494" tool=flame0x56 ink=flame F=0.25
+path "M90.48 29.922 159.52 29.922" tool=flame0x56 ink=flame F=0.25
+path "M90.309 30.35 159.691 30.35" tool=flame0x56 ink=flame F=0.25
+path "M90.143 30.778 159.857 30.778" tool=flame0x56 ink=flame F=0.25
+path "M89.984 31.206 160.016 31.206" tool=flame0x56 ink=flame F=0.25
+path "M89.831 31.634 160.169 31.634" tool=flame0x56 ink=flame F=0.25
+path "M89.683 32.062 160.317 32.062" tool=flame0x56 ink=flame F=0.25
+path "M89.541 32.49 160.459 32.49" tool=flame0x56 ink=flame F=0.25
+path "M89.405 32.918 160.595 32.918" tool=flame0x56 ink=flame F=0.25
+path "M89.275 33.346 106.093 33.346" tool=flame0x56 ink=flame F=0.25
+path "M111.16 33.346 160.725 33.346" tool=flame0x56 ink=flame F=0.25
+path "M89.15 33.774 104.36 33.774" tool=flame0x56 ink=flame F=0.25
+path "M111.357 33.774 160.85 33.774" tool=flame0x56 ink=flame F=0.25
+path "M89.031 34.202 103.08 34.202" tool=flame0x56 ink=flame F=0.25
+path "M111.554 34.202 160.969 34.202" tool=flame0x56 ink=flame F=0.25
+path "M88.917 34.63 102.003 34.63" tool=flame0x56 ink=flame F=0.25
+path "M111.723 34.63 161.083 34.63" tool=flame0x56 ink=flame F=0.25
+path "M88.808 35.058 101.018 35.058" tool=flame0x56 ink=flame F=0.25
+path "M111.885 35.058 161.192 35.058" tool=flame0x56 ink=flame F=0.25
+path "M88.705 35.486 100.142 35.486" tool=flame0x56 ink=flame F=0.25
+path "M112.047 35.486 161.295 35.486" tool=flame0x56 ink=flame F=0.25
+path "M88.607 35.914 99.325 35.914" tool=flame0x56 ink=flame F=0.25
+path "M112.171 35.914 161.393 35.914" tool=flame0x56 ink=flame F=0.25
+path "M88.515 36.342 98.529 36.342" tool=flame0x56 ink=flame F=0.25
+path "M112.294 36.342 161.485 36.342" tool=flame0x56 ink=flame F=0.25
+path "M88.428 36.77 97.817 36.77" tool=flame0x56 ink=flame F=0.25
+path "M112.402 36.77 161.572 36.77" tool=flame0x56 ink=flame F=0.25
+path "M88.346 37.198 97.105 37.198" tool=flame0x56 ink=flame F=0.25
+path "M112.483 37.198 161.654 37.198" tool=flame0x56 ink=flame F=0.25
+path "M88.269 37.626 96.419 37.626" tool=flame0x56 ink=flame F=0.25
+path "M112.565 37.626 161.731 37.626" tool=flame0x56 ink=flame F=0.25
+path "M88.197 38.054 95.776 38.054" tool=flame0x56 ink=flame F=0.25
+path "M112.604 38.054 161.803 38.054" tool=flame0x56 ink=flame F=0.25
+path "M88.131 38.482 95.132 38.482" tool=flame0x56 ink=flame F=0.25
+path "M112.641 38.482 161.869 38.482" tool=flame0x56 ink=flame F=0.25
+path "M88.069 38.91 94.5 38.91" tool=flame0x56 ink=flame F=0.25
+path "M112.645 38.91 161.931 38.91" tool=flame0x56 ink=flame F=0.25
+path "M88.013 39.338 93.901 39.338" tool=flame0x56 ink=flame F=0.25
+path "M112.634 39.338 161.987 39.338" tool=flame0x56 ink=flame F=0.25
+path "M87.961 39.766 93.302 39.766" tool=flame0x56 ink=flame F=0.25
+path "M112.594 39.766 162.039 39.766" tool=flame0x56 ink=flame F=0.25
+path "M87.915 40.194 92.703 40.194" tool=flame0x56 ink=flame F=0.25
+path "M112.531 40.194 161.282 40.194" tool=flame0x56 ink=flame F=0.25
+path "M87.873 40.622 92.129 40.622" tool=flame0x56 ink=flame F=0.25
+path "M112.436 40.622 160.498 40.622" tool=flame0x56 ink=flame F=0.25
+path "M87.837 41.05 91.558 41.05" tool=flame0x56 ink=flame F=0.25
+path "M112.32 41.05 159.797 41.05" tool=flame0x56 ink=flame F=0.25
+path "M87.805 41.478 90.988 41.478" tool=flame0x56 ink=flame F=0.25
+path "M112.16 41.478 159.15 41.478" tool=flame0x56 ink=flame F=0.25
+path "M87.779 41.906 90.421 41.906" tool=flame0x56 ink=flame F=0.25
+path "M111.983 41.906 158.546 41.906" tool=flame0x56 ink=flame F=0.25
+path "M87.757 42.334 89.866 42.334" tool=flame0x56 ink=flame F=0.25
+path "M111.753 42.334 157.987 42.334" tool=flame0x56 ink=flame F=0.25
+path "M87.741 42.762 89.311 42.762" tool=flame0x56 ink=flame F=0.25
+path "M111.495 42.762 157.447 42.762" tool=flame0x56 ink=flame F=0.25
+path "M87.729 43.19 88.756 43.19" tool=flame0x56 ink=flame F=0.25
+path "M111.207 43.19 156.929 43.19" tool=flame0x56 ink=flame F=0.25
+path "M87.722 43.618 88.204 43.618" tool=flame0x56 ink=flame F=0.25
+path "M110.863 43.618 156.436 43.618" tool=flame0x56 ink=flame F=0.25
+path "M110.487 44.046 154.695 44.046" tool=flame0x56 ink=flame F=0.25
+path "M110.076 44.474 150.584 44.474" tool=flame0x56 ink=flame F=0.25
+path "M109.624 44.902 148.186 44.902" tool=flame0x56 ink=flame F=0.25
+path "M109.133 45.33 146.199 45.33" tool=flame0x56 ink=flame F=0.25
+path "M108.614 45.758 144.394 45.758" tool=flame0x56 ink=flame F=0.25
+path "M108.072 46.186 142.685 46.186" tool=flame0x56 ink=flame F=0.25
+path "M107.513 46.614 141.036 46.614" tool=flame0x56 ink=flame F=0.25
+path "M107.042 47.042 139.418 47.042" tool=flame0x56 ink=flame F=0.25
+path "M107.471 47.47 137.794 47.47" tool=flame0x56 ink=flame F=0.25
+path "M107.902 47.898 136.159 47.898" tool=flame0x56 ink=flame F=0.25
+path "M108.342 48.326 134.464 48.326" tool=flame0x56 ink=flame F=0.25
+path "M108.796 48.754 132.697 48.754" tool=flame0x56 ink=flame F=0.25
+path "M109.273 49.182 130.839 49.182" tool=flame0x56 ink=flame F=0.25
+path "M109.79 49.61 128.833 49.61" tool=flame0x56 ink=flame F=0.25
+path "M110.367 50.038 126.53 50.038" tool=flame0x56 ink=flame F=0.25
+path "M111.026 50.466 123.787 50.466" tool=flame0x56 ink=flame F=0.25
+path "M160.539 50.466 161.715 50.466" tool=flame0x56 ink=flame F=0.25
+path "M111.794 50.894 119.729 50.894" tool=flame0x56 ink=flame F=0.25
+path "M157.92 50.894 161.637 50.894" tool=flame0x56 ink=flame F=0.25
+path "M155.555 51.322 161.554 51.322" tool=flame0x56 ink=flame F=0.25
+path "M153.552 51.75 161.466 51.75" tool=flame0x56 ink=flame F=0.25
+path "M151.679 52.178 161.372 52.178" tool=flame0x56 ink=flame F=0.25
+path "M149.984 52.606 161.273 52.606" tool=flame0x56 ink=flame F=0.25
+path "M148.394 53.034 161.169 53.034" tool=flame0x56 ink=flame F=0.25
+path "M146.917 53.462 161.059 53.462" tool=flame0x56 ink=flame F=0.25
+path "M145.504 53.89 160.944 53.89" tool=flame0x56 ink=flame F=0.25
+path "M144.184 54.318 160.824 54.318" tool=flame0x56 ink=flame F=0.25
+path "M142.893 54.746 160.698 54.746" tool=flame0x56 ink=flame F=0.25
+path "M141.684 55.174 160.566 55.174" tool=flame0x56 ink=flame F=0.25
+path "M140.483 55.602 160.429 55.602" tool=flame0x56 ink=flame F=0.25
+path "M139.349 56.03 160.286 56.03" tool=flame0x56 ink=flame F=0.25
+path "M138.215 56.458 160.137 56.458" tool=flame0x56 ink=flame F=0.25
+path "M137.122 56.886 159.982 56.886" tool=flame0x56 ink=flame F=0.25
+path "M136.031 57.314 159.821 57.314" tool=flame0x56 ink=flame F=0.25
+path "M134.948 57.742 159.655 57.742" tool=flame0x56 ink=flame F=0.25
+path "M133.868 58.17 159.482 58.17" tool=flame0x56 ink=flame F=0.25
+path "M132.764 58.598 159.303 58.598" tool=flame0x56 ink=flame F=0.25
+path "M131.653 59.026 159.118 59.026" tool=flame0x56 ink=flame F=0.25
+path "M130.469 59.454 158.926 59.454" tool=flame0x56 ink=flame F=0.25
+path "M129.219 59.882 158.728 59.882" tool=flame0x56 ink=flame F=0.25
+path "M127.869 60.31 158.523 60.31" tool=flame0x56 ink=flame F=0.25
+path "M126.22 60.738 158.311 60.738" tool=flame0x56 ink=flame F=0.25
+path "M119.347 61.166 120.332 61.166" tool=flame0x56 ink=flame F=0.25
+path "M123.489 61.166 158.093 61.166" tool=flame0x56 ink=flame F=0.25
+path "M120.241 61.594 157.867 61.594" tool=flame0x56 ink=flame F=0.25
+path "M121.104 62.022 157.634 62.022" tool=flame0x56 ink=flame F=0.25
+path "M121.917 62.45 157.394 62.45" tool=flame0x56 ink=flame F=0.25
+path "M122.712 62.878 157.147 62.878" tool=flame0x56 ink=flame F=0.25
+path "M123.458 63.306 156.892 63.306" tool=flame0x56 ink=flame F=0.25
+path "M124.201 63.734 156.629 63.734" tool=flame0x56 ink=flame F=0.25
+path "M124.89 64.162 156.357 64.162" tool=flame0x56 ink=flame F=0.25
+path "M125.58 64.59 156.078 64.59" tool=flame0x56 ink=flame F=0.25
+path "M126.233 65.018 155.79 65.018" tool=flame0x56 ink=flame F=0.25
+path "M126.875 65.446 155.494 65.446" tool=flame0x56 ink=flame F=0.25
+path "M127.5 65.874 155.188 65.874" tool=flame0x56 ink=flame F=0.25
+path "M128.102 66.302 154.873 66.302" tool=flame0x56 ink=flame F=0.25
+path "M128.702 66.73 154.549 66.73" tool=flame0x56 ink=flame F=0.25
+path "M129.269 67.158 154.215 67.158" tool=flame0x56 ink=flame F=0.25
+path "M129.836 67.586 153.87 67.586" tool=flame0x56 ink=flame F=0.25
+path "M130.383 68.014 153.515 68.014" tool=flame0x56 ink=flame F=0.25
+path "M130.92 68.442 153.149 68.442" tool=flame0x56 ink=flame F=0.25
+path "M131.449 68.87 152.772 68.87" tool=flame0x56 ink=flame F=0.25
+path "M131.96 69.298 152.383 69.298" tool=flame0x56 ink=flame F=0.25
+path "M132.471 69.726 151.981 69.726" tool=flame0x56 ink=flame F=0.25
+path "M132.961 70.154 151.566 70.154" tool=flame0x56 ink=flame F=0.25
+path "M133.45 70.582 151.138 70.582" tool=flame0x56 ink=flame F=0.25
+path "M133.926 71.01 150.695 71.01" tool=flame0x56 ink=flame F=0.25
+path "M134.396 71.438 150.238 71.438" tool=flame0x56 ink=flame F=0.25
+path "M134.859 71.866 149.765 71.866" tool=flame0x56 ink=flame F=0.25
+path "M135.312 72.294 149.274 72.294" tool=flame0x56 ink=flame F=0.25
+path "M135.761 72.722 148.766 72.722" tool=flame0x56 ink=flame F=0.25
+path "M136.201 73.15 148.24 73.15" tool=flame0x56 ink=flame F=0.25
+path "M136.638 73.578 147.692 73.578" tool=flame0x56 ink=flame F=0.25
+path "M137.066 74.006 147.123 74.006" tool=flame0x56 ink=flame F=0.25
+path "M137.493 74.434 146.531 74.434" tool=flame0x56 ink=flame F=0.25
+path "M137.913 74.862 145.913 74.862" tool=flame0x56 ink=flame F=0.25
+path "M138.331 75.29 145.267 75.29" tool=flame0x56 ink=flame F=0.25
+path "M138.747 75.718 144.59 75.718" tool=flame0x56 ink=flame F=0.25
+path "M139.163 76.146 143.879 76.146" tool=flame0x56 ink=flame F=0.25
+path "M139.58 76.574 143.131 76.574" tool=flame0x56 ink=flame F=0.25
+path "M140.001 77.002 142.34 77.002" tool=flame0x56 ink=flame F=0.25
+path "M140.165 77.43 141.499 77.43" tool=flame0x56 ink=flame F=0.25
+path "M140.33 77.858 140.602 77.858" tool=flame0x56 ink=flame F=0.25
+refill flame0x13 flame dwell=.45s
+path "M156.258 25.312 159.181 25.312" tool=flame0x13 ink=flame F=0.25
+path "M155.523 24.098 162.56 24.098" tool=flame0x13 ink=flame F=0.25
+path "M154.281 22.254 159.65 22.254" tool=flame0x13 ink=flame F=0.25
+path "M160.31 35.549 166.663 35.549" tool=flame0x13 ink=flame F=0.25
+path "M160.904 38.718 165.864 38.718" tool=flame0x13 ink=flame F=0.25
+path "M160.284 35.442 167.127 35.442" tool=flame0x13 ink=flame F=0.25
+path "M160.122 34.78 168.687 34.78" tool=flame0x13 ink=flame F=0.25
+path "M160.29 35.466 166.196 35.466" tool=flame0x13 ink=flame F=0.25
+path "M157.9 28.488 164.107 28.488" tool=flame0x13 ink=flame F=0.25
+
+# Reflected ripples, an almost horizontal wind
+refill mistbrush mist dwell=.45s
+path "M144.99 104.846 146.97 104.723" tool=mistbrush ink=mist F=[0:0.04 0.5:0.338 1:0.05]
+path "M180.744 108.099 190.427 108.063" tool=mistbrush ink=mist F=[0:0.04 0.5:0.404 1:0.05]
+path "M176.909 85.829 192.376 85.961" tool=mistbrush ink=mist F=[0:0.04 0.5:0.272 1:0.05]
+path "M145.509 79.512 177.309 79.387" tool=mistbrush ink=mist F=[0:0.04 0.5:0.231 1:0.05]
+refill reedbrush reed dwell=.45s
+path "M160.1 79.628 169.921 79.695" tool=reedbrush ink=reed F=[0:0.04 0.5:0.168 1:0.05]
+path "M134.393 90.606 151.298 90.646" tool=mistbrush ink=mist F=[0:0.04 0.5:0.325 1:0.05]
+path "M188.359 104.978 191.515 105.094" tool=mistbrush ink=mist F=[0:0.04 0.5:0.41 1:0.05]
+path "M157.892 80.352 197.645 80.303" tool=mistbrush ink=mist F=[0:0.04 0.5:0.141 1:0.05]
+path "M149.999 106.837 154.757 106.723" tool=mistbrush ink=mist F=[0:0.04 0.5:0.386 1:0.05]
+path "M163.797 112.227 164.964 112.282" tool=reedbrush ink=reed F=[0:0.04 0.5:0.378 1:0.05]
+path "M134.826 94.01 157.846 94.149" tool=mistbrush ink=mist F=[0:0.04 0.5:0.241 1:0.05]
+refill nightbrush night dwell=.45s
+path "M173.246 95.805 194.143 95.681" tool=nightbrush ink=night F=[0:0.04 0.5:0.322 1:0.05]
+path "M133.091 79.762 133.395 79.661" tool=nightbrush ink=night F=[0:0.04 0.5:0.386 1:0.05]
+path "M174.409 100.655 181.068 100.677" tool=nightbrush ink=night F=[0:0.04 0.5:0.312 1:0.05]
+path "M179.28 102.223 193.011 102.393" tool=mistbrush ink=mist F=[0:0.04 0.5:0.122 1:0.05]
+path "M146.085 107.503 149.219 107.485" tool=mistbrush ink=mist F=[0:0.04 0.5:0.13 1:0.05]
+path "M163.391 90.153 166.648 90.279" tool=mistbrush ink=mist F=[0:0.04 0.5:0.181 1:0.05]
+path "M177.805 93.15 190.559 93.11" tool=mistbrush ink=mist F=[0:0.04 0.5:0.377 1:0.05]
+path "M188.205 92.593 199.921 92.471" tool=mistbrush ink=mist F=[0:0.04 0.5:0.393 1:0.05]
+path "M175.448 108.663 176.38 108.542" tool=mistbrush ink=mist F=[0:0.04 0.5:0.204 1:0.05]
+path "M195.28 94.548 195.966 94.701" tool=mistbrush ink=mist F=[0:0.04 0.5:0.176 1:0.05]
+path "M169.869 99.471 176.967 99.626" tool=mistbrush ink=mist F=[0:0.04 0.5:0.241 1:0.05]
+path "M155.33 82 159.105 81.957" tool=reedbrush ink=reed F=[0:0.04 0.5:0.166 1:0.05]
+path "M138.313 95.652 153.114 95.602" tool=mistbrush ink=mist F=[0:0.04 0.5:0.226 1:0.05]
+path "M165.121 111.293 166.851 111.352" tool=reedbrush ink=reed F=[0:0.04 0.5:0.331 1:0.05]
+path "M165.454 80.888 193.326 81.021" tool=mistbrush ink=mist F=[0:0.04 0.5:0.427 1:0.05]
+path "M179.74 105.177 185.147 105.157" tool=nightbrush ink=night F=[0:0.04 0.5:0.178 1:0.05]
+path "M175.743 79.619 190.486 79.453" tool=mistbrush ink=mist F=[0:0.04 0.5:0.257 1:0.05]
+path "M188.192 112.397 189.212 112.548" tool=mistbrush ink=mist F=[0:0.04 0.5:0.22 1:0.05]
+path "M162.571 106.45 169.91 106.392" tool=nightbrush ink=night F=[0:0.04 0.5:0.126 1:0.05]
+path "M193.092 106.726 200.445 106.817" tool=mistbrush ink=mist F=[0:0.04 0.5:0.414 1:0.05]
+path "M168.65 97.98 176.142 98.068" tool=nightbrush ink=night F=[0:0.04 0.5:0.394 1:0.05]
+path "M144.453 91.587 148.024 91.647" tool=mistbrush ink=mist F=[0:0.04 0.5:0.17 1:0.05]
+path "M183.563 110.574 185.526 110.508" tool=mistbrush ink=mist F=[0:0.04 0.5:0.387 1:0.05]
+path "M150.632 83.483 163.519 83.431" tool=mistbrush ink=mist F=[0:0.04 0.5:0.227 1:0.05]
+path "M154.784 107.518 158.718 107.567" tool=mistbrush ink=mist F=[0:0.04 0.5:0.357 1:0.05]
+path "M150.005 93.488 158.199 93.483" tool=reedbrush ink=reed F=[0:0.04 0.5:0.219 1:0.05]
+path "M168.973 96.526 174.523 96.579" tool=reedbrush ink=reed F=[0:0.04 0.5:0.279 1:0.05]
+path "M133.684 84.7 142.601 84.663" tool=mistbrush ink=mist F=[0:0.04 0.5:0.369 1:0.05]
+path "M156.468 103.627 170.508 103.533" tool=mistbrush ink=mist F=[0:0.04 0.5:0.318 1:0.05]
+path "M144.874 88.599 148.466 88.688" tool=nightbrush ink=night F=[0:0.04 0.5:0.139 1:0.05]
+path "M186.18 100.838 195.418 100.971" tool=reedbrush ink=reed F=[0:0.04 0.5:0.222 1:0.05]
+path "M192.521 108.075 195.914 108.184" tool=reedbrush ink=reed F=[0:0.04 0.5:0.249 1:0.05]
+path "M133.12 80.001 146.719 80.005" tool=mistbrush ink=mist F=[0:0.04 0.5:0.252 1:0.05]
+path "M142.517 85.646 147.945 85.599" tool=mistbrush ink=mist F=[0:0.04 0.5:0.26 1:0.05]
+path "M148.519 111.978 155.426 111.896" tool=reedbrush ink=reed F=[0:0.04 0.5:0.33 1:0.05]
+path "M173.029 80.066 203 79.913" tool=mistbrush ink=mist F=[0:0.04 0.5:0.207 1:0.05]
+path "M155.357 80.289 160.324 80.198" tool=mistbrush ink=mist F=[0:0.04 0.5:0.123 1:0.05]
+path "M189.707 93.965 196.547 93.822" tool=mistbrush ink=mist F=[0:0.04 0.5:0.399 1:0.05]
+path "M191.268 102.128 200.27 102.163" tool=mistbrush ink=mist F=[0:0.04 0.5:0.251 1:0.05]
+path "M185.681 104.776 190.483 104.735" tool=nightbrush ink=night F=[0:0.04 0.5:0.349 1:0.05]
+path "M134.185 80.259 161.141 80.345" tool=reedbrush ink=reed F=[0:0.04 0.5:0.156 1:0.05]
+path "M165.408 108.016 170.983 108.189" tool=reedbrush ink=reed F=[0:0.04 0.5:0.185 1:0.05]
+path "M178.615 110.044 188.329 110.204" tool=mistbrush ink=mist F=[0:0.04 0.5:0.378 1:0.05]
+path "M159.325 111.234 165.154 111.198" tool=mistbrush ink=mist F=[0:0.04 0.5:0.386 1:0.05]
+path "M185.478 93.671 203 93.528" tool=reedbrush ink=reed F=[0:0.04 0.5:0.228 1:0.05]
+path "M165.356 102.694 172.88 102.688" tool=mistbrush ink=mist F=[0:0.04 0.5:0.421 1:0.05]
+path "M151.622 85.737 177.646 85.634" tool=nightbrush ink=night F=[0:0.04 0.5:0.31 1:0.05]
+path "M164.118 110.084 176.292 110.082" tool=reedbrush ink=reed F=[0:0.04 0.5:0.336 1:0.05]
+path "M169.092 109.581 170.664 109.726" tool=nightbrush ink=night F=[0:0.04 0.5:0.346 1:0.05]
+path "M190.903 103.892 197.31 103.902" tool=nightbrush ink=night F=[0:0.04 0.5:0.191 1:0.05]
+path "M175.809 106.274 185.307 106.14" tool=reedbrush ink=reed F=[0:0.04 0.5:0.243 1:0.05]
+path "M164.624 84.037 191.663 84.115" tool=mistbrush ink=mist F=[0:0.04 0.5:0.251 1:0.05]
+path "M155.563 97.763 180.555 97.805" tool=mistbrush ink=mist F=[0:0.04 0.5:0.405 1:0.05]
+path "M146.795 90.997 151.912 90.856" tool=nightbrush ink=night F=[0:0.04 0.5:0.297 1:0.05]
+path "M164.098 97.501 172.033 97.474" tool=reedbrush ink=reed F=[0:0.04 0.5:0.285 1:0.05]
+path "M157.771 93.77 169.002 93.801" tool=mistbrush ink=mist F=[0:0.04 0.5:0.309 1:0.05]
+path "M193.248 85.915 202.324 85.877" tool=nightbrush ink=night F=[0:0.04 0.5:0.353 1:0.05]
+path "M172.591 106.181 177.57 106.307" tool=mistbrush ink=mist F=[0:0.04 0.5:0.347 1:0.05]
+path "M171.535 111.197 174.751 111.169" tool=reedbrush ink=reed F=[0:0.04 0.5:0.346 1:0.05]
+path "M177.367 89.884 182.242 89.799" tool=nightbrush ink=night F=[0:0.04 0.5:0.325 1:0.05]
+path "M179.882 109.136 182.429 109.15" tool=nightbrush ink=night F=[0:0.04 0.5:0.172 1:0.05]
+path "M181.704 91.001 185.024 91.127" tool=mistbrush ink=mist F=[0:0.04 0.5:0.214 1:0.05]
+path "M172.291 85.097 178.013 85.046" tool=nightbrush ink=night F=[0:0.04 0.5:0.268 1:0.05]
+path "M152.571 102.81 156.307 102.877" tool=reedbrush ink=reed F=[0:0.04 0.5:0.192 1:0.05]
+path "M158.909 110.96 168.583 110.858" tool=mistbrush ink=mist F=[0:0.04 0.5:0.147 1:0.05]
+path "M150.456 97.964 151.059 97.953" tool=reedbrush ink=reed F=[0:0.04 0.5:0.204 1:0.05]
+path "M133.424 82.531 153.255 82.688" tool=mistbrush ink=mist F=[0:0.04 0.5:0.183 1:0.05]
+path "M134.285 89.705 149.756 89.619" tool=mistbrush ink=mist F=[0:0.04 0.5:0.22 1:0.05]
+path "M160.056 92.599 181.35 92.547" tool=nightbrush ink=night F=[0:0.04 0.5:0.405 1:0.05]
+path "M183.849 98.032 192.068 97.873" tool=mistbrush ink=mist F=[0:0.04 0.5:0.21 1:0.05]
+path "M192.172 101.965 203 101.894" tool=mistbrush ink=mist F=[0:0.04 0.5:0.383 1:0.05]
+path "M164.982 87.021 190.553 87.145" tool=reedbrush ink=reed F=[0:0.04 0.5:0.237 1:0.05]
+path "M190.451 108.257 202.457 108.111" tool=mistbrush ink=mist F=[0:0.04 0.5:0.168 1:0.05]
+path "M183.476 85.989 203 85.818" tool=reedbrush ink=reed F=[0:0.04 0.5:0.232 1:0.05]
+path "M172.696 105.269 176.505 105.279" tool=mistbrush ink=mist F=[0:0.04 0.5:0.278 1:0.05]
+path "M175.829 96.019 186.191 96.053" tool=nightbrush ink=night F=[0:0.04 0.5:0.33 1:0.05]
+path "M172.154 100.986 179.968 100.833" tool=mistbrush ink=mist F=[0:0.04 0.5:0.151 1:0.05]
+path "M189.543 111.605 190.735 111.494" tool=nightbrush ink=night F=[0:0.04 0.5:0.392 1:0.05]
+path "M156.476 103.211 169.691 103.041" tool=nightbrush ink=night F=[0:0.04 0.5:0.335 1:0.05]
+path "M141.262 96.286 158.386 96.19" tool=mistbrush ink=mist F=[0:0.04 0.5:0.259 1:0.05]
+path "M22.523 69.573 24.149 69.543" tool=mistbrush ink=mist F=[0:0.04 0.5:0.241 1:0.05]
+path "M24.491 60.796 29.826 60.766" tool=mistbrush ink=mist F=[0:0.04 0.5:0.242 1:0.05]
+path "M20.737 64.729 35.602 64.699" tool=mistbrush ink=mist F=[0:0.04 0.5:0.114 1:0.05]
+path "M27.053 64.187 40.354 64.157" tool=mistbrush ink=mist F=[0:0.04 0.5:0.247 1:0.05]
+path "M11.298 75.044 16.889 75.014" tool=mistbrush ink=mist F=[0:0.04 0.5:0.195 1:0.05]
+path "M14.086 70.08 14.617 70.05" tool=mistbrush ink=mist F=[0:0.04 0.5:0.17 1:0.05]
+path "M16.313 73.814 27.885 73.784" tool=mistbrush ink=mist F=[0:0.04 0.5:0.221 1:0.05]
+path "M21.407 68.072 36.963 68.042" tool=mistbrush ink=mist F=[0:0.04 0.5:0.159 1:0.05]
+path "M21.153 73.66 29.945 73.63" tool=mistbrush ink=mist F=[0:0.04 0.5:0.259 1:0.05]
+path "M30.214 73.934 44.029 73.904" tool=mistbrush ink=mist F=[0:0.04 0.5:0.108 1:0.05]
+path "M31.464 73.116 37.222 73.086" tool=mistbrush ink=mist F=[0:0.04 0.5:0.193 1:0.05]
+path "M25.448 67.949 41.12 67.919" tool=mistbrush ink=mist F=[0:0.04 0.5:0.107 1:0.05]
+path "M44.472 62.727 51.302 62.697" tool=mistbrush ink=mist F=[0:0.04 0.5:0.248 1:0.05]
+path "M15.963 67.52 30.267 67.49" tool=mistbrush ink=mist F=[0:0.04 0.5:0.222 1:0.05]
+path "M5.682 71.361 21.154 71.331" tool=mistbrush ink=mist F=[0:0.04 0.5:0.105 1:0.05]
+path "M26.021 71.798 38.025 71.768" tool=mistbrush ink=mist F=[0:0.04 0.5:0.149 1:0.05]
+path "M25.959 73.336 32.862 73.306" tool=mistbrush ink=mist F=[0:0.04 0.5:0.171 1:0.05]
+path "M39.992 61.758 44.843 61.728" tool=mistbrush ink=mist F=[0:0.04 0.5:0.25 1:0.05]
+path "M8.564 75.351 23.284 75.321" tool=mistbrush ink=mist F=[0:0.04 0.5:0.174 1:0.05]
+path "M25.097 61.989 33.568 61.959" tool=mistbrush ink=mist F=[0:0.04 0.5:0.153 1:0.05]
+path "M34.688 62.26 36.526 62.23" tool=mistbrush ink=mist F=[0:0.04 0.5:0.221 1:0.05]
+path "M33.762 66.995 39.396 66.965" tool=mistbrush ink=mist F=[0:0.04 0.5:0.127 1:0.05]
+path "M8.256 66.313 10.356 66.283" tool=mistbrush ink=mist F=[0:0.04 0.5:0.218 1:0.05]
+path "M167.12 70.848 168.416 70.956 170 72" tool=nightbrush ink=night F=[0:0.04 0.5:0.317 1:0.05]
+path "M170 72 171.152 70.128 172.88 69.84" tool=nightbrush ink=night F=[0:0.04 0.5:0.302 1:0.05]
+path "M178.08 61.032 180.294 61.217 183 63" tool=nightbrush ink=night F=[0:0.04 0.5:0.541 1:0.05]
+path "M183 63 184.968 59.802 187.92 59.31" tool=nightbrush ink=night F=[0:0.04 0.5:0.517 1:0.05]
+path "M174.04 65.816 175.372 65.927 177 67" tool=nightbrush ink=night F=[0:0.04 0.5:0.326 1:0.05]
+path "M177 67 178.184 65.076 179.96 64.78" tool=nightbrush ink=night F=[0:0.04 0.5:0.311 1:0.05]
+path "M190.24 61.296 191.032 61.362 192 62" tool=nightbrush ink=night F=[0:0.04 0.5:0.194 1:0.05]
+path "M192 62 192.704 60.856 193.76 60.68" tool=nightbrush ink=night F=[0:0.04 0.5:0.185 1:0.05]
+path "M152.24 73.296 153.032 73.362 154 74" tool=nightbrush ink=night F=[0:0.04 0.5:0.194 1:0.05]
+path "M154 74 154.704 72.856 155.76 72.68" tool=nightbrush ink=night F=[0:0.04 0.5:0.185 1:0.05]
+path "M164.48 68.392 165.164 68.449 166 69" tool=nightbrush ink=night F=[0:0.04 0.5:0.167 1:0.05]
+path "M166 69 166.608 68.012 167.52 67.86" tool=nightbrush ink=night F=[0:0.04 0.5:0.16 1:0.05]
+wait 16s
+
+# Toe joints and the two legs trailing in the wind
+path "M19 77.4 13 75.8 10 76.3" tool=nightbrush ink=night F=[0:0.04 0.5:0.43 1:0.05]
+refill night0x17 night dwell=.45s
+path "M10 76.3 9 76.04" tool=night0x17 ink=night F=0.25
+path "M19 77.4 13 77.4 9 78.44" tool=nightbrush ink=night F=[0:0.04 0.5:0.43 1:0.05]
+path "M9 78.44 8 78.18" tool=night0x17 ink=night F=0.25
+path "M19 77.4 13 79 8 80.58" tool=nightbrush ink=night F=[0:0.04 0.5:0.43 1:0.05]
+path "M8 80.58 7 80.32" tool=night0x17 ink=night F=0.25
+path "M23 76.8 19 77.4 16 75.9" tool=nightbrush ink=night F=[0:0.04 0.5:0.34 1:0.05]
+path "M19 77.4 38 74 51 71.3 76 63" tool=nightbrush ink=night F=[0:0.34 0.25:0.53 0.5:0.44 0.75:0.67 1:0.67]
+refill night0x18 night dwell=.45s
+path "M19.3 77.72 38 74.55 51 71.85 76 63.55" tool=night0x18 ink=night F=0.25
+refill night1x6 night dwell=.45s
+path "M50.975 71.3 51.025 71.3" tool=night1x6 ink=night F=0.25
+refill night1x4 night dwell=.45s
+path "M18.975 77.4 19.025 77.4" tool=night1x4 ink=night F=0.25
+refill night0x14 night dwell=.45s
+path "M19 76.87 19.25 77.9" tool=night0x14 ink=night F=0.25
+path "M20.357 76.627 20.607 77.657" tool=night0x14 ink=night F=0.25
+path "M21.714 76.384 21.964 77.414" tool=night0x14 ink=night F=0.25
+path "M23.071 76.141 23.321 77.171" tool=night0x14 ink=night F=0.25
+path "M24.429 75.899 24.679 76.929" tool=night0x14 ink=night F=0.25
+path "M25.786 75.656 26.036 76.686" tool=night0x14 ink=night F=0.25
+path "M27.143 75.413 27.393 76.443" tool=night0x14 ink=night F=0.25
+path "M28.5 75.17 28.75 76.2" tool=night0x14 ink=night F=0.25
+path "M29.857 74.927 30.107 75.957" tool=night0x14 ink=night F=0.25
+path "M31.214 74.684 31.464 75.714" tool=night0x14 ink=night F=0.25
+path "M32.571 74.441 32.821 75.471" tool=night0x14 ink=night F=0.25
+path "M33.929 74.199 34.179 75.229" tool=night0x14 ink=night F=0.25
+path "M35.286 73.956 35.536 74.986" tool=night0x14 ink=night F=0.25
+path "M36.643 73.713 36.893 74.743" tool=night0x14 ink=night F=0.25
+path "M17 81.4 11 79.8 8 80.3" tool=nightbrush ink=night F=[0:0.04 0.5:0.43 1:0.05]
+path "M8 80.3 7 80.04" tool=night0x17 ink=night F=0.25
+path "M17 81.4 11 81.4 7 82.44" tool=nightbrush ink=night F=[0:0.04 0.5:0.43 1:0.05]
+path "M7 82.44 6 82.18" tool=night0x17 ink=night F=0.25
+path "M17 81.4 11 83 6 84.58" tool=nightbrush ink=night F=[0:0.04 0.5:0.43 1:0.05]
+path "M6 84.58 5 84.32" tool=night0x17 ink=night F=0.25
+path "M21 80.8 17 81.4 14 79.9" tool=nightbrush ink=night F=[0:0.04 0.5:0.34 1:0.05]
+path "M17 81.4 38 77 51 74.2 76 66.1" tool=nightbrush ink=night F=[0:0.34 0.25:0.53 0.5:0.44 0.75:0.67 1:0.67]
+path "M17.3 81.72 38 77.55 51 74.75 76 66.65" tool=night0x18 ink=night F=0.25
+path "M50.975 74.2 51.025 74.2" tool=night1x6 ink=night F=0.25
+path "M16.975 81.4 17.025 81.4" tool=night1x4 ink=night F=0.25
+path "M17 80.87 17.25 81.9" tool=night0x14 ink=night F=0.25
+path "M18.5 80.556 18.75 81.586" tool=night0x14 ink=night F=0.25
+path "M20 80.241 20.25 81.271" tool=night0x14 ink=night F=0.25
+path "M21.5 79.927 21.75 80.957" tool=night0x14 ink=night F=0.25
+path "M23 79.613 23.25 80.643" tool=night0x14 ink=night F=0.25
+path "M24.5 79.299 24.75 80.329" tool=night0x14 ink=night F=0.25
+path "M26 78.984 26.25 80.014" tool=night0x14 ink=night F=0.25
+path "M27.5 78.67 27.75 79.7" tool=night0x14 ink=night F=0.25
+path "M29 78.356 29.25 79.386" tool=night0x14 ink=night F=0.25
+path "M30.5 78.041 30.75 79.071" tool=night0x14 ink=night F=0.25
+path "M32 77.727 32.25 78.757" tool=night0x14 ink=night F=0.25
+path "M33.5 77.413 33.75 78.443" tool=night0x14 ink=night F=0.25
+path "M35 77.099 35.25 78.129" tool=night0x14 ink=night F=0.25
+path "M36.5 76.784 36.75 77.814" tool=night0x14 ink=night F=0.25
+
+# The far wing. Primary feathers receive a pressure swell along the vane.
+refill nightwide night dwell=.45s
+path "M62 49 C54 39.7 30.8 32.13 14 32" tool=nightwide ink=night F=[0:0.12 0.167:0.379 0.333:0.565 0.5:0.654 0.667:0.581 0.833:0.412 1:0.075]
+path "M55.572 41.469 53.198 40.123 50.653 38.838 47.961 37.621 45.142 36.476 42.22 35.411 39.216 34.431 36.153 33.541 33.053 32.749 29.939 32.058 26.831 31.476 23.753 31.009 20.727 30.661 17.776 30.44" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M37.875 34.028 39.875 34.428" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M64.46 48.92 C55.264 37.805 30.454 27.857 13 26.8" tool=nightwide ink=night F=[0:0.12 0.167:0.38 0.333:0.567 0.5:0.656 0.667:0.583 0.833:0.413 1:0.075]
+path "M57.201 40.205 54.607 38.531 51.843 36.917 48.931 35.374 45.895 33.907 42.759 32.526 39.547 31.237 36.282 30.05 32.988 28.972 29.688 28.011 26.406 27.174 23.166 26.471 19.991 25.908 16.906 25.494" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M38.116 30.702 40.116 31.018" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M66.92 48.823 C57.128 35.928 31.647 23.656 14 21.7" tool=nightwide ink=night F=[0:0.12 0.167:0.358 0.333:0.533 0.5:0.617 0.667:0.548 0.833:0.388 1:0.075]
+path "M59.271 38.95 56.578 36.954 53.715 35.019 50.707 33.156 47.577 31.375 44.351 29.684 41.052 28.095 37.705 26.617 34.333 25.26 30.961 24.035 27.613 22.951 24.313 22.018 21.086 21.246 17.955 20.645" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M39.584 27.43 41.584 27.662" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M69.38 48.692 C59.472 34.177 34.073 19.833 16.6 17.1" tool=nightwide ink=night F=[0:0.12 0.167:0.368 0.333:0.548 0.5:0.634 0.667:0.564 0.833:0.399 1:0.075]
+path "M61.695 37.778 58.997 35.493 56.134 33.27 53.128 31.12 50.003 29.056 46.785 27.09 43.496 25.232 40.162 23.496 36.806 21.892 33.452 20.432 30.124 19.129 26.847 17.993 23.644 17.037 20.539 16.273" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M42.034 24.453 44.034 24.6" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M71.84 48.512 C62.146 32.662 37.346 16.691 20.3 13.4" tool=nightwide ink=night F=[0:0.12 0.167:0.373 0.333:0.555 0.5:0.642 0.667:0.571 0.833:0.405 1:0.075]
+path "M64.361 36.767 61.726 34.25 58.928 31.795 55.992 29.418 52.941 27.131 49.798 24.946 46.587 22.878 43.331 20.939 40.055 19.143 36.78 17.503 33.532 16.032 30.334 14.743 27.208 13.649 24.179 12.763" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M45.158 22.008 47.158 22.071" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M74.3 48.27 C65.481 31.045 42.312 13.382 26.2 9.5" tool=nightwide ink=night F=[0:0.12 0.167:0.375 0.333:0.559 0.5:0.647 0.667:0.575 0.833:0.407 1:0.075]
+path "M67.513 35.665 65.071 32.906 62.474 30.212 59.743 27.598 56.9 25.079 53.968 22.668 50.968 20.381 47.923 18.232 44.855 16.236 41.785 14.407 38.735 12.76 35.728 11.31 32.786 10.072 29.93 9.059" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M49.633 19.418 51.633 19.396" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M76.76 47.958 C69.295 29.887 48.511 11.365 33.7 7.3" tool=nightwide ink=night F=[0:0.12 0.167:0.394 0.333:0.586 0.5:0.678 0.667:0.603 0.833:0.427 1:0.075]
+path "M71.018 34.882 68.865 31.988 66.566 29.163 64.138 26.422 61.603 23.779 58.98 21.251 56.29 18.853 53.551 16.599 50.783 14.506 48.007 12.589 45.243 10.862 42.51 9.342 39.828 8.044 37.216 6.983" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M55.089 17.842 57.089 17.737" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M79.22 47.569 C73.349 29.126 55.326 10.486 42 6.6" tool=nightwide ink=night F=[0:0.12 0.167:0.363 0.333:0.541 0.5:0.626 0.667:0.556 0.833:0.394 1:0.075]
+path "M74.699 34.37 72.884 31.436 70.931 28.576 68.856 25.804 66.678 23.136 64.414 20.587 62.08 18.173 59.695 15.91 57.276 13.812 54.839 11.895 52.403 10.174 49.985 8.665 47.601 7.383 45.27 6.343" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M61.036 17.158 63.036 16.968" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M81.68 47.101 C77.313 28.399 61.91 9.819 50 6.2" tool=nightwide ink=night F=[0:0.12 0.167:0.361 0.333:0.538 0.5:0.623 0.667:0.554 0.833:0.392 1:0.075]
+path "M78.314 33.863 76.819 30.911 75.193 28.038 73.453 25.259 71.614 22.589 69.689 20.043 67.695 17.637 65.646 15.386 63.557 13.305 61.443 11.41 59.319 9.715 57.2 8.236 55.1 6.989 53.036 5.988" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M66.799 16.627 68.799 16.353" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M84.14 46.554 C81.157 27.767 68.185 9.519 57.6 6.3" tool=nightwide ink=night F=[0:0.12 0.167:0.376 0.333:0.56 0.5:0.648 0.667:0.576 0.833:0.408 1:0.075]
+path "M81.841 33.404 80.641 30.47 79.319 27.62 77.889 24.869 76.364 22.232 74.755 19.725 73.075 17.362 71.338 15.158 69.556 13.128 67.742 11.287 65.908 9.65 64.068 8.231 62.234 7.046 60.418 6.109" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M86.6 45.934 C85.151 27.174 74.846 9.433 65.7 6.7" tool=nightwide ink=night F=[0:0.12 0.167:0.409 0.333:0.61 0.5:0.706 0.667:0.627 0.833:0.444 1:0.075]
+path "M85.478 32.956 84.603 30.06 83.616 27.256 82.527 24.556 81.346 21.977 80.083 19.531 78.749 17.233 77.353 15.099 75.908 13.141 74.422 11.376 72.905 9.816 71.37 8.476 69.824 7.371 68.28 6.516" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M89.06 45.25 C89.265 26.747 81.815 9.872 74.2 7.8" tool=nightwide ink=night F=[0:0.12 0.167:0.371 0.333:0.552 0.5:0.639 0.667:0.568 0.833:0.402 1:0.075]
+path "M89.204 32.611 88.678 29.801 88.05 27.088 87.325 24.487 86.513 22.012 85.621 19.674 84.657 17.489 83.628 15.47 82.541 13.629 81.406 11.982 80.229 10.541 79.018 9.32 77.781 8.332 76.525 7.591" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M91.52 44.513 C93.169 26.402 88.244 10.606 82 9.3" tool=nightwide ink=night F=[0:0.12 0.167:0.359 0.333:0.534 0.5:0.618 0.667:0.549 0.833:0.389 1:0.075]
+path "M92.775 32.314 92.557 29.616 92.244 27.023 91.842 24.548 91.356 22.204 90.792 20.003 90.154 17.958 89.449 16.08 88.681 14.384 87.857 12.88 86.981 11.582 86.059 10.503 85.097 9.654 84.099 9.048" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M93.98 43.739 C96.863 26.181 94.135 11.717 89.1 11.3" tool=nightwide ink=night F=[0:0.12 0.167:0.386 0.333:0.574 0.5:0.665 0.667:0.591 0.833:0.419 1:0.075]
+path "M96.191 32.098 96.239 29.544 96.199 27.104 96.076 24.788 95.873 22.609 95.594 20.577 95.241 18.704 94.817 17.001 94.328 15.479 93.775 14.15 93.163 13.025 92.494 12.114 91.773 11.43 91.001 10.983" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M96.44 42.942 C100.407 26.274 99.641 13.67 95.7 14.4" tool=nightwide ink=night F=[0:0.12 0.167:0.386 0.333:0.576 0.5:0.666 0.667:0.592 0.833:0.419 1:0.075]
+path "M99.498 32.107 99.781 29.764 99.984 27.545 100.109 25.458 100.158 23.513 100.132 21.72 100.033 20.087 99.863 18.626 99.622 17.344 99.313 16.253 98.937 15.36 98.495 14.676 97.991 14.211 97.424 13.973" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M98.9 42.14 C103.562 26.604 104.145 16.237 101 18.3" tool=nightwide ink=night F=[0:0.12 0.167:0.365 0.333:0.544 0.5:0.629 0.667:0.559 0.833:0.396 1:0.075]
+path "M102.517 32.288 102.958 30.206 103.325 28.256 103.618 26.447 103.839 24.786 103.987 23.281 104.063 21.938 104.067 20.766 103.999 19.772 103.86 18.963 103.65 18.347 103.37 17.931 103.019 17.723 102.599 17.731" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M101.36 41.35 C106.656 27.002 108.496 18.962 106.1 22.4" tool=nightwide ink=night F=[0:0.12 0.167:0.347 0.333:0.517 0.5:0.598 0.667:0.532 0.833:0.377 1:0.075]
+path "M105.492 32.524 106.079 30.712 106.597 29.044 107.047 27.525 107.427 26.159 107.737 24.953 107.975 23.912 108.141 23.04 108.235 22.344 108.255 21.829 108.2 21.5 108.071 21.361 107.865 21.42 107.582 21.68" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M103.82 40.591 C109.45 27.571 112.077 22.078 110.2 27" tool=nightwide ink=night F=[0:0.12 0.167:0.384 0.333:0.572 0.5:0.662 0.667:0.588 0.833:0.417 1:0.075]
+path "M108.247 32.893 108.919 31.38 109.528 30.022 110.072 28.821 110.55 27.78 110.96 26.903 111.3 26.191 111.569 25.648 111.766 25.278 111.888 25.083 111.935 25.065 111.905 25.229 111.796 25.576 111.606 26.111" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M106.28 39.875 C111.854 28.262 114.657 25.435 113 31.9" tool=nightwide ink=night F=[0:0.12 0.167:0.382 0.333:0.569 0.5:0.659 0.667:0.585 0.833:0.415 1:0.075]
+path "M110.714 33.363 111.395 32.165 112.015 31.132 112.574 30.265 113.069 29.565 113.499 29.031 113.862 28.665 114.156 28.466 114.38 28.436 114.532 28.575 114.61 28.884 114.612 29.362 114.537 30.011 114.382 30.831" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M108.74 39.218 C114.018 28.633 116.62 27.882 115 35.6" tool=nightwide ink=night F=[0:0.12 0.167:0.338 0.333:0.503 0.5:0.583 0.667:0.518 0.833:0.367 1:0.075]
+path "M113.005 33.613 113.646 32.654 114.229 31.871 114.753 31.26 115.216 30.822 115.617 30.555 115.954 30.458 116.225 30.528 116.43 30.766 116.566 31.168 116.632 31.734 116.625 32.463 116.546 33.353 116.391 34.402" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M75 55 75.247 54.418 75.021 53.686 74.369 52.826 73.338 51.858 71.977 50.803 70.333 49.682 68.453 48.517 66.385 47.328 64.177 46.137 61.877 44.964 59.531 43.831 57.188 42.759 54.896 41.768 52.701 40.879 50.652 40.115 48.796 39.495 47.181 39.041 45.854 38.774" tool=nightbrush ink=night F=[0:0.04 0.5:0.48 1:0.05]
+path "M45.854 38.774 45.956 38.732 46.09 38.705 46.255 38.694 46.446 38.698 46.659 38.718 46.892 38.752 47.139 38.801 47.399 38.865 47.667 38.943 47.94 39.035 48.213 39.142 48.484 39.263 48.749 39.398 49.004 39.546 49.246 39.708 49.47 39.884 49.675 40.072 49.854 40.274" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M73.739 52.858 75.089 50.458" tool=reedbrush ink=reed F=[0:0.04 0.5:0.188 1:0.05]
+path "M69.971 50.955 71.071 48.555" tool=reedbrush ink=reed F=[0:0.04 0.5:0.2 1:0.05]
+path "M66.203 49.052 67.053 46.652" tool=reedbrush ink=reed F=[0:0.04 0.5:0.202 1:0.05]
+path "M62.435 47.148 63.035 44.748" tool=reedbrush ink=reed F=[0:0.04 0.5:0.179 1:0.05]
+path "M58.666 45.245 59.016 42.845" tool=reedbrush ink=reed F=[0:0.04 0.5:0.12 1:0.05]
+path "M54.898 43.342 54.998 40.942" tool=reedbrush ink=reed F=[0:0.04 0.5:0.108 1:0.05]
+path "M76.722 54.556 76.964 53.956 76.721 53.176 76.042 52.238 74.977 51.169 73.574 49.994 71.883 48.737 69.953 47.423 67.832 46.078 65.569 44.726 63.213 43.393 60.814 42.104 58.421 40.883 56.082 39.755 53.846 38.747 51.762 37.881 49.88 37.185 48.248 36.682 46.915 36.397" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M46.915 36.397 47.016 36.355 47.151 36.329 47.316 36.318 47.506 36.322 47.72 36.341 47.952 36.375 48.2 36.424 48.46 36.488 48.728 36.566 49 36.659 49.274 36.765 49.545 36.886 49.81 37.021 50.065 37.169 50.306 37.331 50.531 37.507 50.735 37.696 50.915 37.897" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M75.412 52.269 76.762 49.869" tool=reedbrush ink=reed F=[0:0.04 0.5:0.216 1:0.05]
+path "M71.561 50.124 72.661 47.724" tool=reedbrush ink=reed F=[0:0.04 0.5:0.217 1:0.05]
+path "M67.71 47.979 68.56 45.579" tool=reedbrush ink=reed F=[0:0.04 0.5:0.164 1:0.05]
+path "M63.859 45.834 64.459 43.434" tool=reedbrush ink=reed F=[0:0.04 0.5:0.191 1:0.05]
+path "M60.008 43.69 60.358 41.29" tool=reedbrush ink=reed F=[0:0.04 0.5:0.197 1:0.05]
+path "M56.157 41.545 56.257 39.145" tool=reedbrush ink=reed F=[0:0.04 0.5:0.176 1:0.05]
+path "M78.444 54.111 78.662 53.481 78.352 52.613 77.568 51.538 76.364 50.289 74.796 48.898 72.917 47.397 70.783 45.818 68.447 44.193 65.963 42.555 63.388 40.935 60.774 39.366 58.176 37.879 55.649 36.508 53.248 35.283 51.026 34.238 49.038 33.404 47.339 32.813 45.982 32.498" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M45.982 32.498 46.084 32.456 46.218 32.429 46.383 32.418 46.574 32.422 46.787 32.441 47.019 32.476 47.267 32.525 47.527 32.588 47.795 32.667 48.067 32.759 48.341 32.866 48.612 32.987 48.877 33.122 49.132 33.27 49.374 33.432 49.598 33.607 49.802 33.796 49.982 33.998" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M76.935 51.565 78.285 49.165" tool=reedbrush ink=reed F=[0:0.04 0.5:0.188 1:0.05]
+path "M72.752 48.988 73.852 46.588" tool=reedbrush ink=reed F=[0:0.04 0.5:0.176 1:0.05]
+path "M68.569 46.412 69.419 44.012" tool=reedbrush ink=reed F=[0:0.04 0.5:0.163 1:0.05]
+path "M64.386 43.835 64.986 41.435" tool=reedbrush ink=reed F=[0:0.04 0.5:0.203 1:0.05]
+path "M60.204 41.259 60.554 38.859" tool=reedbrush ink=reed F=[0:0.04 0.5:0.204 1:0.05]
+path "M56.021 38.682 56.121 36.282" tool=reedbrush ink=reed F=[0:0.04 0.5:0.173 1:0.05]
+path "M80.167 53.667 80.38 53.012 80.057 52.074 79.254 50.89 78.025 49.498 76.427 47.936 74.514 46.241 72.342 44.451 69.966 42.604 67.443 40.738 64.827 38.891 62.174 37.099 59.539 35.402 56.978 33.837 54.546 32.441 52.299 31.253 50.291 30.31 48.58 29.649 47.219 29.31" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M47.219 29.31 47.32 29.268 47.455 29.241 47.62 29.23 47.81 29.234 48.024 29.253 48.256 29.287 48.504 29.336 48.764 29.4 49.032 29.478 49.304 29.571 49.578 29.678 49.849 29.799 50.114 29.933 50.369 30.082 50.61 30.244 50.835 30.419 51.039 30.608 51.219 30.81" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M78.621 50.915 79.971 48.515" tool=reedbrush ink=reed F=[0:0.04 0.5:0.189 1:0.05]
+path "M74.377 47.995 75.477 45.595" tool=reedbrush ink=reed F=[0:0.04 0.5:0.203 1:0.05]
+path "M70.134 45.076 70.984 42.676" tool=reedbrush ink=reed F=[0:0.04 0.5:0.201 1:0.05]
+path "M65.89 42.156 66.49 39.756" tool=reedbrush ink=reed F=[0:0.04 0.5:0.208 1:0.05]
+path "M61.647 39.236 61.997 36.836" tool=reedbrush ink=reed F=[0:0.04 0.5:0.12 1:0.05]
+path "M57.403 36.317 57.503 33.917" tool=reedbrush ink=reed F=[0:0.04 0.5:0.14 1:0.05]
+path "M81.889 53.222 82.116 52.554 81.83 51.577 81.086 50.333 79.935 48.861 78.429 47.203 76.621 45.4 74.563 43.493 72.308 41.523 69.907 39.53 67.415 37.555 64.882 35.641 62.361 33.826 59.905 32.153 57.565 30.662 55.395 29.394 53.447 28.39 51.773 27.691 50.426 27.337" tool=nightbrush ink=night F=[0:0.04 0.5:0.48 1:0.05]
+path "M50.426 27.337 50.527 27.295 50.662 27.269 50.826 27.257 51.017 27.262 51.231 27.281 51.463 27.315 51.711 27.364 51.971 27.428 52.238 27.506 52.511 27.599 52.785 27.705 53.056 27.826 53.32 27.961 53.575 28.109 53.817 28.271 54.042 28.447 54.246 28.635 54.426 28.837" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M80.454 50.356 81.804 47.956" tool=reedbrush ink=reed F=[0:0.04 0.5:0.217 1:0.05]
+path "M76.396 47.245 77.496 44.845" tool=reedbrush ink=reed F=[0:0.04 0.5:0.216 1:0.05]
+path "M72.338 44.135 73.188 41.735" tool=reedbrush ink=reed F=[0:0.04 0.5:0.156 1:0.05]
+path "M68.281 41.024 68.881 38.624" tool=reedbrush ink=reed F=[0:0.04 0.5:0.129 1:0.05]
+path "M64.223 37.913 64.573 35.513" tool=reedbrush ink=reed F=[0:0.04 0.5:0.147 1:0.05]
+path "M60.165 34.803 60.265 32.403" tool=reedbrush ink=reed F=[0:0.04 0.5:0.208 1:0.05]
+path "M83.611 52.778 83.852 52.088 83.608 51.051 82.927 49.711 81.859 48.114 80.454 46.306 78.759 44.334 76.824 42.243 74.699 40.078 72.432 37.886 70.072 35.713 67.669 33.604 65.271 31.605 62.928 29.763 60.689 28.122 58.603 26.729 56.719 25.63 55.086 24.87 53.752 24.495" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M53.752 24.495 53.854 24.453 53.988 24.426 54.153 24.415 54.344 24.419 54.557 24.439 54.79 24.473 55.037 24.522 55.297 24.586 55.565 24.664 55.838 24.756 56.111 24.863 56.382 24.984 56.647 25.119 56.902 25.267 57.144 25.429 57.368 25.605 57.573 25.793 57.752 25.995" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M82.297 49.732 83.647 47.332" tool=reedbrush ink=reed F=[0:0.04 0.5:0.19 1:0.05]
+path "M78.439 46.321 79.539 43.921" tool=reedbrush ink=reed F=[0:0.04 0.5:0.191 1:0.05]
+path "M74.582 42.911 75.432 40.511" tool=reedbrush ink=reed F=[0:0.04 0.5:0.109 1:0.05]
+path "M70.725 39.501 71.325 37.101" tool=reedbrush ink=reed F=[0:0.04 0.5:0.147 1:0.05]
+path "M66.867 36.09 67.217 33.69" tool=reedbrush ink=reed F=[0:0.04 0.5:0.119 1:0.05]
+path "M63.01 32.68 63.11 30.28" tool=reedbrush ink=reed F=[0:0.04 0.5:0.184 1:0.05]
+path "M85.333 52.333 85.597 51.629 85.417 50.55 84.837 49.144 83.902 47.462 82.655 45.551 81.14 43.463 79.4 41.245 77.48 38.947 75.424 36.619 73.275 34.309 71.077 32.067 68.875 29.942 66.711 27.983 64.631 26.239 62.677 24.76 60.894 23.595 59.325 22.794 58.014 22.404" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M58.014 22.404 58.116 22.362 58.25 22.336 58.415 22.325 58.606 22.329 58.819 22.348 59.051 22.382 59.299 22.431 59.559 22.495 59.827 22.573 60.099 22.666 60.373 22.772 60.644 22.893 60.909 23.028 61.164 23.176 61.406 23.338 61.63 23.514 61.834 23.703 62.014 23.904" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M84.209 49.164 85.559 46.764" tool=reedbrush ink=reed F=[0:0.04 0.5:0.153 1:0.05]
+path "M80.67 45.548 81.77 43.148" tool=reedbrush ink=reed F=[0:0.04 0.5:0.158 1:0.05]
+path "M77.13 41.931 77.98 39.531" tool=reedbrush ink=reed F=[0:0.04 0.5:0.179 1:0.05]
+path "M73.59 38.315 74.19 35.915" tool=reedbrush ink=reed F=[0:0.04 0.5:0.149 1:0.05]
+path "M70.05 34.699 70.4 32.299" tool=reedbrush ink=reed F=[0:0.04 0.5:0.127 1:0.05]
+path "M66.51 31.083 66.61 28.683" tool=reedbrush ink=reed F=[0:0.04 0.5:0.117 1:0.05]
+path "M87.056 51.889 87.339 51.169 87.217 50.043 86.727 48.565 85.91 46.788 84.804 44.765 83.448 42.548 81.883 40.191 80.146 37.747 78.278 35.268 76.316 32.807 74.302 30.418 72.273 28.154 70.27 26.067 68.33 24.21 66.494 22.637 64.801 21.4 63.29 20.552 62 20.147" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M62 20.147 62.101 20.105 62.236 20.078 62.4 20.067 62.591 20.071 62.804 20.09 63.037 20.124 63.285 20.173 63.544 20.237 63.812 20.315 64.085 20.408 64.358 20.515 64.629 20.636 64.894 20.77 65.149 20.919 65.391 21.081 65.616 21.256 65.82 21.445 66 21.647" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M86.101 48.583 87.451 46.183" tool=reedbrush ink=reed F=[0:0.04 0.5:0.151 1:0.05]
+path "M82.844 44.74 83.944 42.34" tool=reedbrush ink=reed F=[0:0.04 0.5:0.105 1:0.05]
+path "M79.587 40.898 80.437 38.498" tool=reedbrush ink=reed F=[0:0.04 0.5:0.208 1:0.05]
+path "M76.33 37.055 76.93 34.655" tool=reedbrush ink=reed F=[0:0.04 0.5:0.176 1:0.05]
+path "M73.073 33.212 73.423 30.812" tool=reedbrush ink=reed F=[0:0.04 0.5:0.136 1:0.05]
+path "M69.816 29.369 69.916 26.969" tool=reedbrush ink=reed F=[0:0.04 0.5:0.127 1:0.05]
+path "M88.778 51.444 89.099 50.728 89.085 49.613 88.764 48.153 88.169 46.398 87.328 44.401 86.273 42.214 85.033 39.89 83.641 37.48 82.125 35.036 80.516 32.611 78.846 30.257 77.144 28.025 75.44 25.968 73.766 24.138 72.152 22.587 70.628 21.367 69.224 20.53 67.972 20.128" tool=nightbrush ink=night F=[0:0.04 0.5:0.48 1:0.05]
+path "M67.972 20.128 68.073 20.086 68.208 20.06 68.372 20.048 68.563 20.053 68.776 20.072 69.009 20.106 69.257 20.155 69.516 20.219 69.784 20.297 70.057 20.39 70.33 20.496 70.601 20.617 70.866 20.752 71.121 20.9 71.363 21.062 71.588 21.238 71.792 21.426 71.972 21.628" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M88.142 48.171 89.492 45.771" tool=reedbrush ink=reed F=[0:0.04 0.5:0.125 1:0.05]
+path "M85.417 44.381 86.517 41.981" tool=reedbrush ink=reed F=[0:0.04 0.5:0.158 1:0.05]
+path "M82.691 40.592 83.541 38.192" tool=reedbrush ink=reed F=[0:0.04 0.5:0.124 1:0.05]
+path "M79.965 36.802 80.565 34.402" tool=reedbrush ink=reed F=[0:0.04 0.5:0.22 1:0.05]
+path "M77.239 33.013 77.589 30.613" tool=reedbrush ink=reed F=[0:0.04 0.5:0.204 1:0.05]
+path "M74.514 29.223 74.614 26.823" tool=reedbrush ink=reed F=[0:0.04 0.5:0.203 1:0.05]
+path "M90.5 51 90.855 50.288 90.935 49.185 90.763 47.744 90.362 46.014 89.755 44.047 88.964 41.895 88.012 39.607 86.921 37.236 85.716 34.832 84.418 32.447 83.05 30.132 81.635 27.937 80.195 25.914 78.754 24.114 77.335 22.588 75.959 21.387 74.651 20.562 73.432 20.165" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M73.432 20.165 73.533 20.122 73.668 20.096 73.832 20.085 74.023 20.089 74.236 20.108 74.469 20.142 74.717 20.191 74.976 20.255 75.244 20.333 75.517 20.426 75.79 20.533 76.061 20.653 76.326 20.788 76.581 20.937 76.823 21.099 77.048 21.274 77.252 21.463 77.432 21.665" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M90.145 47.762 91.495 45.362" tool=reedbrush ink=reed F=[0:0.04 0.5:0.152 1:0.05]
+path "M87.886 44.033 88.986 41.633" tool=reedbrush ink=reed F=[0:0.04 0.5:0.205 1:0.05]
+path "M85.628 40.303 86.478 37.903" tool=reedbrush ink=reed F=[0:0.04 0.5:0.171 1:0.05]
+path "M83.369 36.574 83.969 34.174" tool=reedbrush ink=reed F=[0:0.04 0.5:0.152 1:0.05]
+path "M81.111 32.845 81.461 30.445" tool=reedbrush ink=reed F=[0:0.04 0.5:0.142 1:0.05]
+path "M78.852 29.115 78.952 26.715" tool=reedbrush ink=reed F=[0:0.04 0.5:0.119 1:0.05]
+path "M92.222 50.556 92.612 49.848 92.789 48.759 92.771 47.338 92.57 45.635 92.203 43.701 91.683 41.585 91.027 39.338 90.248 37.009 89.361 34.649 88.382 32.307 87.326 30.033 86.206 27.879 85.039 25.892 83.838 24.125 82.619 22.626 81.396 21.446 80.185 20.634 79 20.242" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M79 20.242 79.102 20.199 79.236 20.173 79.401 20.162 79.592 20.166 79.805 20.185 80.037 20.219 80.285 20.268 80.545 20.332 80.813 20.41 81.085 20.503 81.359 20.61 81.63 20.731 81.895 20.865 82.15 21.014 82.392 21.176 82.616 21.351 82.82 21.54 83 21.742" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M92.156 47.357 93.506 44.957" tool=reedbrush ink=reed F=[0:0.04 0.5:0.103 1:0.05]
+path "M90.378 43.693 91.478 41.293" tool=reedbrush ink=reed F=[0:0.04 0.5:0.109 1:0.05]
+path "M88.6 40.029 89.45 37.629" tool=reedbrush ink=reed F=[0:0.04 0.5:0.174 1:0.05]
+path "M86.822 36.364 87.422 33.964" tool=reedbrush ink=reed F=[0:0.04 0.5:0.202 1:0.05]
+path "M85.045 32.7 85.395 30.3" tool=reedbrush ink=reed F=[0:0.04 0.5:0.157 1:0.05]
+path "M83.267 29.036 83.367 26.636" tool=reedbrush ink=reed F=[0:0.04 0.5:0.16 1:0.05]
+path "M93.944 50.111 94.366 49.404 94.636 48.317 94.763 46.9 94.752 45.202 94.612 43.274 94.35 41.164 93.973 38.924 93.488 36.602 92.904 34.249 92.227 31.915 91.465 29.649 90.626 27.501 89.715 25.521 88.742 23.759 87.713 22.265 86.635 21.089 85.516 20.279 84.364 19.887" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M84.364 19.887 84.465 19.845 84.6 19.819 84.765 19.808 84.955 19.812 85.169 19.831 85.401 19.865 85.649 19.914 85.909 19.978 86.177 20.056 86.449 20.149 86.723 20.256 86.994 20.376 87.258 20.511 87.514 20.659 87.755 20.821 87.98 20.997 88.184 21.186 88.364 21.387" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M94.151 46.919 95.501 44.519" tool=reedbrush ink=reed F=[0:0.04 0.5:0.207 1:0.05]
+path "M92.828 43.266 93.928 40.866" tool=reedbrush ink=reed F=[0:0.04 0.5:0.156 1:0.05]
+path "M91.506 39.613 92.356 37.213" tool=reedbrush ink=reed F=[0:0.04 0.5:0.175 1:0.05]
+path "M90.183 35.96 90.783 33.56" tool=reedbrush ink=reed F=[0:0.04 0.5:0.106 1:0.05]
+path "M88.861 32.308 89.211 29.908" tool=reedbrush ink=reed F=[0:0.04 0.5:0.159 1:0.05]
+path "M87.538 28.655 87.638 26.255" tool=reedbrush ink=reed F=[0:0.04 0.5:0.208 1:0.05]
+path "M95.667 49.667 96.119 48.963 96.475 47.884 96.735 46.479 96.901 44.797 96.972 42.888 96.949 40.801 96.832 38.584 96.622 36.288 96.318 33.961 95.922 31.652 95.434 29.411 94.854 27.287 94.183 25.329 93.42 23.587 92.568 22.109 91.625 20.945 90.592 20.144 89.47 19.754" tool=nightbrush ink=night F=[0:0.04 0.5:0.48 1:0.05]
+path "M89.47 19.754 89.571 19.712 89.706 19.686 89.87 19.675 90.061 19.679 90.274 19.698 90.507 19.732 90.755 19.781 91.014 19.845 91.282 19.923 91.555 20.016 91.828 20.123 92.099 20.243 92.364 20.378 92.619 20.526 92.861 20.688 93.086 20.864 93.29 21.053 93.47 21.254" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M96.127 46.498 97.477 44.098" tool=reedbrush ink=reed F=[0:0.04 0.5:0.203 1:0.05]
+path "M95.227 42.884 96.327 40.484" tool=reedbrush ink=reed F=[0:0.04 0.5:0.123 1:0.05]
+path "M94.328 39.27 95.178 36.87" tool=reedbrush ink=reed F=[0:0.04 0.5:0.131 1:0.05]
+path "M93.428 35.656 94.028 33.256" tool=reedbrush ink=reed F=[0:0.04 0.5:0.191 1:0.05]
+path "M92.528 32.042 92.878 29.642" tool=reedbrush ink=reed F=[0:0.04 0.5:0.107 1:0.05]
+path "M91.629 28.428 91.729 26.028" tool=reedbrush ink=reed F=[0:0.04 0.5:0.134 1:0.05]
+path "M97.389 49.222 97.87 48.529 98.307 47.481 98.696 46.124 99.03 44.505 99.302 42.671 99.506 40.669 99.636 38.545 99.686 36.346 99.65 34.119 99.521 31.91 99.294 29.767 98.961 27.736 98.517 25.863 97.956 24.196 97.271 22.781 96.456 21.665 95.505 20.894 94.412 20.516" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M94.412 20.516 94.513 20.473 94.648 20.447 94.812 20.436 95.003 20.44 95.216 20.459 95.449 20.493 95.696 20.542 95.956 20.606 96.224 20.684 96.497 20.777 96.77 20.884 97.041 21.004 97.306 21.139 97.561 21.288 97.803 21.45 98.027 21.625 98.232 21.814 98.412 22.016" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M98.091 46.144 99.441 43.744" tool=reedbrush ink=reed F=[0:0.04 0.5:0.124 1:0.05]
+path "M97.593 42.681 98.693 40.281" tool=reedbrush ink=reed F=[0:0.04 0.5:0.212 1:0.05]
+path "M97.096 39.218 97.946 36.818" tool=reedbrush ink=reed F=[0:0.04 0.5:0.16 1:0.05]
+path "M96.599 35.754 97.199 33.354" tool=reedbrush ink=reed F=[0:0.04 0.5:0.158 1:0.05]
+path "M96.102 32.291 96.452 29.891" tool=reedbrush ink=reed F=[0:0.04 0.5:0.139 1:0.05]
+path "M95.605 28.828 95.705 26.428" tool=reedbrush ink=reed F=[0:0.04 0.5:0.135 1:0.05]
+path "M99.111 48.778 99.618 48.107 100.13 47.123 100.634 45.866 101.12 44.378 101.574 42.702 101.984 40.878 102.338 38.947 102.624 36.952 102.83 34.935 102.943 32.935 102.952 30.996 102.843 29.158 102.605 27.464 102.226 25.954 101.693 24.67 100.994 23.654 100.117 22.947 99.049 22.591" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M99.049 22.591 99.151 22.549 99.285 22.523 99.45 22.512 99.64 22.516 99.854 22.535 100.086 22.569 100.334 22.618 100.594 22.682 100.862 22.76 101.134 22.853 101.408 22.959 101.679 23.08 101.944 23.215 102.199 23.363 102.44 23.525 102.665 23.701 102.869 23.89 103.049 24.091" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M100.031 45.889 101.381 43.489" tool=reedbrush ink=reed F=[0:0.04 0.5:0.125 1:0.05]
+path "M99.899 42.74 100.999 40.34" tool=reedbrush ink=reed F=[0:0.04 0.5:0.145 1:0.05]
+path "M99.766 39.592 100.616 37.192" tool=reedbrush ink=reed F=[0:0.04 0.5:0.129 1:0.05]
+path "M99.633 36.444 100.233 34.044" tool=reedbrush ink=reed F=[0:0.04 0.5:0.205 1:0.05]
+path "M99.501 33.296 99.851 30.896" tool=reedbrush ink=reed F=[0:0.04 0.5:0.176 1:0.05]
+path "M99.368 30.147 99.468 27.747" tool=reedbrush ink=reed F=[0:0.04 0.5:0.187 1:0.05]
+path "M100.833 48.333 101.358 47.681 101.922 46.749 102.509 45.574 103.101 44.194 103.684 42.646 104.239 40.967 104.751 39.195 105.204 37.366 105.58 35.519 105.864 33.691 106.039 31.918 106.088 30.238 105.995 28.689 105.744 27.308 105.318 26.131 104.701 25.197 103.876 24.543 102.827 24.205" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M102.827 24.205 102.928 24.163 103.063 24.136 103.227 24.125 103.418 24.129 103.632 24.149 103.864 24.183 104.112 24.232 104.372 24.296 104.639 24.374 104.912 24.466 105.186 24.573 105.457 24.694 105.721 24.829 105.976 24.977 106.218 25.139 106.443 25.314 106.647 25.503 106.827 25.705" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M101.908 45.599 103.258 43.199" tool=reedbrush ink=reed F=[0:0.04 0.5:0.107 1:0.05]
+path "M102.032 42.708 103.132 40.308" tool=reedbrush ink=reed F=[0:0.04 0.5:0.122 1:0.05]
+path "M102.156 39.817 103.006 37.417" tool=reedbrush ink=reed F=[0:0.04 0.5:0.164 1:0.05]
+path "M102.28 36.926 102.88 34.526" tool=reedbrush ink=reed F=[0:0.04 0.5:0.213 1:0.05]
+path "M102.405 34.035 102.755 31.635" tool=reedbrush ink=reed F=[0:0.04 0.5:0.124 1:0.05]
+path "M102.529 31.144 102.629 28.744" tool=reedbrush ink=reed F=[0:0.04 0.5:0.135 1:0.05]
+path "M102.556 47.889 103.098 47.255 103.71 46.375 104.373 45.282 105.065 44.009 105.767 42.589 106.457 41.055 107.116 39.441 107.723 37.779 108.258 36.102 108.701 34.444 109.03 32.838 109.227 31.316 109.269 29.912 109.137 28.659 108.811 27.59 108.27 26.737 107.493 26.135 106.461 25.816" tool=nightbrush ink=night F=[0:0.04 0.5:0.48 1:0.05]
+path "M106.461 25.816 106.563 25.773 106.697 25.747 106.862 25.736 107.053 25.74 107.266 25.759 107.498 25.793 107.746 25.842 108.006 25.906 108.274 25.984 108.546 26.077 108.82 26.184 109.091 26.305 109.356 26.439 109.611 26.588 109.853 26.75 110.077 26.925 110.281 27.114 110.461 27.316" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M103.773 45.308 105.123 42.908" tool=reedbrush ink=reed F=[0:0.04 0.5:0.202 1:0.05]
+path "M104.137 42.674 105.237 40.274" tool=reedbrush ink=reed F=[0:0.04 0.5:0.114 1:0.05]
+path "M104.5 40.04 105.35 37.64" tool=reedbrush ink=reed F=[0:0.04 0.5:0.187 1:0.05]
+path "M104.863 37.406 105.463 35.006" tool=reedbrush ink=reed F=[0:0.04 0.5:0.109 1:0.05]
+path "M105.226 34.772 105.576 32.372" tool=reedbrush ink=reed F=[0:0.04 0.5:0.176 1:0.05]
+path "M105.59 32.138 105.69 29.738" tool=reedbrush ink=reed F=[0:0.04 0.5:0.139 1:0.05]
+path "M104.278 47.444 104.829 46.838 105.466 46.036 106.169 45.066 106.913 43.954 107.676 42.727 108.437 41.411 109.173 40.034 109.86 38.622 110.478 37.202 111.003 35.8 111.413 34.444 111.685 33.159 111.798 31.974 111.728 30.913 111.454 30.005 110.952 29.275 110.201 28.751 109.178 28.46" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M109.178 28.46 109.279 28.418 109.414 28.391 109.578 28.38 109.769 28.384 109.983 28.403 110.215 28.438 110.463 28.487 110.723 28.55 110.991 28.629 111.263 28.721 111.537 28.828 111.808 28.949 112.072 29.083 112.328 29.232 112.569 29.394 112.794 29.569 112.998 29.758 113.178 29.96" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M105.57 45.096 106.92 42.696" tool=reedbrush ink=reed F=[0:0.04 0.5:0.212 1:0.05]
+path "M106.058 42.848 107.158 40.448" tool=reedbrush ink=reed F=[0:0.04 0.5:0.18 1:0.05]
+path "M106.545 40.599 107.395 38.199" tool=reedbrush ink=reed F=[0:0.04 0.5:0.178 1:0.05]
+path "M107.033 38.351 107.633 35.951" tool=reedbrush ink=reed F=[0:0.04 0.5:0.132 1:0.05]
+path "M107.52 36.103 107.87 33.703" tool=reedbrush ink=reed F=[0:0.04 0.5:0.118 1:0.05]
+path "M108.008 33.855 108.108 31.455" tool=reedbrush ink=reed F=[0:0.04 0.5:0.143 1:0.05]
+path "M106 47 106.556 46.413 107.209 45.669 107.934 44.787 108.709 43.792 109.509 42.705 110.311 41.548 111.091 40.343 111.827 39.112 112.493 37.877 113.066 36.662 113.524 35.487 113.841 34.374 113.995 33.346 113.962 32.426 113.718 31.634 113.24 30.994 112.503 30.527 111.486 30.255" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M111.486 30.255 111.587 30.213 111.721 30.186 111.886 30.175 112.077 30.179 112.29 30.199 112.523 30.233 112.77 30.282 113.03 30.346 113.298 30.424 113.571 30.516 113.844 30.623 114.115 30.744 114.38 30.879 114.635 31.027 114.877 31.189 115.101 31.364 115.306 31.553 115.486 31.755" tool=nightbrush ink=night F=[0:0.04 0.5:0.19 1:0.05]
+path "M107.336 44.819 108.686 42.419" tool=reedbrush ink=reed F=[0:0.04 0.5:0.114 1:0.05]
+path "M107.897 42.851 108.997 40.451" tool=reedbrush ink=reed F=[0:0.04 0.5:0.179 1:0.05]
+path "M108.458 40.883 109.308 38.483" tool=reedbrush ink=reed F=[0:0.04 0.5:0.22 1:0.05]
+path "M109.018 38.915 109.618 36.515" tool=reedbrush ink=reed F=[0:0.04 0.5:0.157 1:0.05]
+path "M109.579 36.947 109.929 34.547" tool=reedbrush ink=reed F=[0:0.04 0.5:0.209 1:0.05]
+path "M110.14 34.978 110.24 32.578" tool=reedbrush ink=reed F=[0:0.04 0.5:0.163 1:0.05]
+path "M89 53.8 C78.8 48.26 52.82 47.914 35 52" tool=nightwide ink=night F=[0:0.12 0.167:0.338 0.333:0.504 0.5:0.583 0.667:0.518 0.833:0.367 1:0.075]
+path "M90 55.4 C80.31 50.616 55.129 50.804 37.7 54.82" tool=nightwide ink=night F=[0:0.12 0.167:0.331 0.333:0.493 0.5:0.57 0.667:0.507 0.833:0.359 1:0.075]
+path "M91 57 C81.82 52.972 57.438 53.695 40.4 57.64" tool=nightwide ink=night F=[0:0.12 0.167:0.323 0.333:0.482 0.5:0.557 0.667:0.495 0.833:0.351 1:0.075]
+path "M92 58.6 C83.33 55.328 59.747 56.585 43.1 60.46" tool=nightwide ink=night F=[0:0.12 0.167:0.316 0.333:0.47 0.5:0.544 0.667:0.484 0.833:0.343 1:0.075]
+path "M93 60.2 C84.84 57.684 62.056 59.476 45.8 63.28" tool=nightwide ink=night F=[0:0.12 0.167:0.308 0.333:0.459 0.5:0.531 0.667:0.472 0.833:0.335 1:0.075]
+path "M94 61.8 C86.35 60.04 64.365 62.366 48.5 66.1" tool=nightwide ink=night F=[0:0.12 0.167:0.301 0.333:0.448 0.5:0.518 0.667:0.461 0.833:0.326 1:0.075]
+path "M95 63.4 C87.86 62.396 66.674 65.256 51.2 68.92" tool=nightwide ink=night F=[0:0.12 0.167:0.293 0.333:0.437 0.5:0.505 0.667:0.449 0.833:0.318 1:0.075]
+path "M79 59 62 57 50 59" tool=nightbrush ink=night F=[0:0.04 0.5:0.35 1:0.05]
+path "M79 59.84 65 58.65 53 60.65" tool=nightbrush ink=night F=[0:0.04 0.5:0.35 1:0.05]
+path "M79 60.68 68 60.3 56 62.3" tool=nightbrush ink=night F=[0:0.04 0.5:0.35 1:0.05]
+path "M79 61.52 71 61.95 59 63.95" tool=nightbrush ink=night F=[0:0.04 0.5:0.35 1:0.05]
+path "M79 62.36 74 63.6 62 65.6" tool=nightbrush ink=night F=[0:0.04 0.5:0.35 1:0.05]
+path "M79 63.2 77 65.25 65 67.25" tool=nightbrush ink=night F=[0:0.04 0.5:0.35 1:0.05]
+path "M79 64.04 80 66.9 68 68.9" tool=nightbrush ink=night F=[0:0.04 0.5:0.35 1:0.05]
+refill night0x36 night dwell=.45s
+path "M42 67 Q50 69 67 68 C76 69 83 63 96 68" tool=night0x36 ink=night F=0.25
+refill night0x44 night dwell=.45s
+path "M104 42 Q110 50 112 51 C130 52 144 44 156 44 C161 39.5 166 37 172 40.5" tool=night0x44 ink=night F=0.25
+path "M48 68.0 Q80 71.0 89 64.0" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M50 68.52 Q81 71.27 90 64.36" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M52 69.04 Q82 71.54 91 64.72" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M54 69.56 Q83 71.81 92 65.08" tool=nightbrush ink=night F=[0:0.04 0.5:0.36 1:0.05]
+path "M54.813 60.295 56.813 59.587 58.685 58.848" tool=mistbrush ink=mist F=[0:0.04 0.5:0.124 1:0.05]
+path "M78.912 60.903 80.912 61.549 84.525 60.733" tool=nightbrush ink=night F=[0:0.04 0.5:0.13 1:0.05]
+path "M98.571 53.982 100.571 55.038 103.007 52.736" tool=reedbrush ink=reed F=[0:0.04 0.5:0.178 1:0.05]
+path "M88.689 52.311 90.689 52.579 95.216 50.505" tool=nightbrush ink=night F=[0:0.04 0.5:0.164 1:0.05]
+path "M56.489 60.624 58.489 61.255 63.81 59.541" tool=mistbrush ink=mist F=[0:0.04 0.5:0.266 1:0.05]
+path "M72.717 55.021 74.717 56.242 79.52 54.356" tool=mistbrush ink=mist F=[0:0.04 0.5:0.124 1:0.05]
+path "M86.023 55.425 88.023 54.64 89.647 52.503" tool=mistbrush ink=mist F=[0:0.04 0.5:0.197 1:0.05]
+path "M88.613 58.611 90.613 58.308 94.57 57.371" tool=nightbrush ink=night F=[0:0.04 0.5:0.274 1:0.05]
+path "M85.147 51.632 87.147 52.469 91.224 50.886" tool=mistbrush ink=mist F=[0:0.04 0.5:0.112 1:0.05]
+path "M67.501 55.015 69.501 55.622 72.293 54.439" tool=mistbrush ink=mist F=[0:0.04 0.5:0.23 1:0.05]
+path "M64.509 62.311 66.509 63.511 71.766 62.903" tool=reedbrush ink=reed F=[0:0.04 0.5:0.262 1:0.05]
+path "M88.151 61.713 90.151 61.003 93.94 58.68" tool=mistbrush ink=mist F=[0:0.04 0.5:0.216 1:0.05]
+path "M67.064 60.325 69.064 60.887 70.367 58.405" tool=reedbrush ink=reed F=[0:0.04 0.5:0.205 1:0.05]
+path "M76.056 59.756 78.056 59.801 80.502 57.886" tool=nightbrush ink=night F=[0:0.04 0.5:0.217 1:0.05]
+path "M90.056 51.549 92.056 50.813 93.881 49.5" tool=mistbrush ink=mist F=[0:0.04 0.5:0.238 1:0.05]
+path "M77.634 57.959 79.634 58.43 85.392 57.866" tool=nightbrush ink=night F=[0:0.04 0.5:0.188 1:0.05]
+path "M89.487 52.051 91.487 52.782 96.936 51.32" tool=reedbrush ink=reed F=[0:0.04 0.5:0.272 1:0.05]
+path "M68.769 55.77 70.769 56.978 76.025 56.001" tool=nightbrush ink=night F=[0:0.04 0.5:0.268 1:0.05]
+path "M71.232 59.013 73.232 59.368 79.177 56.93" tool=mistbrush ink=mist F=[0:0.04 0.5:0.229 1:0.05]
+path "M56.664 61.801 58.664 62.85 63.737 61.5" tool=mistbrush ink=mist F=[0:0.04 0.5:0.225 1:0.05]
+path "M78.007 56.381 80.007 57.142 85.312 55.52" tool=mistbrush ink=mist F=[0:0.04 0.5:0.195 1:0.05]
+path "M69.633 56.678 71.633 56.723 73.108 54.466" tool=reedbrush ink=reed F=[0:0.04 0.5:0.271 1:0.05]
+path "M94.149 50.295 96.149 51.645 98.005 50.851" tool=reedbrush ink=reed F=[0:0.04 0.5:0.152 1:0.05]
+path "M58.696 57.116 60.696 57.589 65.54 55.782" tool=reedbrush ink=reed F=[0:0.04 0.5:0.175 1:0.05]
+path "M85.969 54.112 87.969 54.756 92.139 52.277" tool=reedbrush ink=reed F=[0:0.04 0.5:0.204 1:0.05]
+path "M91.614 57.115 93.614 56.5 98.831 54.61" tool=reedbrush ink=reed F=[0:0.04 0.5:0.203 1:0.05]
+path "M81.607 52.286 83.607 52.835 85.92 51.992" tool=reedbrush ink=reed F=[0:0.04 0.5:0.238 1:0.05]
+path "M81.964 62.05 83.964 61.742 87.488 60.006" tool=mistbrush ink=mist F=[0:0.04 0.5:0.181 1:0.05]
+path "M84.983 51.76 86.983 51.356 88.544 50.848" tool=mistbrush ink=mist F=[0:0.04 0.5:0.123 1:0.05]
+path "M95.136 49.707 97.136 50.436 100.302 48.783" tool=mistbrush ink=mist F=[0:0.04 0.5:0.271 1:0.05]
+path "M65.509 62.417 67.509 61.669 72.369 60.658" tool=mistbrush ink=mist F=[0:0.04 0.5:0.197 1:0.05]
+path "M77.211 62.232 79.211 62.981 82.142 62.478" tool=reedbrush ink=reed F=[0:0.04 0.5:0.198 1:0.05]
+path "M66.008 54.401 68.008 55.3 71.326 52.971" tool=reedbrush ink=reed F=[0:0.04 0.5:0.128 1:0.05]
+path "M75.012 56.535 77.012 56.036 80.912 53.715" tool=mistbrush ink=mist F=[0:0.04 0.5:0.216 1:0.05]
+path "M96.469 51.173 98.469 50.634 103.465 49.884" tool=nightbrush ink=night F=[0:0.04 0.5:0.259 1:0.05]
+path "M72.225 55.347 74.225 56.504 76.916 55.681" tool=reedbrush ink=reed F=[0:0.04 0.5:0.279 1:0.05]
+path "M76.762 61.65 78.762 61.358 83.903 60.243" tool=nightbrush ink=night F=[0:0.04 0.5:0.213 1:0.05]
+path "M80.104 56.502 82.104 57.107 83.994 56.301" tool=mistbrush ink=mist F=[0:0.04 0.5:0.135 1:0.05]
+path "M57.269 59.392 59.269 60.185 63.603 57.753" tool=mistbrush ink=mist F=[0:0.04 0.5:0.142 1:0.05]
+path "M81.905 59.084 83.905 59.472 86.023 57.755" tool=reedbrush ink=reed F=[0:0.04 0.5:0.229 1:0.05]
+path "M76.464 61.324 78.464 62.056 83.724 60.195" tool=mistbrush ink=mist F=[0:0.04 0.5:0.18 1:0.05]
+path "M73.73 54.124 75.73 53.515 81.387 51.301" tool=reedbrush ink=reed F=[0:0.04 0.5:0.12 1:0.05]
+path "M73.746 57.428 75.746 58.374 79.192 57.037" tool=nightbrush ink=night F=[0:0.04 0.5:0.265 1:0.05]
+path "M79.687 60.889 81.687 62.02 83.915 59.742" tool=nightbrush ink=night F=[0:0.04 0.5:0.206 1:0.05]
+path "M87.202 55.852 89.202 56.115 94.503 55.284" tool=nightbrush ink=night F=[0:0.04 0.5:0.16 1:0.05]
+path "M61.642 61.384 63.642 61.39 66.952 59.021" tool=mistbrush ink=mist F=[0:0.04 0.5:0.197 1:0.05]
+
+# The black throat, crown and cutting bill
+refill night0x46 night dwell=.45s
+path "M171.732 44.757 174.398 44.757" tool=night0x46 ink=night F=0.25
+path "M174.163 45.107 169.02 45.107" tool=night0x46 ink=night F=0.25
+path "M166.56 45.457 173.911 45.457" tool=night0x46 ink=night F=0.25
+path "M173.639 45.806 163.448 45.806" tool=night0x46 ink=night F=0.25
+path "M157.542 46.156 173.346 46.156" tool=night0x46 ink=night F=0.25
+path "M173.032 46.505 155.112 46.505" tool=night0x46 ink=night F=0.25
+path "M153.262 46.855 172.694 46.855" tool=night0x46 ink=night F=0.25
+path "M172.33 47.205 151.64 47.205" tool=night0x46 ink=night F=0.25
+path "M150.237 47.554 171.936 47.554" tool=night0x46 ink=night F=0.25
+path "M171.51 47.904 148.86 47.904" tool=night0x46 ink=night F=0.25
+path "M147.615 48.253 171.052 48.253" tool=night0x46 ink=night F=0.25
+path "M170.558 48.603 146.382 48.603" tool=night0x46 ink=night F=0.25
+path "M145.207 48.953 170.016 48.953" tool=night0x46 ink=night F=0.25
+path "M169.431 49.302 144.062 49.302" tool=night0x46 ink=night F=0.25
+path "M142.927 49.652 168.788 49.652" tool=night0x46 ink=night F=0.25
+path "M164.318 50.001 141.837 50.001" tool=night0x46 ink=night F=0.25
+path "M140.747 50.351 160.838 50.351" tool=night0x46 ink=night F=0.25
+path "M158.491 50.701 139.672 50.701" tool=night0x46 ink=night F=0.25
+path "M138.612 51.05 156.542 51.05" tool=night0x46 ink=night F=0.25
+path "M154.791 51.4 137.553 51.4" tool=night0x46 ink=night F=0.25
+path "M136.501 51.749 153.322 51.749" tool=night0x46 ink=night F=0.25
+path "M151.911 52.099 135.453 52.099" tool=night0x46 ink=night F=0.25
+path "M134.404 52.449 150.64 52.449" tool=night0x46 ink=night F=0.25
+path "M149.44 52.798 133.35 52.798" tool=night0x46 ink=night F=0.25
+path "M132.295 53.148 148.273 53.148" tool=night0x46 ink=night F=0.25
+path "M147.212 53.497 131.24 53.497" tool=night0x46 ink=night F=0.25
+path "M130.161 53.847 146.151 53.847" tool=night0x46 ink=night F=0.25
+path "M145.144 54.197 129.082 54.197" tool=night0x46 ink=night F=0.25
+path "M127.993 54.546 144.174 54.546" tool=night0x46 ink=night F=0.25
+path "M143.204 54.896 126.868 54.896" tool=night0x46 ink=night F=0.25
+path "M125.744 55.245 142.28 55.245" tool=night0x46 ink=night F=0.25
+path "M141.366 55.595 124.58 55.595" tool=night0x46 ink=night F=0.25
+path "M123.384 55.945 140.452 55.945" tool=night0x46 ink=night F=0.25
+path "M139.565 56.294 122.183 56.294" tool=night0x46 ink=night F=0.25
+path "M120.875 56.644 138.679 56.644" tool=night0x46 ink=night F=0.25
+path "M137.792 56.993 119.567 56.993" tool=night0x46 ink=night F=0.25
+path "M118.125 57.343 136.908 57.343" tool=night0x46 ink=night F=0.25
+path "M136.023 57.693 116.644 57.693" tool=night0x46 ink=night F=0.25
+path "M114.928 58.042 135.13 58.042" tool=night0x46 ink=night F=0.25
+path "M134.219 58.392 113.051 58.392" tool=night0x46 ink=night F=0.25
+path "M110.73 58.741 133.308 58.741" tool=night0x46 ink=night F=0.25
+path "M132.359 59.091 108.267 59.091" tool=night0x46 ink=night F=0.25
+path "M109.296 59.441 131.389 59.441" tool=night0x46 ink=night F=0.25
+path "M130.405 59.79 110.324 59.79" tool=night0x46 ink=night F=0.25
+path "M111.352 60.14 129.329 60.14" tool=night0x46 ink=night F=0.25
+path "M128.253 60.489 112.38 60.489" tool=night0x46 ink=night F=0.25
+path "M113.409 60.839 127.021 60.839" tool=night0x46 ink=night F=0.25
+path "M125.765 61.189 114.437 61.189" tool=night0x46 ink=night F=0.25
+path "M115.465 61.538 124.218 61.538" tool=night0x46 ink=night F=0.25
+path "M122.428 61.888 116.493 61.888" tool=night0x46 ink=night F=0.25
+path "M117.522 62.237 119.874 62.237" tool=night0x46 ink=night F=0.25
+refill night0x25 night dwell=.45s
+path "M108 59 110.711 58.744 113.502 58.324 116.361 57.759 119.276 57.071 122.234 56.281 125.222 55.407 128.229 54.473 131.243 53.497 134.25 52.5 137.239 51.503 140.197 50.527 143.111 49.593 145.97 48.719 148.761 47.929 151.472 47.241 154.091 46.676 156.604 46.256 159 46 160.139 45.988 161.227 45.952 162.266 45.896 163.261 45.823 164.214 45.736 165.13 45.637 166.011 45.529 166.863 45.416 167.688 45.3 168.489 45.184 169.271 45.071 170.037 44.963 170.791 44.864 171.536 44.777 172.275 44.704 173.014 44.648 173.754 44.612 174.5 44.6 174.272 44.952 174.031 45.296 173.778 45.633 173.512 45.963 173.235 46.285 172.944 46.6 172.642 46.907 172.327 47.207 172 47.5 171.66 47.785 171.309 48.063 170.944 48.333 170.568 48.596 170.179 48.852 169.778 49.1 169.364 49.341 168.938 49.574 168.5 49.8 164.696 49.965 161.106 50.311 157.711 50.817 154.493 51.459 151.435 52.217 148.519 53.067 145.725 53.987 143.038 54.956 140.438 55.95 137.907 56.948 135.427 57.928 132.981 58.867 130.551 59.743 128.118 60.533 125.664 61.217 123.172 61.77 120.623 62.172 118 62.4 108 59 108 59" tool=night0x25 ink=night F=0.25
+refill night0x26 night dwell=.45s
+path "M113 53 C131 53 146 44 157 45 Q165 40 170 40" tool=night0x26 ink=night F=0.25
+refill flame0x35 flame dwell=.45s
+path "M166.377 38.132 169.023 38.132" tool=flame0x35 ink=flame F=0.25
+path "M170.035 38.398 165.355 38.398" tool=flame0x35 ink=flame F=0.25
+path "M164.676 38.664 170.727 38.664" tool=flame0x35 ink=flame F=0.25
+path "M171.276 38.93 164.124 38.93" tool=flame0x35 ink=flame F=0.25
+path "M163.708 39.196 171.707 39.196" tool=flame0x35 ink=flame F=0.25
+path "M172.098 39.462 163.308 39.462" tool=flame0x35 ink=flame F=0.25
+path "M162.986 39.728 172.432 39.728" tool=flame0x35 ink=flame F=0.25
+path "M166.459 39.994 162.664 39.994" tool=flame0x35 ink=flame F=0.25
+path "M172.729 39.994 168.93 39.994" tool=flame0x35 ink=flame F=0.25
+path "M162.402 40.26 164.968 40.26" tool=flame0x35 ink=flame F=0.25
+path "M170.197 40.26 172.994 40.26" tool=flame0x35 ink=flame F=0.25
+path "M164.105 40.526 162.149 40.526" tool=flame0x35 ink=flame F=0.25
+path "M173.23 40.526 171.421 40.526" tool=flame0x35 ink=flame F=0.25
+path "M161.902 40.792 163.442 40.792" tool=flame0x35 ink=flame F=0.25
+path "M172.644 40.792 173.438 40.792" tool=flame0x35 ink=flame F=0.25
+path "M162.892 41.058 161.702 41.058" tool=flame0x35 ink=flame F=0.25
+path "M161.502 41.324 162.415 41.324" tool=flame0x35 ink=flame F=0.25
+path "M161.993 41.59 161.302 41.59" tool=flame0x35 ink=flame F=0.25
+path "M161.141 41.856 161.612 41.856" tool=flame0x35 ink=flame F=0.25
+path "M161.264 42.122 160.983 42.122" tool=flame0x35 ink=flame F=0.25
+path "M160.825 42.388 160.943 42.388" tool=flame0x35 ink=flame F=0.25
+refill flame0x25 flame dwell=.45s
+path "M160.7 42.6 161.283 41.616 161.926 40.761 162.621 40.03 163.359 39.419 164.133 38.925 164.933 38.541 165.752 38.264 166.581 38.089 167.413 38.013 168.237 38.029 169.047 38.135 169.833 38.326 170.588 38.597 171.304 38.943 171.971 39.362 172.581 39.847 173.127 40.394 173.6 41 169 40 168.46 39.956 167.93 39.933 167.408 39.933 166.896 39.956 166.394 40 165.9 40.067 165.416 40.156 164.941 40.267 164.475 40.4 164.019 40.556 163.571 40.733 163.133 40.933 162.705 41.156 162.285 41.4 161.875 41.667 161.474 41.956 161.082 42.267 160.7 42.6 160.7 42.6" tool=flame0x25 ink=flame F=0.25
+refill night0x32 night dwell=.45s
+path "M172.542 41.409 173.032 41.409" tool=night0x32 ink=night F=0.25
+path "M175.527 41.653 172.634 41.653" tool=night0x32 ink=night F=0.25
+path "M202.328 41.653 182.066 41.653" tool=night0x32 ink=night F=0.25
+path "M172.726 41.896 199.97 41.896" tool=night0x32 ink=night F=0.25
+path "M196.442 42.139 172.818 42.139" tool=night0x32 ink=night F=0.25
+path "M172.911 42.382 193.15 42.382" tool=night0x32 ink=night F=0.25
+path "M190.059 42.625 173.003 42.625" tool=night0x32 ink=night F=0.25
+path "M173.095 42.869 187.145 42.869" tool=night0x32 ink=night F=0.25
+path "M184.384 43.112 173.187 43.112" tool=night0x32 ink=night F=0.25
+path "M173.279 43.355 181.774 43.355" tool=night0x32 ink=night F=0.25
+path "M179.285 43.598 173.372 43.598" tool=night0x32 ink=night F=0.25
+path "M173.464 43.841 176.912 43.841" tool=night0x32 ink=night F=0.25
+path "M174.646 44.085 173.556 44.085" tool=night0x32 ink=night F=0.25
+path "M172.5 41.3 173.274 41.459 174.25 41.574 175.412 41.649 176.741 41.69 178.219 41.703 179.83 41.693 181.554 41.664 183.375 41.623 185.275 41.575 187.236 41.525 189.24 41.478 191.27 41.441 193.308 41.417 195.337 41.413 197.338 41.434 199.294 41.485 201.187 41.572 203 41.7 201.23 41.813 199.477 41.928 197.739 42.047 196.017 42.169 194.312 42.294 192.622 42.422 190.949 42.553 189.291 42.688 187.65 42.825 186.025 42.965 184.415 43.109 182.822 43.256 181.245 43.405 179.684 43.558 178.139 43.714 176.61 43.873 175.097 44.035 173.6 44.2 172.5 41.3 172.5 41.3" tool=night0x25 ink=night F=0.25
+refill night0x21 night dwell=.45s
+path "M171.8 46.4 Q189 43.4 201.4 42.3" tool=night0x21 ink=night F=0.25
+refill night0x15 night dwell=.45s
+path "M174 45.38 174.8 46.2" tool=night0x15 ink=night F=0.25
+path "M174.81 45.24 175.61 46.03" tool=night0x15 ink=night F=0.25
+path "M175.62 45.1 176.42 45.86" tool=night0x15 ink=night F=0.25
+path "M176.43 44.96 177.23 45.69" tool=night0x15 ink=night F=0.25
+path "M177.24 44.82 178.04 45.52" tool=night0x15 ink=night F=0.25
+path "M178.05 44.68 178.85 45.35" tool=night0x15 ink=night F=0.25
+path "M178.86 44.54 179.66 45.18" tool=night0x15 ink=night F=0.25
+path "M179.67 44.4 180.47 45.01" tool=night0x15 ink=night F=0.25
+path "M180.48 44.26 181.28 44.84" tool=night0x15 ink=night F=0.25
+path "M181.29 44.12 182.09 44.67" tool=night0x15 ink=night F=0.25
+path "M182.1 43.98 182.9 44.5" tool=night0x15 ink=night F=0.25
+path "M182.91 43.84 183.71 44.33" tool=night0x15 ink=night F=0.25
+path "M183.72 43.7 184.52 44.16" tool=night0x15 ink=night F=0.25
+path "M184.53 43.56 185.33 43.99" tool=night0x15 ink=night F=0.25
+path "M185.34 43.42 186.14 43.82" tool=night0x15 ink=night F=0.25
+path "M127 58.253 130 56.453 136 56.053" tool=nightbrush ink=night F=[0:0.04 0.5:0.33 1:0.05]
+path "M129.3 57.946 132.3 56.146 138.3 55.746" tool=nightbrush ink=night F=[0:0.04 0.5:0.33 1:0.05]
+path "M131.6 57.482 134.6 55.682 140.6 55.282" tool=nightbrush ink=night F=[0:0.04 0.5:0.33 1:0.05]
+path "M133.9 56.877 136.9 55.077 142.9 54.677" tool=nightbrush ink=night F=[0:0.04 0.5:0.33 1:0.05]
+path "M136.2 56.151 139.2 54.351 145.2 53.951" tool=nightbrush ink=night F=[0:0.04 0.5:0.33 1:0.05]
+path "M138.5 55.33 141.5 53.53 147.5 53.13" tool=nightbrush ink=night F=[0:0.04 0.5:0.33 1:0.05]
+path "M140.8 54.442 143.8 52.642 149.8 52.242" tool=nightbrush ink=night F=[0:0.04 0.5:0.33 1:0.05]
+path "M143.1 53.518 146.1 51.718 152.1 51.318" tool=nightbrush ink=night F=[0:0.04 0.5:0.33 1:0.05]
+path "M145.4 52.591 148.4 50.791 154.4 50.391" tool=nightbrush ink=night F=[0:0.04 0.5:0.33 1:0.05]
+path "M147.7 51.691 150.7 49.891 156.7 49.491" tool=nightbrush ink=night F=[0:0.04 0.5:0.33 1:0.05]
+path "M150 50.85 153 49.05 159 48.65" tool=nightbrush ink=night F=[0:0.04 0.5:0.33 1:0.05]
+refill ochre0x44 ochre dwell=.45s
+path "M167.82 41.75 168.98 41.75" tool=ochre0x44 ink=ochre F=0.25
+path "M169.362 42.085 167.438 42.085" tool=ochre0x44 ink=ochre F=0.25
+path "M167.263 42.419 169.537 42.419" tool=ochre0x44 ink=ochre F=0.25
+path "M169.598 42.754 167.202 42.754" tool=ochre0x44 ink=ochre F=0.25
+path "M167.237 43.088 169.563 43.088" tool=ochre0x44 ink=ochre F=0.25
+path "M169.424 43.422 167.376 43.422" tool=ochre0x44 ink=ochre F=0.25
+path "M167.678 43.757 169.122 43.757" tool=ochre0x44 ink=ochre F=0.25
+refill night0x22 night dwell=.45s
+path "M169.79 42.8 A1.39 1.39 0 1 1 167.01 42.8 A1.39 1.39 0 1 1 169.79 42.8" tool=night0x22 ink=night F=0.25
+refill night1x2 night dwell=.45s
+path "M168.625 42.7 168.675 42.7" tool=night1x2 ink=night F=0.25
+
+# Near wing drops toward the viewer
+path "M85 59.1 C78.1 70.27 53.79 80.103 35 81" tool=nightwide ink=night F=[0:0.12 0.167:0.324 0.333:0.483 0.5:0.559 0.667:0.497 0.833:0.352 1:0.075]
+path "M71.196 68.063 68.45 69.598 65.546 71.054 62.509 72.422 59.361 73.696 56.128 74.866 52.831 75.926 49.495 76.867 46.143 77.682 42.799 78.362 39.486 78.9 36.229 79.289" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M87.389 59.683 C81.067 71.858 57.504 83.799 39 86" tool=nightwide ink=night F=[0:0.12 0.167:0.328 0.333:0.488 0.5:0.565 0.667:0.502 0.833:0.356 1:0.075]
+path "M74.196 69.948 71.553 71.742 68.751 73.463 65.813 75.102 62.762 76.648 59.622 78.092 56.415 79.424 53.163 80.635 49.891 81.714 46.62 82.652 43.375 83.439 40.177 84.065" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M56.802 79.271 54.702 81.581" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M89.778 60.32 C84.333 73.664 61.989 87.97 44 91.6" tool=nightwide ink=night F=[0:0.12 0.167:0.356 0.333:0.53 0.5:0.613 0.667:0.545 0.833:0.386 1:0.075]
+path "M77.537 72.073 75.058 74.16 72.42 76.18 69.643 78.122 66.75 79.975 63.763 81.725 60.703 83.362 57.593 84.873 54.455 86.246 51.309 87.469 48.178 88.53 45.085 89.418" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M61.074 83.172 58.974 85.482" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M57.55 84.893 55.45 87.203" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M92.167 61.008 C88.05 75.535 67.628 92.229 50.5 97.3" tool=nightwide ink=night F=[0:0.12 0.167:0.352 0.333:0.524 0.5:0.606 0.667:0.539 0.833:0.381 1:0.075]
+path "M81.391 74.267 79.169 76.648 76.786 78.971 74.263 81.22 71.619 83.382 68.875 85.442 66.05 87.385 63.166 89.199 60.242 90.869 57.298 92.38 54.355 93.718 51.432 94.87" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M66.393 87.159 64.293 89.469" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M63.125 89.224 61.025 91.534" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M59.807 91.103 57.707 93.413" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M94.556 61.743 C92.247 77.44 74.5 96.499 58.6 103" tool=nightwide ink=night F=[0:0.12 0.167:0.394 0.333:0.587 0.5:0.679 0.667:0.603 0.833:0.427 1:0.075]
+path "M85.791 76.491 83.924 79.165 81.896 81.787 79.724 84.34 77.427 86.808 75.021 89.174 72.525 91.423 69.957 93.537 67.334 95.5 64.674 97.297 61.995 98.91 59.314 100.323" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M96.944 62.521 C96.593 79.105 81.756 100.086 67.2 107.8" tool=nightwide ink=night F=[0:0.12 0.167:0.367 0.333:0.547 0.5:0.633 0.667:0.563 0.833:0.399 1:0.075]
+path "M90.362 78.436 88.881 81.345 87.238 84.208 85.449 87.006 83.528 89.723 81.491 92.34 79.353 94.838 77.129 97.199 74.834 99.406 72.483 101.439 70.092 103.281 67.676 104.914" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M79.614 94.545 77.514 96.855" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M99.333 63.333 C101.15 80.253 89.552 102.295 76.5 110.8" tool=nightwide ink=night F=[0:0.12 0.167:0.393 0.333:0.585 0.5:0.677 0.667:0.602 0.833:0.427 1:0.075]
+path "M95.171 79.789 94.12 82.82 92.906 85.81 91.542 88.742 90.041 91.596 88.414 94.353 86.674 96.994 84.834 99.499 82.905 101.849 80.899 104.026 78.83 106.009 76.71 107.78" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M86.889 96.684 84.789 98.994" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M84.807 99.533 82.707 101.843" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M101.722 64.173 C105.767 81.001 97.501 103.432 86 112.4" tool=nightwide ink=night F=[0:0.12 0.167:0.394 0.333:0.587 0.5:0.68 0.667:0.604 0.833:0.428 1:0.075]
+path "M100.049 80.683 99.439 83.747 98.667 86.777 97.741 89.754 96.671 92.658 95.466 95.47 94.137 98.17 92.691 100.739 91.138 103.156 89.489 105.402 87.751 107.458 85.935 109.304" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M94.302 97.853 92.202 100.163" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M92.67 100.774 90.57 103.084" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M90.9 103.5 88.8 105.81" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M104.111 65.032 C110.113 81.492 104.758 103.88 94.6 113.1" tool=nightwide ink=night F=[0:0.12 0.167:0.422 0.333:0.629 0.5:0.728 0.667:0.647 0.833:0.458 1:0.075]
+path "M104.62 81.281 104.396 84.322 104.009 87.335 103.465 90.301 102.772 93.2 101.936 96.012 100.964 98.718 99.863 101.298 98.638 103.732 97.298 106.001 95.849 108.085 94.297 109.965" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M106.5 65.9 C114.4 81.9 111.86 104.1 103 113.5" tool=nightwide ink=night F=[0:0.12 0.167:0.412 0.333:0.614 0.5:0.71 0.667:0.631 0.833:0.447 1:0.075]
+path "M109.123 81.783 109.272 84.782 109.258 87.759 109.085 90.695 108.756 93.57 108.277 96.363 107.651 99.057 106.882 101.631 105.975 104.066 104.934 106.341 103.764 108.439 102.467 110.338" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M107.733 98.74 105.633 101.05" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M108.889 66.768 C118.417 81.978 118.269 103.473 110.5 112.8" tool=nightwide ink=night F=[0:0.12 0.167:0.396 0.333:0.59 0.5:0.683 0.667:0.607 0.833:0.43 1:0.075]
+path "M113.318 81.909 113.786 84.799 114.089 87.672 114.231 90.51 114.212 93.293 114.035 96.003 113.703 98.62 113.216 101.126 112.578 103.502 111.79 105.728 110.855 107.786 109.774 109.656" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M113.751 98.312 111.651 100.622" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M113.208 101.16 111.108 103.47" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M111.278 67.627 C122.343 81.749 124.448 102.073 117.7 111.1" tool=nightwide ink=night F=[0:0.12 0.167:0.417 0.333:0.621 0.5:0.719 0.667:0.639 0.833:0.453 1:0.075]
+path "M117.41 81.688 118.178 84.407 118.781 87.115 119.219 89.794 119.492 92.426 119.6 94.992 119.543 97.475 119.322 99.858 118.936 102.12 118.386 104.246 117.671 106.217 116.793 108.014" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M119.559 97.182 117.459 99.492" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M119.317 99.89 117.217 102.2" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M118.865 102.444 116.765 104.754" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M113.667 68.467 C126 81.297 129.933 100.13 124 108.7" tool=nightwide ink=night F=[0:0.12 0.167:0.38 0.333:0.566 0.5:0.655 0.667:0.583 0.833:0.413 1:0.075]
+path "M121.196 81.215 122.208 83.722 123.055 86.223 123.733 88.701 124.243 91.14 124.582 93.522 124.749 95.832 124.742 98.051 124.56 100.165 124.201 102.155 123.664 104.006 122.948 105.699" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M116.056 69.279 C129.567 80.465 135.188 97.257 130 105.1" tool=nightwide ink=night F=[0:0.12 0.167:0.411 0.333:0.612 0.5:0.708 0.667:0.629 0.833:0.446 1:0.075]
+path "M124.879 80.315 126.117 82.537 127.189 84.758 128.09 86.963 128.818 89.138 129.37 91.266 129.743 93.333 129.934 95.325 129.939 97.225 129.757 99.02 129.383 100.694 128.815 102.233" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M129.708 93.089 127.608 95.399" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M118.444 70.057 C132.983 79.16 140.057 93.221 135.5 100" tool=nightwide ink=night F=[0:0.12 0.167:0.357 0.333:0.532 0.5:0.616 0.667:0.547 0.833:0.388 1:0.075]
+path "M128.391 78.879 129.825 80.727 131.09 82.578 132.183 84.42 133.1 86.241 133.835 88.027 134.384 89.767 134.745 91.447 134.911 93.056 134.879 94.58 134.644 96.007 134.203 97.325" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M134.328 89.561 132.228 91.871" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M134.748 91.471 132.648 93.781" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M120.833 70.792 C135.8 77.855 143.387 89.252 139 95" tool=nightwide ink=night F=[0:0.12 0.167:0.37 0.333:0.55 0.5:0.637 0.667:0.566 0.833:0.401 1:0.075]
+path "M131.22 77.45 132.726 78.931 134.062 80.421 135.224 81.909 136.207 83.385 137.006 84.838 137.616 86.259 138.032 87.636 138.251 88.961 138.267 90.222 138.075 91.409 137.671 92.511" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M137.553 86.09 135.453 88.4" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M138.037 87.655 135.937 89.965" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M138.266 89.152 136.166 91.462" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M123.222 71.48 C138.257 76.216 145.792 84.502 141.3 89" tool=nightwide ink=night F=[0:0.12 0.167:0.338 0.333:0.503 0.5:0.582 0.667:0.517 0.833:0.366 1:0.075]
+path "M133.639 75.648 135.144 76.705 136.477 77.774 137.634 78.85 138.61 79.922 139.4 80.986 140.001 82.031 140.406 83.052 140.613 84.041 140.615 84.989 140.408 85.891 139.988 86.737" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M125.611 72.117 C140.143 74.692 146.735 80.126 141.7 83.5" tool=nightwide ink=night F=[0:0.12 0.167:0.357 0.333:0.531 0.5:0.614 0.667:0.546 0.833:0.387 1:0.075]
+path "M135.41 73.983 136.796 74.649 138.008 75.333 139.043 76.029 139.897 76.732 140.566 77.438 141.046 78.141 141.333 78.837 141.424 79.519 141.316 80.184 141.003 80.826 140.482 81.439" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M140.998 78.057 138.898 80.367" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M128 72.7 C141.64 73.28 146.676 76.122 140.8 78.5" tool=nightwide ink=night F=[0:0.12 0.167:0.354 0.333:0.528 0.5:0.611 0.667:0.543 0.833:0.385 1:0.075]
+path "M136.737 72.453 137.924 72.763 138.935 73.094 139.769 73.446 140.421 73.814 140.89 74.195 141.174 74.588 141.27 74.989 141.176 75.396 140.889 75.805 140.408 76.214 139.729 76.62" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M141.15 74.541 139.05 76.851" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M141.27 74.995 139.17 77.305" tool=nightbrush ink=night F=[0:0.04 0.5:0.23 1:0.05]
+path "M78 57 79.179 57.364 80.068 57.787 80.69 58.264 81.07 58.789 81.234 59.358 81.206 59.966 81.011 60.607 80.674 61.277 80.22 61.97 79.672 62.682 79.057 63.407 78.399 64.141 77.723 64.878 77.054 65.613 76.416 66.342 75.834 67.06 75.334 67.761 74.939 68.44" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M74.939 68.44 74.847 68.574 74.736 68.645 74.608 68.657 74.463 68.615 74.302 68.521 74.124 68.381 73.931 68.197 73.724 67.974 73.502 67.715 73.266 67.425 73.016 67.107 72.754 66.766 72.479 66.405 72.193 66.028 71.895 65.639 71.587 65.242 71.268 64.841 70.939 64.44" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M78.744 57.211 75.944 59.011" tool=reedbrush ink=reed F=[0:0.04 0.5:0.184 1:0.05]
+path "M80.946 58.574 78.146 60.374" tool=reedbrush ink=reed F=[0:0.04 0.5:0.188 1:0.05]
+path "M81.108 60.347 78.308 62.147" tool=reedbrush ink=reed F=[0:0.04 0.5:0.147 1:0.05]
+path "M79.901 62.395 77.101 64.195" tool=reedbrush ink=reed F=[0:0.04 0.5:0.145 1:0.05]
+path "M77.994 64.583 75.194 66.383" tool=reedbrush ink=reed F=[0:0.04 0.5:0.106 1:0.05]
+path "M79.889 57.333 81.054 57.727 81.9 58.235 82.457 58.844 82.752 59.543 82.813 60.319 82.669 61.162 82.348 62.059 81.878 62.998 81.287 63.967 80.604 64.955 79.856 65.95 79.072 66.939 78.279 67.911 77.507 68.855 76.784 69.757 76.137 70.607 75.595 71.392 75.185 72.101" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M75.185 72.101 75.093 72.235 74.982 72.306 74.854 72.319 74.709 72.276 74.548 72.183 74.371 72.042 74.178 71.858 73.97 71.635 73.748 71.376 73.512 71.086 73.263 70.768 73 70.427 72.726 70.066 72.439 69.689 72.142 69.3 71.833 68.903 71.514 68.502 71.185 68.101" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M80.628 57.555 77.828 59.355" tool=reedbrush ink=reed F=[0:0.04 0.5:0.147 1:0.05]
+path "M82.664 59.253 79.864 61.053" tool=reedbrush ink=reed F=[0:0.04 0.5:0.131 1:0.05]
+path "M82.496 61.694 79.696 63.494" tool=reedbrush ink=reed F=[0:0.04 0.5:0.176 1:0.05]
+path "M80.886 64.559 78.086 66.359" tool=reedbrush ink=reed F=[0:0.04 0.5:0.179 1:0.05]
+path "M78.595 67.525 75.795 69.325" tool=reedbrush ink=reed F=[0:0.04 0.5:0.184 1:0.05]
+path "M81.778 57.667 82.955 58.079 83.837 58.637 84.449 59.326 84.816 60.129 84.965 61.031 84.919 62.015 84.704 63.066 84.347 64.167 83.871 65.303 83.303 66.457 82.668 67.614 81.99 68.757 81.296 69.871 80.611 70.939 79.96 71.946 79.369 72.876 78.862 73.712 78.465 74.439" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M78.465 74.439 78.372 74.573 78.262 74.644 78.134 74.656 77.989 74.614 77.827 74.52 77.65 74.379 77.457 74.196 77.249 73.972 77.027 73.714 76.791 73.424 76.542 73.106 76.28 72.765 76.005 72.404 75.719 72.027 75.421 71.638 75.112 71.241 74.793 70.84 74.465 70.439" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M82.521 57.895 79.721 59.695" tool=reedbrush ink=reed F=[0:0.04 0.5:0.157 1:0.05]
+path "M84.697 59.795 81.897 61.595" tool=reedbrush ink=reed F=[0:0.04 0.5:0.141 1:0.05]
+path "M84.809 62.638 82.009 64.438" tool=reedbrush ink=reed F=[0:0.04 0.5:0.108 1:0.05]
+path "M83.54 65.994 80.74 67.794" tool=reedbrush ink=reed F=[0:0.04 0.5:0.156 1:0.05]
+path "M81.574 69.43 78.774 71.23" tool=reedbrush ink=reed F=[0:0.04 0.5:0.155 1:0.05]
+path "M83.667 58 84.845 58.448 85.73 59.108 86.347 59.956 86.72 60.968 86.876 62.12 86.838 63.388 86.633 64.746 86.285 66.172 85.819 67.64 85.261 69.127 84.635 70.609 83.967 72.06 83.281 73.457 82.603 74.776 81.958 75.992 81.371 77.081 80.867 78.018 80.472 78.781" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M80.472 78.781 80.379 78.915 80.269 78.986 80.141 78.998 79.996 78.956 79.834 78.862 79.657 78.722 79.464 78.538 79.256 78.314 79.034 78.056 78.798 77.766 78.549 77.448 78.286 77.107 78.012 76.746 77.725 76.369 77.428 75.98 77.119 75.583 76.8 75.182 76.472 74.781" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M84.41 58.242 81.61 60.042" tool=reedbrush ink=reed F=[0:0.04 0.5:0.163 1:0.05]
+path "M86.598 60.545 83.798 62.345" tool=reedbrush ink=reed F=[0:0.04 0.5:0.164 1:0.05]
+path "M86.734 64.193 83.934 65.993" tool=reedbrush ink=reed F=[0:0.04 0.5:0.17 1:0.05]
+path "M85.494 68.532 82.694 70.332" tool=reedbrush ink=reed F=[0:0.04 0.5:0.116 1:0.05]
+path "M83.556 72.906 80.756 74.706" tool=reedbrush ink=reed F=[0:0.04 0.5:0.128 1:0.05]
+path "M85.556 58.333 86.761 58.801 87.722 59.516 88.459 60.452 88.99 61.578 89.335 62.867 89.511 64.289 89.537 65.816 89.434 67.419 89.219 69.069 88.911 70.738 88.53 72.397 88.094 74.016 87.622 75.568 87.133 77.024 86.645 78.354 86.178 79.53 85.751 80.523 85.382 81.305" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M85.382 81.305 85.29 81.439 85.179 81.511 85.051 81.523 84.906 81.48 84.745 81.387 84.568 81.246 84.375 81.062 84.167 80.839 83.945 80.58 83.709 80.29 83.459 79.973 83.197 79.631 82.923 79.27 82.636 78.893 82.338 78.504 82.03 78.108 81.711 77.707 81.382 77.305" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M86.309 58.582 83.509 60.382" tool=reedbrush ink=reed F=[0:0.04 0.5:0.177 1:0.05]
+path "M88.802 61.106 86.002 62.906" tool=reedbrush ink=reed F=[0:0.04 0.5:0.13 1:0.05]
+path "M89.543 65.195 86.743 66.995" tool=reedbrush ink=reed F=[0:0.04 0.5:0.145 1:0.05]
+path "M89.044 70.07 86.244 71.87" tool=reedbrush ink=reed F=[0:0.04 0.5:0.18 1:0.05]
+path "M87.814 74.957 85.014 76.757" tool=reedbrush ink=reed F=[0:0.04 0.5:0.196 1:0.05]
+path "M87.444 58.667 88.666 59.171 89.674 59.994 90.483 61.096 91.11 62.442 91.568 63.992 91.873 65.711 92.04 67.561 92.084 69.504 92.02 71.503 91.864 73.52 91.63 75.519 91.335 77.461 90.991 79.31 90.616 81.028 90.224 82.577 89.83 83.92 89.449 85.02 89.096 85.839" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M89.096 85.839 89.004 85.973 88.893 86.045 88.765 86.057 88.62 86.014 88.459 85.921 88.281 85.78 88.088 85.596 87.881 85.373 87.659 85.114 87.423 84.824 87.173 84.507 86.911 84.165 86.636 83.804 86.35 83.427 86.052 83.039 85.744 82.642 85.425 82.241 85.096 81.839" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M88.204 58.929 85.404 60.729" tool=reedbrush ink=reed F=[0:0.04 0.5:0.195 1:0.05]
+path "M90.88 61.877 88.08 63.677" tool=reedbrush ink=reed F=[0:0.04 0.5:0.147 1:0.05]
+path "M91.988 66.808 89.188 68.608" tool=reedbrush ink=reed F=[0:0.04 0.5:0.12 1:0.05]
+path "M91.937 72.714 89.137 74.514" tool=reedbrush ink=reed F=[0:0.04 0.5:0.157 1:0.05]
+path "M91.133 78.584 88.333 80.384" tool=reedbrush ink=reed F=[0:0.04 0.5:0.16 1:0.05]
+path "M89.333 59 90.593 59.506 91.71 60.331 92.691 61.437 93.541 62.788 94.268 64.346 94.877 66.073 95.374 67.93 95.766 69.882 96.06 71.89 96.26 73.916 96.375 75.923 96.409 77.874 96.37 79.73 96.263 81.454 96.095 83.009 95.872 84.356 95.6 85.459 95.286 86.28" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M95.286 86.28 95.193 86.414 95.083 86.485 94.955 86.497 94.81 86.455 94.649 86.361 94.471 86.22 94.278 86.036 94.071 85.813 93.848 85.555 93.612 85.265 93.363 84.947 93.101 84.606 92.826 84.245 92.54 83.868 92.242 83.479 91.933 83.082 91.615 82.681 91.286 82.28" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M90.107 59.263 87.307 61.063" tool=reedbrush ink=reed F=[0:0.04 0.5:0.199 1:0.05]
+path "M93.216 62.221 90.416 64.021" tool=reedbrush ink=reed F=[0:0.04 0.5:0.143 1:0.05]
+path "M95.188 67.174 92.388 68.974" tool=reedbrush ink=reed F=[0:0.04 0.5:0.188 1:0.05]
+path "M96.191 73.106 93.391 74.906" tool=reedbrush ink=reed F=[0:0.04 0.5:0.122 1:0.05]
+path "M96.394 79.001 93.594 80.801" tool=reedbrush ink=reed F=[0:0.04 0.5:0.118 1:0.05]
+path "M91.222 59.333 92.513 59.851 93.72 60.711 94.84 61.872 95.874 63.294 96.82 64.937 97.678 66.761 98.446 68.724 99.123 70.786 99.708 72.908 100.201 75.048 100.6 77.165 100.905 79.221 101.114 81.174 101.227 82.984 101.242 84.61 101.159 86.012 100.977 87.149 100.694 87.982" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M100.694 87.982 100.601 88.116 100.491 88.187 100.363 88.199 100.218 88.157 100.056 88.063 99.879 87.923 99.686 87.739 99.478 87.515 99.256 87.257 99.02 86.967 98.771 86.649 98.509 86.308 98.234 85.947 97.948 85.57 97.65 85.181 97.341 84.784 97.022 84.383 96.694 83.982" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M92.007 59.601 89.207 61.401" tool=reedbrush ink=reed F=[0:0.04 0.5:0.121 1:0.05]
+path "M95.471 62.697 92.671 64.497" tool=reedbrush ink=reed F=[0:0.04 0.5:0.171 1:0.05]
+path "M98.149 67.924 95.349 69.724" tool=reedbrush ink=reed F=[0:0.04 0.5:0.117 1:0.05]
+path "M100.015 74.192 97.215 75.992" tool=reedbrush ink=reed F=[0:0.04 0.5:0.133 1:0.05]
+path "M101.042 80.408 98.242 82.208" tool=reedbrush ink=reed F=[0:0.04 0.5:0.189 1:0.05]
+path "M93.111 59.667 94.431 60.195 95.721 61.086 96.971 62.295 98.175 63.781 99.324 65.499 100.412 67.408 101.43 69.464 102.371 71.625 103.227 73.847 103.991 76.087 104.654 78.303 105.209 80.452 105.649 82.49 105.965 84.376 106.15 86.065 106.197 87.515 106.097 88.683 105.843 89.527" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M105.843 89.527 105.751 89.661 105.64 89.732 105.512 89.744 105.367 89.702 105.206 89.608 105.029 89.468 104.836 89.284 104.628 89.06 104.406 88.802 104.17 88.512 103.921 88.194 103.658 87.853 103.384 87.492 103.097 87.115 102.799 86.726 102.491 86.329 102.172 85.928 101.843 85.527" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M93.907 59.938 91.107 61.738" tool=reedbrush ink=reed F=[0:0.04 0.5:0.146 1:0.05]
+path "M97.699 63.156 94.899 64.956" tool=reedbrush ink=reed F=[0:0.04 0.5:0.187 1:0.05]
+path "M101.032 68.627 98.232 70.427" tool=reedbrush ink=reed F=[0:0.04 0.5:0.122 1:0.05]
+path "M103.697 75.192 100.897 76.992" tool=reedbrush ink=reed F=[0:0.04 0.5:0.134 1:0.05]
+path "M105.487 81.691 102.687 83.491" tool=reedbrush ink=reed F=[0:0.04 0.5:0.168 1:0.05]
+path "M95 60 96.351 60.539 97.726 61.459 99.111 62.714 100.491 64.26 101.853 66.051 103.18 68.042 104.458 70.187 105.674 72.442 106.811 74.76 107.856 77.096 108.794 79.406 109.609 81.644 110.288 83.764 110.816 85.722 111.178 87.472 111.36 88.968 111.346 90.166 111.122 91.019" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M111.122 91.019 111.03 91.153 110.919 91.225 110.791 91.237 110.646 91.194 110.485 91.101 110.308 90.96 110.115 90.776 109.907 90.553 109.685 90.294 109.449 90.004 109.199 89.687 108.937 89.345 108.663 88.984 108.376 88.607 108.078 88.218 107.77 87.822 107.451 87.421 107.122 87.019" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M95.807 60.275 93.007 62.075" tool=reedbrush ink=reed F=[0:0.04 0.5:0.13 1:0.05]
+path "M99.941 63.61 97.141 65.41" tool=reedbrush ink=reed F=[0:0.04 0.5:0.181 1:0.05]
+path "M103.954 69.314 101.154 71.114" tool=reedbrush ink=reed F=[0:0.04 0.5:0.138 1:0.05]
+path "M107.45 76.162 104.65 77.962" tool=reedbrush ink=reed F=[0:0.04 0.5:0.185 1:0.05]
+path "M110.034 82.933 107.234 84.733" tool=reedbrush ink=reed F=[0:0.04 0.5:0.164 1:0.05]
+path "M96.889 60.333 98.267 60.856 99.719 61.73 101.226 62.913 102.766 64.365 104.318 66.043 105.861 67.905 107.375 69.911 108.837 72.019 110.229 74.187 111.527 76.373 112.712 78.536 113.762 80.635 114.657 82.627 115.376 84.472 115.897 86.127 116.201 87.551 116.264 88.703 116.068 89.54" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M116.068 89.54 115.976 89.674 115.865 89.745 115.737 89.758 115.592 89.715 115.431 89.622 115.253 89.481 115.061 89.297 114.853 89.074 114.631 88.815 114.395 88.525 114.145 88.207 113.883 87.866 113.608 87.505 113.322 87.128 113.024 86.739 112.716 86.342 112.397 85.941 112.068 85.54" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M97.705 60.603 94.905 62.403" tool=reedbrush ink=reed F=[0:0.04 0.5:0.159 1:0.05]
+path "M102.148 63.755 99.348 65.555" tool=reedbrush ink=reed F=[0:0.04 0.5:0.11 1:0.05]
+path "M106.774 69.095 103.974 70.895" tool=reedbrush ink=reed F=[0:0.04 0.5:0.165 1:0.05]
+path "M111.02 75.499 108.22 77.299" tool=reedbrush ink=reed F=[0:0.04 0.5:0.1 1:0.05]
+path "M114.319 81.846 111.519 83.646" tool=reedbrush ink=reed F=[0:0.04 0.5:0.137 1:0.05]
+path "M98.778 60.667 100.18 61.174 101.701 62.005 103.315 63.122 104.995 64.485 106.715 66.058 108.448 67.801 110.169 69.677 111.849 71.648 113.464 73.676 114.986 75.722 116.389 77.748 117.646 79.717 118.731 81.59 119.618 83.329 120.28 84.896 120.69 86.253 120.822 87.362 120.65 88.184" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M120.65 88.184 120.558 88.318 120.447 88.39 120.319 88.402 120.174 88.359 120.013 88.266 119.835 88.125 119.642 87.941 119.435 87.718 119.213 87.459 118.977 87.169 118.727 86.852 118.465 86.51 118.19 86.149 117.904 85.772 117.606 85.383 117.297 84.987 116.979 84.586 116.65 84.184" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M99.603 60.93 96.803 62.73" tool=reedbrush ink=reed F=[0:0.04 0.5:0.192 1:0.05]
+path "M104.316 63.913 101.516 65.713" tool=reedbrush ink=reed F=[0:0.04 0.5:0.16 1:0.05]
+path "M109.484 68.913 106.684 70.713" tool=reedbrush ink=reed F=[0:0.04 0.5:0.108 1:0.05]
+path "M114.39 74.903 111.59 76.703" tool=reedbrush ink=reed F=[0:0.04 0.5:0.169 1:0.05]
+path "M118.32 80.855 115.52 82.655" tool=reedbrush ink=reed F=[0:0.04 0.5:0.185 1:0.05]
+path "M100.667 61 102.089 61.494 103.667 62.287 105.37 63.344 107.167 64.629 109.028 66.107 110.92 67.744 112.813 69.505 114.676 71.354 116.477 73.256 118.186 75.178 119.77 77.082 121.2 78.935 122.445 80.702 123.472 82.347 124.251 83.836 124.75 85.133 124.939 86.204 124.787 87.013" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M124.787 87.013 124.695 87.147 124.584 87.218 124.456 87.231 124.311 87.188 124.15 87.094 123.972 86.954 123.78 86.77 123.572 86.547 123.35 86.288 123.114 85.998 122.864 85.68 122.602 85.339 122.327 84.978 122.041 84.601 121.743 84.212 121.435 83.815 121.116 83.414 120.787 83.013" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M101.499 61.259 98.699 63.059" tool=reedbrush ink=reed F=[0:0.04 0.5:0.134 1:0.05]
+path "M106.439 64.089 103.639 65.889" tool=reedbrush ink=reed F=[0:0.04 0.5:0.111 1:0.05]
+path "M112.058 68.788 109.258 70.588" tool=reedbrush ink=reed F=[0:0.04 0.5:0.126 1:0.05]
+path "M117.515 74.409 114.715 76.209" tool=reedbrush ink=reed F=[0:0.04 0.5:0.122 1:0.05]
+path "M121.971 80.008 119.171 81.808" tool=reedbrush ink=reed F=[0:0.04 0.5:0.135 1:0.05]
+path "M102.556 61.333 103.995 61.807 105.622 62.543 107.402 63.509 109.299 64.676 111.28 66.014 113.308 67.491 115.349 69.078 117.368 70.744 119.329 72.459 121.198 74.192 122.938 75.914 124.516 77.593 125.897 79.2 127.044 80.704 127.923 82.075 128.499 83.282 128.738 84.296 128.603 85.085" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M128.603 85.085 128.51 85.218 128.4 85.29 128.272 85.302 128.127 85.26 127.965 85.166 127.788 85.025 127.595 84.841 127.387 84.618 127.165 84.36 126.929 84.069 126.68 83.752 126.417 83.41 126.143 83.049 125.856 82.672 125.559 82.284 125.25 81.887 124.931 81.486 124.603 81.085" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M103.394 61.585 100.594 63.385" tool=reedbrush ink=reed F=[0:0.04 0.5:0.173 1:0.05]
+path "M108.528 64.187 105.728 65.987" tool=reedbrush ink=reed F=[0:0.04 0.5:0.125 1:0.05]
+path "M114.534 68.432 111.734 70.232" tool=reedbrush ink=reed F=[0:0.04 0.5:0.111 1:0.05]
+path "M120.463 73.499 117.663 75.299" tool=reedbrush ink=reed F=[0:0.04 0.5:0.116 1:0.05]
+path "M125.37 78.568 122.57 80.368" tool=reedbrush ink=reed F=[0:0.04 0.5:0.16 1:0.05]
+path "M104.444 61.667 105.895 62.113 107.557 62.769 109.39 63.611 111.358 64.616 113.423 65.758 115.547 67.015 117.691 68.362 119.819 69.775 121.892 71.231 123.872 72.705 125.722 74.174 127.403 75.613 128.878 77 130.11 78.309 131.059 79.517 131.689 80.6 131.962 81.534 131.839 82.295" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M131.839 82.295 131.746 82.429 131.636 82.5 131.508 82.512 131.363 82.47 131.201 82.376 131.024 82.235 130.831 82.051 130.623 81.828 130.401 81.57 130.165 81.28 129.916 80.962 129.653 80.621 129.379 80.259 129.092 79.883 128.795 79.494 128.486 79.097 128.167 78.696 127.839 78.295" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M105.288 61.908 102.488 63.708" tool=reedbrush ink=reed F=[0:0.04 0.5:0.108 1:0.05]
+path "M110.557 64.196 107.757 65.996" tool=reedbrush ink=reed F=[0:0.04 0.5:0.12 1:0.05]
+path "M116.833 67.814 114.033 69.614" tool=reedbrush ink=reed F=[0:0.04 0.5:0.175 1:0.05]
+path "M123.093 72.115 120.293 73.915" tool=reedbrush ink=reed F=[0:0.04 0.5:0.181 1:0.05]
+path "M128.315 76.453 125.515 78.253" tool=reedbrush ink=reed F=[0:0.04 0.5:0.154 1:0.05]
+path "M106.333 62 107.79 62.424 109.468 63.016 111.327 63.757 113.328 64.629 115.433 65.613 117.601 66.691 119.795 67.843 121.974 69.051 124.1 70.296 126.133 71.56 128.035 72.824 129.766 74.068 131.286 75.276 132.557 76.426 133.54 77.502 134.196 78.484 134.484 79.354 134.367 80.092" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M134.367 80.092 134.274 80.226 134.164 80.298 134.036 80.31 133.891 80.267 133.73 80.174 133.552 80.033 133.359 79.849 133.152 79.626 132.929 79.367 132.693 79.077 132.444 78.76 132.182 78.418 131.907 78.057 131.621 77.68 131.323 77.291 131.014 76.895 130.696 76.494 130.367 76.092" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M107.179 62.233 104.379 64.033" tool=reedbrush ink=reed F=[0:0.04 0.5:0.186 1:0.05]
+path "M112.513 64.266 109.713 66.066" tool=reedbrush ink=reed F=[0:0.04 0.5:0.123 1:0.05]
+path "M118.917 67.374 116.117 69.174" tool=reedbrush ink=reed F=[0:0.04 0.5:0.152 1:0.05]
+path "M125.334 71.053 122.534 72.853" tool=reedbrush ink=reed F=[0:0.04 0.5:0.115 1:0.05]
+path "M130.706 74.798 127.906 76.598" tool=reedbrush ink=reed F=[0:0.04 0.5:0.161 1:0.05]
+path "M108.222 62.333 109.683 62.734 111.372 63.262 113.248 63.902 115.272 64.643 117.405 65.469 119.604 66.367 121.832 67.325 124.047 68.328 126.209 69.363 128.279 70.416 130.216 71.475 131.981 72.525 133.532 73.553 134.831 74.546 135.837 75.489 136.51 76.371 136.809 77.176 136.696 77.892" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M136.696 77.892 136.604 78.026 136.493 78.097 136.365 78.109 136.22 78.067 136.059 77.973 135.881 77.833 135.688 77.649 135.481 77.425 135.259 77.167 135.023 76.877 134.773 76.559 134.511 76.218 134.236 75.857 133.95 75.48 133.652 75.091 133.344 74.694 133.025 74.293 132.696 73.892" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M109.069 62.558 106.269 64.358" tool=reedbrush ink=reed F=[0:0.04 0.5:0.101 1:0.05]
+path "M114.447 64.335 111.647 66.135" tool=reedbrush ink=reed F=[0:0.04 0.5:0.151 1:0.05]
+path "M120.94 66.935 118.14 68.735" tool=reedbrush ink=reed F=[0:0.04 0.5:0.106 1:0.05]
+path "M127.465 69.993 124.665 71.793" tool=reedbrush ink=reed F=[0:0.04 0.5:0.177 1:0.05]
+path "M132.94 73.145 130.14 74.945" tool=reedbrush ink=reed F=[0:0.04 0.5:0.122 1:0.05]
+path "M110.111 62.667 111.564 63.045 113.232 63.507 115.075 64.044 117.056 64.649 119.135 65.314 121.276 66.03 123.439 66.789 125.586 67.582 127.679 68.403 129.679 69.242 131.549 70.091 133.249 70.942 134.741 71.788 135.988 72.619 136.95 73.428 137.59 74.206 137.868 74.946 137.747 75.639" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M137.747 75.639 137.655 75.773 137.544 75.844 137.416 75.857 137.271 75.814 137.11 75.72 136.932 75.58 136.74 75.396 136.532 75.173 136.31 74.914 136.074 74.624 135.824 74.306 135.562 73.965 135.287 73.604 135.001 73.227 134.703 72.838 134.395 72.441 134.076 72.04 133.747 71.639" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M110.955 62.883 108.155 64.683" tool=reedbrush ink=reed F=[0:0.04 0.5:0.122 1:0.05]
+path "M116.249 64.4 113.449 66.2" tool=reedbrush ink=reed F=[0:0.04 0.5:0.162 1:0.05]
+path "M122.574 66.481 119.774 68.281" tool=reedbrush ink=reed F=[0:0.04 0.5:0.129 1:0.05]
+path "M128.893 68.904 126.093 70.704" tool=reedbrush ink=reed F=[0:0.04 0.5:0.162 1:0.05]
+path "M134.172 71.451 131.372 73.251" tool=reedbrush ink=reed F=[0:0.04 0.5:0.182 1:0.05]
+path "M112 63 113.437 63.358 115.058 63.763 116.828 64.212 118.713 64.701 120.679 65.227 122.69 65.785 124.712 66.372 126.711 66.985 128.652 67.621 130.5 68.275 132.221 68.943 133.78 69.623 135.144 70.311 136.276 71.003 137.142 71.696 137.709 72.385 137.941 73.069 137.804 73.741" tool=nightbrush ink=night F=[0:0.04 0.5:0.38 1:0.05]
+path "M137.804 73.741 137.711 73.875 137.601 73.947 137.473 73.959 137.328 73.917 137.166 73.823 136.989 73.682 136.796 73.498 136.588 73.275 136.366 73.016 136.13 72.726 135.881 72.409 135.618 72.067 135.344 71.706 135.057 71.329 134.76 70.941 134.451 70.544 134.132 70.143 133.804 69.741" tool=nightbrush ink=night F=[0:0.04 0.5:0.26 1:0.05]
+path "M112.838 63.209 110.038 65.009" tool=reedbrush ink=reed F=[0:0.04 0.5:0.191 1:0.05]
+path "M117.948 64.501 115.148 66.301" tool=reedbrush ink=reed F=[0:0.04 0.5:0.173 1:0.05]
+path "M123.904 66.134 121.104 67.934" tool=reedbrush ink=reed F=[0:0.04 0.5:0.162 1:0.05]
+path "M129.774 68.011 126.974 69.811" tool=reedbrush ink=reed F=[0:0.04 0.5:0.141 1:0.05]
+path "M134.624 70.035 131.824 71.835" tool=reedbrush ink=reed F=[0:0.04 0.5:0.146 1:0.05]
+path "M100 54 C110 56 131 67 140 77" tool=nightbrush ink=night F=[0:0.04 0.5:0.6 1:0.05]
+path "M104.0 55.0 q2.9 1.05 5.2 4.7" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M106.13 56.25 q2.9 1.05 5.2 4.7" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M108.26 57.5 q2.9 1.05 5.2 4.7" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M110.39 58.75 q2.9 1.05 5.2 4.7" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M112.52 60.0 q2.9 1.05 5.2 4.7" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M114.65 61.25 q2.9 1.05 5.2 4.7" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M116.78 62.5 q2.9 1.05 5.2 4.7" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M118.91 63.75 q2.9 1.05 5.2 4.7" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M121.03999999999999 65.0 q2.9 1.05 5.2 4.7" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M123.17 66.25 q2.9 1.05 5.2 4.7" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M125.3 67.5 q2.9 1.05 5.2 4.7" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M127.43 68.75 q2.9 1.05 5.2 4.7" tool=nightbrush ink=night F=[0:0.04 0.5:0.27 1:0.05]
+path "M98.384 65.819 100.784 66.319 104.657 69.667" tool=mistbrush ink=mist F=[0:0.04 0.5:0.222 1:0.05]
+path "M100.249 60.815 102.649 61.315 105.134 63.478" tool=nightbrush ink=night F=[0:0.04 0.5:0.187 1:0.05]
+path "M104.057 67.003 106.457 67.503 106.725 68.847" tool=reedbrush ink=reed F=[0:0.04 0.5:0.172 1:0.05]
+path "M102.858 60.1 105.258 60.6 108.047 63.827" tool=reedbrush ink=reed F=[0:0.04 0.5:0.217 1:0.05]
+path "M85.373 66.311 87.773 66.811 89.288 67.923" tool=reedbrush ink=reed F=[0:0.04 0.5:0.101 1:0.05]
+path "M85.077 64.041 87.477 64.541 92.074 65.998" tool=mistbrush ink=mist F=[0:0.04 0.5:0.12 1:0.05]
+path "M98.701 58.656 101.101 59.156 104.639 62.602" tool=nightbrush ink=night F=[0:0.04 0.5:0.226 1:0.05]
+path "M106.45 60.135 108.85 60.635 112.516 63.376" tool=mistbrush ink=mist F=[0:0.04 0.5:0.113 1:0.05]
+path "M79.591 61.444 81.991 61.944 86.77 64.946" tool=mistbrush ink=mist F=[0:0.04 0.5:0.169 1:0.05]
+path "M96.794 67.568 99.194 68.068 100.152 69.241" tool=nightbrush ink=night F=[0:0.04 0.5:0.227 1:0.05]
+path "M78.669 58.689 81.069 59.189 85.609 61.984" tool=mistbrush ink=mist F=[0:0.04 0.5:0.242 1:0.05]
+path "M98.36 65.894 100.76 66.394 104.887 68.942" tool=reedbrush ink=reed F=[0:0.04 0.5:0.231 1:0.05]
+path "M105.28 60.843 107.68 61.343 110.511 64.662" tool=reedbrush ink=reed F=[0:0.04 0.5:0.215 1:0.05]
+path "M83.22 64.79 85.62 65.29 86.132 66.537" tool=mistbrush ink=mist F=[0:0.04 0.5:0.183 1:0.05]
+path "M99.81 61.753 102.21 62.253 104.067 63.623" tool=reedbrush ink=reed F=[0:0.04 0.5:0.121 1:0.05]
+path "M103.988 60.217 106.388 60.717 110.498 62.771" tool=mistbrush ink=mist F=[0:0.04 0.5:0.22 1:0.05]
+path "M94.173 58.139 96.573 58.639 96.835 59.641" tool=mistbrush ink=mist F=[0:0.04 0.5:0.214 1:0.05]
+path "M89.699 65.362 92.099 65.862 94.736 67.586" tool=nightbrush ink=night F=[0:0.04 0.5:0.122 1:0.05]
+path "M81.614 60.506 84.014 61.006 87.487 64.073" tool=reedbrush ink=reed F=[0:0.04 0.5:0.193 1:0.05]
+path "M101.66 64.924 104.06 65.424 108.907 67.682" tool=nightbrush ink=night F=[0:0.04 0.5:0.232 1:0.05]
+path "M104.984 59.326 107.384 59.826 111.615 60.972" tool=reedbrush ink=reed F=[0:0.04 0.5:0.164 1:0.05]
+path "M94.446 61.951 96.846 62.451 100.971 65.591" tool=mistbrush ink=mist F=[0:0.04 0.5:0.238 1:0.05]
+path "M78.804 61.961 81.204 62.461 83.69 65.797" tool=reedbrush ink=reed F=[0:0.04 0.5:0.12 1:0.05]
+path "M105.429 61.563 107.829 62.063 109.773 64.314" tool=mistbrush ink=mist F=[0:0.04 0.5:0.21 1:0.05]
+path "M85.909 58.491 88.309 58.991 88.86 62.514" tool=nightbrush ink=night F=[0:0.04 0.5:0.109 1:0.05]
+path "M98.953 59.033 101.353 59.533 103.623 61.265" tool=mistbrush ink=mist F=[0:0.04 0.5:0.105 1:0.05]
+path "M77.957 63.642 80.357 64.142 80.467 65.969" tool=nightbrush ink=night F=[0:0.04 0.5:0.163 1:0.05]
+path "M95.598 63.042 97.998 63.542 99.481 66.487" tool=mistbrush ink=mist F=[0:0.04 0.5:0.167 1:0.05]
+path "M99.949 63.226 102.349 63.726 106.735 65.971" tool=nightbrush ink=night F=[0:0.04 0.5:0.152 1:0.05]
+path "M101.065 65.643 103.465 66.143 103.806 67.72" tool=reedbrush ink=reed F=[0:0.04 0.5:0.236 1:0.05]
+path "M85.743 59.216 88.143 59.716 89.325 62.805" tool=mistbrush ink=mist F=[0:0.04 0.5:0.212 1:0.05]
+path "M81.531 58.4 83.931 58.9 87.177 61.636" tool=mistbrush ink=mist F=[0:0.04 0.5:0.192 1:0.05]
+path "M89.041 62.307 91.441 62.807 92.744 65.174" tool=mistbrush ink=mist F=[0:0.04 0.5:0.161 1:0.05]
+path "M97.198 59.795 99.598 60.295 102.319 63.825" tool=reedbrush ink=reed F=[0:0.04 0.5:0.238 1:0.05]
+
+# The pearl edge of the secondaries and a last narrow striation
+dip reednib reed dwell=.6s
+path "M80.727 75.326 78.574 77.324 76.294 79.269 73.903 81.151 71.416 82.962 68.849 84.691 66.216 86.33 63.534 87.867 60.817 89.295 58.081 90.603 55.341 91.782" tool=reednib ink=reed F=[0:0.08 0.5:0.22 1:0.12] tilt=37 az=58 speed=105
+path "M84.946 77.622 83.068 79.886 81.062 82.103 78.944 84.26 76.725 86.348 74.42 88.354 72.044 90.268 69.609 92.079 67.129 93.776 64.619 95.346 62.093 96.78" tool=reednib ink=reed F=[0:0.08 0.5:0.22 1:0.12] tilt=37 az=58 speed=105
+path "M89.542 79.785 87.998 82.288 86.325 84.748 84.537 87.153 82.644 89.491 80.659 91.748 78.593 93.912 76.46 95.97 74.27 97.911 72.036 99.72 69.77 101.387" tool=reednib ink=reed F=[0:0.08 0.5:0.22 1:0.12] tilt=37 az=58 speed=105
+path "M94.354 81.487 93.177 84.152 91.871 86.779 90.446 89.354 88.911 91.865 87.278 94.298 85.556 96.638 83.754 98.873 81.884 100.989 79.955 102.971 77.977 104.807" tool=reednib ink=reed F=[0:0.08 0.5:0.22 1:0.12] tilt=37 az=58 speed=105
+path "M99.329 82.633 98.544 85.369 97.629 88.072 96.591 90.728 95.44 93.323 94.183 95.843 92.828 98.274 91.382 100.601 89.853 102.811 88.25 104.889 86.581 106.821" tool=reednib ink=reed F=[0:0.08 0.5:0.22 1:0.12] tilt=37 az=58 speed=105
+path "M104.177 83.38 103.765 86.122 103.221 88.836 102.553 91.508 101.766 94.123 100.866 96.667 99.859 99.126 98.75 101.485 97.546 103.731 96.253 105.848 94.876 107.823" tool=reednib ink=reed F=[0:0.08 0.5:0.22 1:0.12] tilt=37 az=58 speed=105
+path "M108.828 83.919 108.757 86.634 108.555 89.325 108.225 91.978 107.772 94.58 107.2 97.115 106.512 99.57 105.712 101.93 104.806 104.181 103.795 106.308 102.686 108.298" tool=reednib ink=reed F=[0:0.08 0.5:0.22 1:0.12] tilt=37 az=58 speed=105
+path "M113.28 84.21 113.521 86.858 113.63 89.487 113.608 92.082 113.459 94.632 113.184 97.12 112.786 99.533 112.268 101.858 111.631 104.079 110.878 106.184 110.011 108.157" tool=reednib ink=reed F=[0:0.08 0.5:0.22 1:0.12] tilt=37 az=58 speed=105
+path "M117.517 84.12 118.036 86.643 118.422 89.151 118.675 91.632 118.797 94.071 118.787 96.456 118.648 98.773 118.38 101.008 117.983 103.148 117.458 105.18 116.807 107.089" tool=reednib ink=reed F=[0:0.08 0.5:0.22 1:0.12] tilt=37 az=58 speed=105
+path "M121.537 83.715 122.301 86.067 122.931 88.408 123.426 90.728 123.786 93.012 124.01 95.248 124.097 97.424 124.048 99.527 123.861 101.544 123.537 103.462 123.074 105.27" tool=reednib ink=reed F=[0:0.08 0.5:0.22 1:0.12] tilt=37 az=58 speed=105
+path "M125.342 82.954 126.318 85.083 127.158 87.206 127.862 89.312 128.426 91.39 128.851 93.428 129.133 95.414 129.273 97.337 129.266 99.185 129.113 100.947 128.812 102.611" tool=reednib ink=reed F=[0:0.08 0.5:0.22 1:0.12] tilt=37 az=58 speed=105
+path "M129.003 81.686 130.168 83.519 131.197 85.351 132.087 87.172 132.835 88.971 133.438 90.739 133.895 92.465 134.201 94.141 134.356 95.754 134.355 97.297 134.197 98.758" tool=reednib ink=reed F=[0:0.08 0.5:0.22 1:0.12] tilt=37 az=58 speed=105
+path "M46.943 37.836 44.294 36.672 41.563 35.575 38.769 34.55 35.928 33.602 33.055 32.736 30.17 31.957 27.287 31.271 24.423 30.682 21.596 30.196" tool=reednib ink=reed F=[0:0.08 0.5:0.25 1:0.12] tilt=37 az=58 speed=105
+path "M48.272 35.452 45.483 34.002 42.616 32.624 39.689 31.324 36.718 30.11 33.723 28.988 30.718 27.964 27.724 27.044 24.756 26.237 21.832 25.547" tool=reednib ink=reed F=[0:0.08 0.5:0.25 1:0.12] tilt=37 az=58 speed=105
+path "M50.349 33.178 47.52 31.46 44.616 29.819 41.655 28.263 38.652 26.8 35.628 25.438 32.598 24.185 29.581 23.049 26.594 22.038 23.655 21.159" tool=reednib ink=reed F=[0:0.08 0.5:0.25 1:0.12] tilt=37 az=58 speed=105
+path "M52.987 31.171 50.193 29.225 47.327 27.362 44.405 25.59 41.444 23.919 38.462 22.357 35.476 20.913 32.503 19.597 29.561 18.418 26.668 17.384" tool=reednib ink=reed F=[0:0.08 0.5:0.25 1:0.12] tilt=37 az=58 speed=105
+path "M56.309 29.277 53.643 27.127 50.906 25.064 48.114 23.098 45.283 21.24 42.431 19.499 39.573 17.885 36.727 16.41 33.909 15.082 31.136 13.911" tool=reednib ink=reed F=[0:0.08 0.5:0.25 1:0.12] tilt=37 az=58 speed=105
+path "M60.421 27.655 57.988 25.346 55.485 23.129 52.927 21.014 50.329 19.013 47.706 17.137 45.075 15.395 42.45 13.8 39.846 12.362 37.279 11.092" tool=reednib ink=reed F=[0:0.08 0.5:0.25 1:0.12] tilt=37 az=58 speed=105
+path "M65.032 26.655 62.898 24.28 60.695 22.001 58.437 19.829 56.136 17.776 53.808 15.852 51.464 14.068 49.119 12.437 46.787 10.968 44.48 9.674" tool=reednib ink=reed F=[0:0.08 0.5:0.25 1:0.12] tilt=37 az=58 speed=105
+path "M69.746 25.983 67.925 23.596 66.037 21.31 64.092 19.134 62.103 17.081 60.081 15.161 58.038 13.386 55.986 11.767 53.937 10.315 51.901 9.041" tool=reednib ink=reed F=[0:0.08 0.5:0.25 1:0.12] tilt=37 az=58 speed=105
+path "M74.315 25.431 72.788 23.059 71.195 20.792 69.544 18.639 67.847 16.612 66.113 14.722 64.353 12.98 62.577 11.397 60.794 9.983 59.014 8.751" tool=reednib ink=reed F=[0:0.08 0.5:0.25 1:0.12] tilt=37 az=58 speed=105
+path "M78.905 25.001 77.674 22.671 76.379 20.448 75.025 18.344 73.623 16.369 72.18 14.534 70.705 12.849 69.207 11.326 67.693 9.974 66.171 8.805" tool=reednib ink=reed F=[0:0.08 0.5:0.25 1:0.12] tilt=37 az=58 speed=105
+path "M83.681 24.739 82.773 22.481 81.799 20.335 80.768 18.311 79.685 16.418 78.557 14.668 77.39 13.07 76.192 11.634 74.968 10.372 73.725 9.291" tool=reednib ink=reed F=[0:0.08 0.5:0.25 1:0.12] tilt=37 az=58 speed=105
+path "M88.395 24.671 87.8 22.52 87.141 20.484 86.423 18.573 85.651 16.796 84.83 15.163 83.964 13.682 83.058 12.365 82.118 11.22 81.147 10.256" tool=reednib ink=reed F=[0:0.08 0.5:0.25 1:0.12] tilt=37 az=58 speed=105
+path "M92.819 24.763 92.498 22.746 92.115 20.848 91.672 19.077 91.173 17.443 90.622 15.953 90.021 14.616 89.373 13.441 88.682 12.437 87.951 11.612" tool=reednib ink=reed F=[0:0.08 0.5:0.25 1:0.12] tilt=37 az=58 speed=105
+path "M96.993 25.17 96.913 23.333 96.772 21.619 96.572 20.034 96.314 18.586 96.001 17.283 95.634 16.133 95.214 15.142 94.744 14.318 94.226 13.67" tool=reednib ink=reed F=[0:0.08 0.5:0.25 1:0.12] tilt=37 az=58 speed=105
+path "M100.794 25.963 100.905 24.361 100.957 22.883 100.949 21.537 100.884 20.328 100.761 19.263 100.581 18.348 100.345 17.589 100.054 16.992 99.708 16.563" tool=reednib ink=reed F=[0:0.08 0.5:0.25 1:0.12] tilt=37 az=58 speed=105
+dip nightnib night dwell=.6s
+path "M168 41 C170 41 172 42 173 45" tool=nightnib ink=night F=[0:0.08 0.5:0.43 1:0.12] tilt=37 az=58 speed=105
+path "M158 46 Q160 44 164 43" tool=nightnib ink=night F=[0:0.08 0.5:0.49 1:0.12] tilt=37 az=58 speed=105
+path "M156 48 Q161 46 165 44" tool=nightnib ink=night F=[0:0.08 0.5:0.38 1:0.12] tilt=37 az=58 speed=105

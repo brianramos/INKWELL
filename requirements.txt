@@ -1,0 +1,16 @@
+# INKWELL. Build the C core first with `make` (gcc with OpenMP).
+# Tested with Python 3.13: numpy 2.5.3, Pillow 13.0.0, scipy 1.18.1, contourpy 1.4.0,
+# matplotlib 3.11.2, pytest 9.1.1. The renderer alone also ran on Python 3.10
+# (numpy 2.2.6, Pillow 12.3.0) for every final of Issue 1.
+
+# Rendering
+numpy
+Pillow
+
+# Drawing library (inkwell.draw)
+scipy
+contourpy
+matplotlib
+
+# Tests
+pytest

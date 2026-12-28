@@ -1,0 +1,41 @@
+[
+  {
+    "title": "Bycatch",
+    "plates": [
+      "bycatch"
+    ],
+    "label": "The float goes under. The rod bends. When the catch finally surfaces, it carries a float of its own. Only one of these two anglers has anything to say about the size of the other.",
+    "process": "Final wet render in entropy mode at 350 dpi. A G nib flicks up the spray. Pressure changes taper the rod, and each letter has its own pen path. After a two-minute cure, a sable brush leaves a pale blue wake.",
+    "install": "",
+    "widths_mm": [
+      110
+    ],
+    "gap_mm": 0
+  },
+  {
+    "title": "Half a Second of Winter",
+    "plates": [
+      "crossing"
+    ],
+    "label": "The tip of the bill has already left the sun. The trailing toes will never touch it. Between them, the crane folds a morning’s worth of light into the narrow white stripe along its neck.",
+    "process": "Final wet render in entropy mode with a 600 dpi override on a 208 × 120 mm score. Rows of vermilion felt stop at the neck. Each primary feather is a single pressure swell. One hairline of red reaches past the disc towards the crane’s crown.",
+    "install": "Print one untrimmed image at 2600 × 1500 mm on matte stock. The 4914 × 2835 px plate gives 48 ppi at this scale. Mount flush on a rigid panel with a concealed cleat. Centre the panel on a clear wall at least 3.6 m wide with its lower edge 750 mm above the floor. Keep 500 mm clear on either side. Approach from the left at 3.5 to 5 m, then move in to inspect the split feathers.",
+    "widths_mm": [
+      2600
+    ],
+    "gap_mm": 0
+  },
+  {
+    "title": "Our Lady of the Undertow",
+    "plates": [
+      "votive"
+    ],
+    "label": "Fifteen small eyes keep watch above the tide. Four more swing below it on chains. Asked what she has seen, the creature offers a single red tear.",
+    "process": "Final wet render in entropy mode at 330 dpi. Two sets of bowed lines cross in the eyelids. A freshly dipped G nib scores the iris. The highlights are two pinholes of untouched yellow stock.",
+    "install": "",
+    "widths_mm": [
+      207
+    ],
+    "gap_mm": 0
+  }
+]

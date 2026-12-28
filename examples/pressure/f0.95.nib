@@ -1,0 +1,8 @@
+nib 0
+page size=(60mm,29mm) dpi=400 seed=234 title="One curve / 0.95 N" settle=60s
+paper sheet = watercolor-cold
+ink carbon = india
+tool brush = sable-6
+hand tilt=44deg az=25deg
+dip brush carbon depth=8mm dwell=0.4s wipe=0.42
+path "M 4 21 C 17 21, 15 5, 28 8 S 39 27, 56 10" duration=0.62s F=[0:0.01 0.34:0.95 0.55:0.95 1:0.01]

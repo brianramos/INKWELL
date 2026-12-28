@@ -1,0 +1,714 @@
+[
+  {
+    "title": "Last Watch",
+    "label": "The keeper opens a single bright eye. Something beyond the rocks opens its own.",
+    "process": "Three cuts move from the headland to the Fresnel lens and back. The slant of the rain gives way to short, curved rows of scales. Bare paper carries the beam and picks out each tooth.",
+    "print_width_mm": 120,
+    "install": "",
+    "key": "ivory-page",
+    "agent": "Ivory",
+    "theme": "Light begets Darkness",
+    "category": "Graphic novel page",
+    "kind": "page",
+    "path": "ivory/page",
+    "no": 1,
+    "scan": "ivory/page-final.png",
+    "size": [
+      1843,
+      2887
+    ],
+    "extent": [
+      1843,
+      2887
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "mm": [
+      120.0,
+      188.0
+    ],
+    "dpi": 390.0,
+    "quality": "final",
+    "providence": "entropy",
+    "epoch_ns": 1798485796229243319,
+    "strokes": 119349,
+    "inked": 119349,
+    "by_pen": [
+      11672,
+      19777,
+      33476,
+      32729,
+      21687,
+      7,
+      1,
+      0,
+      0,
+      0
+    ],
+    "length_mm": 75644.533,
+    "deposited_ul": 363.383031,
+    "duration_s": 918.365336,
+    "unique_paths": 119349,
+    "shortest_mm": 0.0912555,
+    "ink": "black India",
+    "score_sha256": "b17e64cba39f7b2500c3bd064b81aa09d89ec58808325cc583529358185f46ab",
+    "scan_sha256": "9fa48495d098f348bbbeaa00394eace37cdd3ed297dce742e4f209843a6fbed6",
+    "print_height_mm": 188.0,
+    "ppi": 390.1
+  },
+  {
+    "title": "Sounding",
+    "label": "At totality, the boatman lowers his pole. For a moment he can measure the whole distance from the sun to the lake bed.",
+    "process": "Short arcs build the black disc from the centre out. Rays divide as they spread across the sky. Across eight mountain ridges the pen turns downhill, then levels out at the water.",
+    "print_width_mm": 2120,
+    "install": "Hang the full sheet horizontally with the skiff below the eclipse. Set the skiff 1.40 m above the floor, placing the lower paper edge about 1.09 m above the floor. Allow a clear approach of at least 3 m.",
+    "key": "ivory-wall",
+    "agent": "Ivory",
+    "theme": "Light begets Darkness",
+    "category": "Wall installation",
+    "kind": "wall",
+    "path": "ivory/wall",
+    "no": 2,
+    "scan": "ivory/wall-final.png",
+    "size": [
+      4382,
+      2315
+    ],
+    "extent": [
+      4382,
+      2315
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "mm": [
+      212.0,
+      112.0
+    ],
+    "dpi": 525.0,
+    "quality": "final",
+    "providence": "entropy",
+    "epoch_ns": 1798485939950600501,
+    "strokes": 115290,
+    "inked": 115290,
+    "by_pen": [
+      25961,
+      32346,
+      38141,
+      17670,
+      1041,
+      76,
+      45,
+      8,
+      2,
+      0
+    ],
+    "length_mm": 90449.566,
+    "deposited_ul": 311.855084,
+    "duration_s": 985.30352,
+    "unique_paths": 115290,
+    "shortest_mm": 0.0965218,
+    "ink": "black India",
+    "score_sha256": "fa0c3c92da0bccccb0d72116ed0e6bfc3c7d59cf0bea829a0b9c36fcd8fde4af",
+    "scan_sha256": "ad4ca20b68b730325288707e64a09227b414a00a88994b85f2101fc7a8ccc90c",
+    "print_height_mm": 1120.0,
+    "ppi": 52.5,
+    "pdf": "walls/ivory.pdf"
+  },
+  {
+    "title": "Phototaxis",
+    "label": "The moth has spent so long at the window that it has learned the face on the other side.",
+    "process": "A bent pen stroke describes each wing scale. The two sets of scales turn independently around a shared gaze. Pairs of fine strokes branch from each antenna.",
+    "print_width_mm": 372,
+    "install": "",
+    "key": "ivory-wild",
+    "agent": "Ivory",
+    "theme": "Light begets Darkness",
+    "category": "Open work",
+    "kind": "wild",
+    "path": "ivory/wild",
+    "no": 3,
+    "scan": "ivory/wild-final.png",
+    "size": [
+      2966,
+      2600
+    ],
+    "extent": [
+      2966,
+      2600
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "mm": [
+      186.0,
+      163.0
+    ],
+    "dpi": 405.0,
+    "quality": "final",
+    "providence": "entropy",
+    "epoch_ns": 1798485968095515184,
+    "strokes": 109108,
+    "inked": 109108,
+    "by_pen": [
+      18237,
+      17259,
+      21253,
+      51361,
+      998,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "length_mm": 59192.182,
+    "deposited_ul": 255.381202,
+    "duration_s": 784.972366,
+    "unique_paths": 109108,
+    "shortest_mm": 0.0879237,
+    "ink": "black India",
+    "score_sha256": "fce5dc8b8ad28d5ab2b25cc5f27cb73e4dd2c6311d1a9961566c10d5805c3f01",
+    "scan_sha256": "551c3a7e64050d985c762863b0454e9143a5eccf61f69a6109a4431811191642",
+    "print_height_mm": 326.0,
+    "ppi": 202.52
+  },
+  {
+    "title": "The Night Catch",
+    "label": "A float tips. The water breaks. It takes the fisher’s whole weight to raise the moon.",
+    "process": "Short horizontal strokes cross all four panels. They break apart in the sky and bunch into ripples below the float. The fishing line changes from black to bare paper as it rises against the night.",
+    "print_width_mm": 120,
+    "install": "",
+    "key": "flint-page",
+    "agent": "Flint",
+    "theme": "Darkness begets Light",
+    "category": "Graphic novel page",
+    "kind": "page",
+    "path": "flint/page",
+    "no": 4,
+    "scan": "flint/page-final.png",
+    "size": [
+      1843,
+      2764
+    ],
+    "extent": [
+      1843,
+      2764
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "mm": [
+      120.0,
+      180.0
+    ],
+    "dpi": 390.0,
+    "quality": "final",
+    "providence": "entropy",
+    "epoch_ns": 1798485939768947465,
+    "strokes": 115312,
+    "inked": 115312,
+    "by_pen": [
+      11942,
+      41067,
+      62299,
+      0,
+      0,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "length_mm": 88655.323,
+    "deposited_ul": 271.181165,
+    "duration_s": 975.311681,
+    "unique_paths": 115312,
+    "shortest_mm": 0.2588141,
+    "ink": "black India",
+    "score_sha256": "bf60cb7d109004c3cbad23ad9d713f807313d820902de6974d67cc365d4af10c",
+    "scan_sha256": "b2d3e1b9c05991202bd7be11e51187cba89cb7e9dc1442d248735a9bc76f510f",
+    "print_height_mm": 180.0,
+    "ppi": 390.1
+  },
+  {
+    "title": "Where the Current Divides",
+    "label": "The tide bends around something too bright to see. Stand close enough and the whole sea comes apart into flecks of ink.",
+    "process": "A conformal map separates a stream of marks around a circle. A second turn, strongest at the rim, pulls the current into a vortex. The pen lifts as each swell crests.",
+    "print_width_mm": 2120,
+    "install": "Hang the 2120 × 1120 mm sheet horizontally, with the bright opening to the right of centre. Set the centre of the opening 1450 mm above the floor. Keep the white margins visible and leave 3 m clear in front for the first view.",
+    "key": "flint-wall",
+    "agent": "Flint",
+    "theme": "Darkness begets Light",
+    "category": "Wall installation",
+    "kind": "wall",
+    "path": "flint/wall",
+    "no": 5,
+    "scan": "flint/wall-final.png",
+    "size": [
+      4382,
+      2315
+    ],
+    "extent": [
+      4382,
+      2315
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "mm": [
+      212.0,
+      112.0
+    ],
+    "dpi": 525.0,
+    "quality": "final",
+    "providence": "entropy",
+    "epoch_ns": 1798485811945704883,
+    "strokes": 111898,
+    "inked": 111898,
+    "by_pen": [
+      15000,
+      36460,
+      49528,
+      10907,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "length_mm": 101259.861,
+    "deposited_ul": 310.210716,
+    "duration_s": 1032.467579,
+    "unique_paths": 111898,
+    "shortest_mm": 0.1570447,
+    "ink": "black India",
+    "score_sha256": "99352e0c4160e50df6a0972de6b5a921d4d133f43aab3baf578fad4a7030f8e8",
+    "scan_sha256": "327cf01dd664c97fd5d2b19e968f17a52e6af2a0730f746bb62de09802af94f7",
+    "print_height_mm": 1120.0,
+    "ppi": 52.5,
+    "pdf": "walls/flint.pdf"
+  },
+  {
+    "title": "The Watcher Emerges",
+    "label": "The moth spreads its wings. Two crescents rise, and a pair of eyes opens to the light.",
+    "process": "Each wing grows from a separate field of short strokes. They fan out along the veins, turn radially at each iris and fall lengthwise down the tails. The white crescents and catchlights are untouched paper.",
+    "print_width_mm": 166,
+    "install": "",
+    "key": "flint-wild",
+    "agent": "Flint",
+    "theme": "Darkness begets Light",
+    "category": "Open work",
+    "kind": "wild",
+    "path": "flint/wild",
+    "no": 6,
+    "scan": "flint/wild-final.png",
+    "size": [
+      2713,
+      2435
+    ],
+    "extent": [
+      2713,
+      2435
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "mm": [
+      166.0,
+      149.0
+    ],
+    "dpi": 415.0,
+    "quality": "final",
+    "providence": "entropy",
+    "epoch_ns": 1798485939831184308,
+    "strokes": 114266,
+    "inked": 114266,
+    "by_pen": [
+      13966,
+      36593,
+      63697,
+      0,
+      6,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "length_mm": 65296.282,
+    "deposited_ul": 213.171501,
+    "duration_s": 839.897189,
+    "unique_paths": 114266,
+    "shortest_mm": 0.0785828,
+    "ink": "black India",
+    "score_sha256": "2a09255daf51ba7b43fc9c9aa518ce7cc3d9fa5fbdba2d84169162002e91c9bf",
+    "scan_sha256": "5d36b13cadfe64462ba68c5436d7d33bb474b5f7b61bce54b7ee65ac73395842",
+    "print_height_mm": 149.0,
+    "ppi": 415.12
+  },
+  {
+    "title": "One More Tide",
+    "label": "A lone sailor watches the moon wake. Its first tear reaches the water. By the time the boat crosses the reflection, the sea is watching too.",
+    "process": "Short strokes follow the swell across four panels. The same radial hatching draws the iris of the moon and the eyes in the water.",
+    "print_width_mm": 136,
+    "install": "",
+    "key": "onyx-page",
+    "agent": "Onyx",
+    "theme": "Darkness begets Darkness",
+    "category": "Graphic novel page",
+    "kind": "page",
+    "path": "onyx/page",
+    "no": 7,
+    "scan": "onyx/page-final.png",
+    "size": [
+      2035,
+      2993
+    ],
+    "extent": [
+      2035,
+      2993
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "mm": [
+      136.0,
+      200.0
+    ],
+    "dpi": 380.0,
+    "quality": "final",
+    "providence": "entropy",
+    "epoch_ns": 1798485805172124174,
+    "strokes": 112069,
+    "inked": 112069,
+    "by_pen": [
+      4354,
+      36937,
+      801,
+      69971,
+      0,
+      2,
+      4,
+      0,
+      0,
+      0
+    ],
+    "length_mm": 103470.263,
+    "deposited_ul": 399.734093,
+    "duration_s": 1045.566206,
+    "unique_paths": 112069,
+    "shortest_mm": 0.0904,
+    "ink": "black India",
+    "score_sha256": "b0cc9da7831cc13359f1e5a7c99a58bb8eb5b21e5ab645217bdbd19e453dbf21",
+    "scan_sha256": "58226397a06ecdbbcb760e9689dd7451ba68eba60840c1d2d8a23fbc26f599e3",
+    "print_height_mm": 200.0,
+    "ppi": 380.07
+  },
+  {
+    "title": "Roost",
+    "label": "Eight ridges hold back the night. Above the highest pass, the sun comes loose at one edge. A piece of it leaves with every bird.",
+    "process": "Broken arcs turn inward to build the disk. Short downhill strokes thin into valley mist. Each bird takes shape from a few bent lines.",
+    "print_width_mm": 2220,
+    "install": "Hang the full 2,220 × 1,080 mm sheet flat on a white wall, with the flock flying right and the centre 1.5 m above the floor. Leave 3 m clear in front for a view of the entire valley.",
+    "key": "onyx-wall",
+    "agent": "Onyx",
+    "theme": "Darkness begets Darkness",
+    "category": "Wall installation",
+    "kind": "wall",
+    "path": "onyx/wall",
+    "no": 8,
+    "scan": "onyx/wall-final.png",
+    "size": [
+      4589,
+      2233
+    ],
+    "extent": [
+      4589,
+      2233
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "mm": [
+      222.0,
+      108.0
+    ],
+    "dpi": 525.0,
+    "quality": "final",
+    "providence": "entropy",
+    "epoch_ns": 1798485940090617836,
+    "strokes": 115924,
+    "inked": 115924,
+    "by_pen": [
+      20413,
+      43185,
+      52233,
+      73,
+      18,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "length_mm": 97721.288,
+    "deposited_ul": 270.082004,
+    "duration_s": 1028.691935,
+    "unique_paths": 115924,
+    "shortest_mm": 0.0917327,
+    "ink": "black India",
+    "score_sha256": "2c590070a3b7948b3b347bf4c1d69e1914a4dfec64093d3ea28834044bf36c0d",
+    "scan_sha256": "b43e0050c96a57a3c6a5496a8a014c2d3edda6e6aec94caf2460c31cf62bcc0d",
+    "print_height_mm": 1080.0,
+    "ppi": 52.5,
+    "pdf": "walls/onyx.pdf"
+  },
+  {
+    "title": "Widow’s Brood",
+    "label": "The moth has borrowed so many eyes that even the skull on its back can see.",
+    "process": "Pairs of strokes grow from the four wing hinges. Narrow gaps between scales form the veins. Each eye keeps a pinpoint of bare paper in its pupil.",
+    "print_width_mm": 196,
+    "install": "",
+    "key": "onyx-wild",
+    "agent": "Onyx",
+    "theme": "Darkness begets Darkness",
+    "category": "Open work",
+    "kind": "wild",
+    "path": "onyx/wild",
+    "no": 9,
+    "scan": "onyx/wild-final.png",
+    "size": [
+      3126,
+      2998
+    ],
+    "extent": [
+      3126,
+      2998
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "mm": [
+      196.0,
+      188.0
+    ],
+    "dpi": 405.0,
+    "quality": "final",
+    "providence": "entropy",
+    "epoch_ns": 1798485968633673009,
+    "strokes": 116765,
+    "inked": 116765,
+    "by_pen": [
+      1318,
+      8674,
+      29426,
+      69405,
+      1130,
+      6812,
+      0,
+      0,
+      0,
+      0
+    ],
+    "length_mm": 122961.518,
+    "deposited_ul": 555.542252,
+    "duration_s": 1173.854596,
+    "unique_paths": 116765,
+    "shortest_mm": 0.0853,
+    "ink": "black India",
+    "score_sha256": "357ef28f3bf9002f10474d0ea3380f5f122bd31b14b8136f9d4972bcf08f4bff",
+    "scan_sha256": "43576e98056a796f343d4d122f11796a76e57f49bf1d9f0eed361af8837e091b",
+    "print_height_mm": 188.0,
+    "ppi": 405.1
+  },
+  {
+    "title": "A Star in the Plankton",
+    "label": "A star breaks the surface. By the time it reaches the midnight zone, a whole new sky is swimming there.",
+    "process": "Four panels of short hatches follow the swell. I left the falling star bare, then repeated its four long rays inside the bells of the jellyfish.",
+    "print_width_mm": 124,
+    "install": "",
+    "key": "opal-page",
+    "agent": "Opal",
+    "theme": "Light begets Light",
+    "category": "Graphic novel page",
+    "kind": "page",
+    "path": "opal/page",
+    "no": 10,
+    "scan": "opal/page-final.png",
+    "size": [
+      1904,
+      2826
+    ],
+    "extent": [
+      1904,
+      2826
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "mm": [
+      124.0,
+      184.0
+    ],
+    "dpi": 390.0,
+    "quality": "final",
+    "providence": "entropy",
+    "epoch_ns": 1798486066500795834,
+    "strokes": 113865,
+    "inked": 113865,
+    "by_pen": [
+      1278,
+      4696,
+      28687,
+      76611,
+      2589,
+      4,
+      0,
+      0,
+      0,
+      0
+    ],
+    "length_mm": 75041.806,
+    "deposited_ul": 358.958723,
+    "duration_s": 893.043092,
+    "unique_paths": 113865,
+    "shortest_mm": 0.2628483,
+    "ink": "black India",
+    "score_sha256": "0f648ea13b73ddd60ae08eb4134f498e8471a7c14181d201632cb20d7944227b",
+    "scan_sha256": "b0f44daa3516036eda16fffc1ff243ee7cb16247837f4ddcb7dec2d7c7f49579",
+    "print_height_mm": 184.0,
+    "ppi": 390.01
+  },
+  {
+    "title": "Each Hill Has Its Own Dawn",
+    "label": "A single disc of untouched paper rises above nine ridges. Each crest catches the morning a little later than the last.",
+    "process": "I fanned the sky strokes around a shared centre. At the horizon the pen turns and follows the slope of each ridge, gathering ink on the side facing away from the sun.",
+    "print_width_mm": 2380,
+    "install": "Hang as one unbroken 2,380 × 1,120 mm sheet. Set the lower edge 770 mm above the floor so the sun sits at 1,500 mm. Leave four metres clear in front for the first view.",
+    "key": "opal-wall",
+    "agent": "Opal",
+    "theme": "Light begets Light",
+    "category": "Wall installation",
+    "kind": "wall",
+    "path": "opal/wall",
+    "no": 11,
+    "scan": "opal/wall-final.png",
+    "size": [
+      4920,
+      2315
+    ],
+    "extent": [
+      4920,
+      2315
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "mm": [
+      238.0,
+      112.0
+    ],
+    "dpi": 525.0,
+    "quality": "final",
+    "providence": "entropy",
+    "epoch_ns": 1798486138998076219,
+    "strokes": 108518,
+    "inked": 108518,
+    "by_pen": [
+      5227,
+      36754,
+      42726,
+      20835,
+      2869,
+      107,
+      0,
+      0,
+      0,
+      0
+    ],
+    "length_mm": 85857.943,
+    "deposited_ul": 303.061779,
+    "duration_s": 932.420081,
+    "unique_paths": 108518,
+    "shortest_mm": 0.2820451,
+    "ink": "black India",
+    "score_sha256": "589ac81aa409ad3ea7872081e62748107d128c4b7b7e40760330c5ec3634625b",
+    "scan_sha256": "e9c2afa703d8f423514eca10122d2d21bfebe4a8057c236b1ea0fcef1d813951",
+    "print_height_mm": 1120.0,
+    "ppi": 52.51,
+    "pdf": "walls/opal.pdf"
+  },
+  {
+    "title": "The Lamp That Saw You First",
+    "label": "The moth flew into the light. Eight pairs of reflections came back with it. Move closer and see who is studying whom.",
+    "process": "A mirrored field of tiny pen strokes makes the scales. Each eyespot has its own radiating iris, black pupil and two pinpricks of bare paper. The antennae are combed out one barb at a time.",
+    "print_width_mm": 372,
+    "install": "",
+    "key": "opal-wild",
+    "agent": "Opal",
+    "theme": "Light begets Light",
+    "category": "Open work",
+    "kind": "wild",
+    "path": "opal/wild",
+    "no": 12,
+    "scan": "opal/wild-final.png",
+    "size": [
+      3039,
+      2598
+    ],
+    "extent": [
+      3039,
+      2598
+    ],
+    "origin": [
+      0,
+      0
+    ],
+    "mm": [
+      186.0,
+      159.0
+    ],
+    "dpi": 415.0,
+    "quality": "final",
+    "providence": "entropy",
+    "epoch_ns": 1798486219416609871,
+    "strokes": 115898,
+    "inked": 115898,
+    "by_pen": [
+      4749,
+      9501,
+      51950,
+      49696,
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "length_mm": 51836.513,
+    "deposited_ul": 233.156911,
+    "duration_s": 770.80829,
+    "unique_paths": 115898,
+    "shortest_mm": 0.1582929,
+    "ink": "black India",
+    "score_sha256": "c18e2e9ccf474ee824b04aa9ac024ff3c07e3a306a3e7f86e32738d71234e58a",
+    "scan_sha256": "f4705dec23b4df11ceca48abfdf106f84cc5ec29735773f6f6435d0b73b3a4dd",
+    "print_height_mm": 318.0,
+    "ppi": 207.5
+  }
+]

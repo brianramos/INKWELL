@@ -1,0 +1,47 @@
+nib 0
+# nib_specimen.nib -- Team A: the NIB language on one small sheet (60 x 40 mm).
+# Ruled border (table form, linear), a bezier swell, true arcs (a balloon),
+# taper and speed profiles, macros + repeat (a fan of hairlines), stdlib hatching.
+page size=(60mm, 40mm) dpi=400 seed=21 title="NIB specimen"
+paper sheet = bristol-vellum
+include "std/racks.nib"
+include "std/marks.nib"
+
+# 1. panel border: technical pen held upright, straight and even (table form, linear xy)
+refill tech black
+macro rule(x0, y0, x1, y1) {
+  stroke tool=tech interp=linear tilt=6deg cols=(t, x, y, F) rows=[0 $x0 $y0 0.3  0.5 $x1 $y1 0.3] { }
+}
+call rule(3, 3, 57, 3)
+call rule(57, 3, 57, 37)
+call rule(57, 37, 3, 37)
+call rule(3, 37, 3, 3)
+
+# 2. a pointed-nib swell on an exact cubic (bezier handles)
+dip g-pen black
+stroke interp={xy=bezier F=monotone} {
+  @0    x=7  y=30 F=0.03
+  @0.35 x=27 y=28 F=1.1 c1=(10, 18) c2=(20, 36)
+  @0.6  x=33 y=19 F=0.05
+}
+
+# 3. a speech balloon from two elliptical arcs, with a tail
+path "M 36 12 A 10 6 0 1 1 46 18 L 41 23 L 42 17.6 A 10 6 0 0 1 36 12" speed=ease duration=1.4s F=taper(0.05, 0.05, 0.45N, 0.08N)
+
+# 4. a fan of crowquill hairlines: macro + repeat + math
+dip crow black
+macro fan(cx, cy, r, n) {
+  repeat $n as i {
+    let a = (200deg + $i * 140deg / ($n - 1))
+    stroke { @0 x=$cx y=$cy F=0.25  @0.12 x=($cx + $r * cos($a)) y=($cy + $r * sin($a)) F=0.02 }
+  }
+}
+call fan(16, 15, 9mm, 9)
+
+# 5. brush: one tapered stroke, then stdlib cross-hatching with the maru
+dip round black
+path "M 36 33 C 42 27, 48 35, 54 29" duration=0.5s F=taper(0.3, 0.5, 1.4N, 0.05N) tilt=linear(35deg, 55deg)
+wait 1s
+dip maru-pen black
+call crosshatch(42, 25, 9mm, n=5, spacing=0.9mm, angle=40deg, F=0.45N, dry=0.8s)
+wait 3s
