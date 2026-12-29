@@ -27,6 +27,8 @@ To reflect out-of-the-box capability rather than cherry-picked demos, `examples/
 
 [![Begets. Four variations on light and darkness by Ivory, Flint, Onyx and Opal.](examples/begets/INKWELL-Begets.jpg)](examples/begets/INKWELL-Begets.pdf)
 
+[**Four by Four**](https://brianramos.github.io/INKWELL/#four-by-four) returns to the four Begets wall scores. Four AI interpreters each followed one proposition about light and darkness through all four drawings. Compare the 16 colour prints with their originals, or [download the offline studio and wall prints](https://github.com/brianramos/INKWELL/releases/tag/begets-four-by-four).
+
 ## Explore the instrument
 
 Open [index.html](index.html) in a browser from a local checkout, or visit the project's GitHub Pages site once it is enabled. Choose a collection, filter by form or artist, and select a print to inspect it at actual pixels. Every work links to its original image, score and drawing program. Each installation includes a full-size PDF.

@@ -3,12 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Write a .nib score and let ink meet paper. Explore INKWELL, a notational instrument for language models, through 21 works and interactive material studies.">
+  <meta name="description" content="Explore INKWELL through 21 original works, 16 Four by Four remixes of the Begets wall installations and interactive material studies.">
   <meta name="theme-color" content="#faf9f5">
   <title>INKWELL — A notational instrument for physical ink and paper</title>
   <link rel="icon" type="image/svg+xml" href="site/nib.svg">
   <link rel="stylesheet" href="site/ink.css">
   <script defer src="site/data.js"></script>
+  <script defer src="examples/four-by-four/plates.js"></script>
   <script defer src="site/ink.js"></script>
 </head>
 <body id="top">
@@ -50,14 +51,23 @@
       <div class="switch" aria-label="Select collection" role="group">
         <a id="begets" href="#begets" aria-current="true">Begets <sup>12</sup></a>
         <a id="catchlight" href="#catchlight">Catchlight <sup>09</sup></a>
+        <a id="four-by-four" href="#four-by-four">Four by Four <sup>16</sup></a>
       </div>
     </div>
     <div class="rail meta">
       <p id="editionLabel" aria-live="polite">Four artists. Twelve works in black ink. 1,368,262 strokes.</p>
-      <div class="filters">
+      <div class="filters" id="originalFilters">
         <label><span class="sr">Filter by form</span><select id="form"><option value="">All forms</option><option value="page">Graphic novel pages</option><option value="wall">Installations</option><option value="wild">Open works</option></select></label>
         <label><span class="sr">Filter by artist</span><select id="artist"><option value="">All artists</option></select></label>
       </div>
+      <div id="remixFilters" class="filters" hidden>
+        <label><span class="sr">Group remixes</span><select id="groupBy"><option value="r">By proposition</option><option value="k">By original</option></select></label>
+      </div>
+    </div>
+    <div id="remixLinks" class="links" hidden>
+      <a href="examples/four-by-four/Begets-16.png" download>Contact sheet <svg><use href="#down"/></svg></a>
+      <a id="wallBook" download>Wall prints · PDF, 304 MB <svg><use href="#down"/></svg></a>
+      <a id="studio" download>Offline studio · ZIP, 438 MB <svg><use href="#down"/></svg></a>
     </div>
     <noscript><p>For the interactive viewer, enable JavaScript. For all works open the <a href="examples/begets/INKWELL-Begets.pdf">Begets catalogue</a> and <a href="examples/catchlight/INKWELL-Catchlight.pdf">Catchlight catalogue</a>.</p></noscript>
     <div id="plates"></div>
@@ -114,7 +124,10 @@ python3 -m inkwell inspect first.png \
     <div class="arrows"><button id="actual" aria-pressed="false">Actual pixels</button><button id="close" aria-label="Close viewer" autofocus><svg><use href="#x"/></svg></button></div>
   </div>
   <div class="inside">
-    <div id="stage" tabindex="0" aria-label="Artwork. Click to zoom or fit."><img id="full" alt=""></div>
+    <div class="canvas">
+      <div id="stage" tabindex="0" aria-label="Artwork. Click to zoom or fit."><img id="full" alt=""><img id="original" alt="" hidden></div>
+      <label id="comparison" hidden><span>Remix</span><input id="reveal" type="range" min="0" max="100" value="0" aria-label="Amount of original visible"><span>Original</span></label>
+    </div>
     <aside id="about" aria-live="polite"></aside>
   </div>
 </dialog>

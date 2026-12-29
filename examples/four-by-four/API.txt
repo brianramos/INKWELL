@@ -1,0 +1,17 @@
+In your folder define artist.py. Plain Python, math, random, numpy. No engine imports needed. Implement:
+def remix(s,source,paths):
+    # source is str 'ivory','flint','onyx','opal'. s.w,s.h floats in original mm.
+    # paths is list of (k,pts) k=0..9 original p0..9, pts list of (x,y) floats. Original order. Reorder/select freely.
+    s.title="Your individual artwork title"
+    s.note="1 or 2 short sentences on this particular work, for gallery."
+    s.recipe="Very brief description of actual paper, inks and instruments"
+    s.setup('''paper stock = bristol-smooth { tone=#ffffff }
+ink carbon = india { drying_rate=96 }
+tool p = fineliner-03 { tip_diameter=0.25mm wear=0 felt_capacity=8 capillary_feed=12 reservoir=4500 }
+tool b = sable-2
+refill p carbon''') # valid NIB header from paper through initial refills only. No page or hand! One call only.
+    s.dip('b','carbon',depth=3,dwell=.2,wipe=.5) # dynamic dips (mm, seconds, fraction). Defaults 3,.4,.3
+    s.wait(1.0) # seconds
+    for k,pts in paths:
+        s.mark('p',pts,f=.45,speed=178,tilt=6,az=30,gap=.004) # defaults shown; tilt and az in degrees. f scalar or list same length as pts. Speed mm/s scalar.
+Rules: Keep coordinates in sheet, avoid huge marks beyond margin. For speed keep drying_rate=80..100 for all inks and reasonable width (e.g. similar to original), total travel ~original or less. Original block order efficient. Use your own artistic judgment regarding variation, extra strokes, subsampling, local geometry, dip events, tools etc. Aim for strong visible re-interpretations! Native RGB rendering; ink tint possible. No raster editing. Use actual presets from engine/inkwell/schema, NIB equivalents. No inter-agent files. Let me know as soon as ready. I run everything and will do proofs and finals.

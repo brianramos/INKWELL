@@ -1,4 +1,5 @@
 """Check the distributed gallery with Python and Pillow, without a network or compiler."""
+import gzip
 import hashlib
 import json
 import re
@@ -27,6 +28,35 @@ class Links(HTMLParser):
         for k, v in attrs:
             if k in ('href','src') and not v.startswith('#'):
                 local(ROOT, v)
+
+
+def check_remixes(plates):
+    root = ROOT/'examples/four-by-four'
+    text = local(root, 'plates.js').read_text(encoding='utf-8')
+    works = json.loads(text.partition('window.FOUR_BY_FOUR = ')[2].strip().removesuffix(';'))
+    sources = [p for p in plates if p['edition']=='begets' and p['kind']=='wall']
+    require(len(works)==16 and len(sources)==4, 'Incomplete Four by Four collection')
+    for name in ('Begets-16.png','studio.py','keys.c','API.txt','Ledger.csv'):
+        local(root, name)
+    for i, p in enumerate(works):
+        r, k = divmod(i, 4)
+        source = sources[k]
+        name, code, rec = p['source'], p['code'], p['receipt']
+        require((p['r'],p['k'],p['no'],code)==(r,k,f'{i+1:02}',('ll','ld','dd','dl')[r]), p['title'])
+        require(name==source['artist'].lower() and p['after']==source['title'], p['title'])
+        require(p['wall']==source['mm'] and rec['size']==source['size'], p['title'])
+        local(root, f'{code}/artist.py')
+        with Image.open(local(root, f'views/{code}-{name}.webp')) as im:
+            require(max(im.size)==1440, p['title'])
+            im.verify()
+        with Image.open(local(root, f'{code}/{name}.png')) as im:
+            require(im.mode=='RGB' and list(im.size)==rec['size'], p['title'])
+            im.verify()
+        with gzip.open(local(root, f'{code}/{name}.nib.gz')) as f:
+            score = f.read()
+        require(score.count(b'\nstroke ')==rec['inked']==rec['strokes']==p['marks'], p['title'])
+        require(score.count(b'\ndip ')==rec['dips'], p['title'])
+    print(f'Four by Four · 16 works · {sum(p["marks"] for p in works):,} strokes')
 
 
 def check():
@@ -68,6 +98,7 @@ def check():
                     require(hashlib.sha256(files[k].read_bytes()).hexdigest()==d[field],p['key'])
                 require(d['inked']==d['unique_paths']==d['strokes']>=100000,p['key'])
         print(f'{name.title()} · {n} works · {sum(p["strokes"] for p in rows):,} strokes')
+    check_remixes(data['plates'])
     print('Gallery files verified.')
 
 

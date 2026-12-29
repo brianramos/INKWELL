@@ -12,6 +12,8 @@ python3 -m http.server 8000 --bind 127.0.0.1
 
 Visit <http://127.0.0.1:8000/INKWELL/>. Check `#begets` and `#catchlight` in the address bar. Select a work to inspect its original pixels. The left and right arrow keys change prints in the fitted view. Escape closes it. Open **How it works** to compare pressure, wash timing, simulated providence and strip coverage. Each study has its own score download.
 
+Open [Four by Four](../index.html#four-by-four) to group the 16 Begets remixes by proposition or by original. Move the slider below a fitted print to reveal its source. Use **Actual pixels** to inspect the remix. The viewer reads [plate data](../examples/four-by-four/plates.js) and scans locally. Only the studio ZIP and wall PDF require GitHub release downloads. The original preview generator leaves this collection untouched.
+
 ## Publish from a branch
 
 1. Put the **contents** of the extracted INKWELL folder at the repository root, including the empty `.nojekyll` file. The top level should contain `index.html`, `README.md`, `examples/` and `site/`. Use Git to transfer the complete tree. The original scores and scans are ordinary files.

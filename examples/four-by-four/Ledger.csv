@@ -1,0 +1,17 @@
+﻿Plate,Proposition,Series,Artist,Title,After,Source artist,Width mm,Height mm,Pixels across,Pixels high,Ink-bearing strokes,Dips,Travel m,Ink uL,Score,Print
+01,Light begets Light,Borrowed Suns,Codex,A Sounding in Daylight,Sounding,Ivory,2120,1120,4382,2315,97869,4,65.539,167.068337,ll/ivory.nib.gz,ll/ivory.png
+02,Light begets Light,Borrowed Suns,Codex,Wake,Where the Current Divides,Flint,2120,1120,4382,2315,90217,10,72.624,169.814654,ll/flint.nib.gz,ll/flint.png
+03,Light begets Light,Borrowed Suns,Codex,The Birds Take Morning East,Roost,Onyx,2220,1080,4589,2233,89114,10,63.112,139.579448,ll/onyx.nib.gz,ll/onyx.png
+04,Light begets Light,Borrowed Suns,Codex,The Valley Answers,Each Hill Has Its Own Dawn,Opal,2380,1120,4920,2315,89484,14,60.15,166.177011,ll/opal.nib.gz,ll/opal.png
+05,Light begets Darkness,Afterimage,Agent I,The Sound of Totality,Sounding,Ivory,2120,1120,4382,2315,91867,3,74.077,214.025975,ld/ivory.nib.gz,ld/ivory.png
+06,Light begets Darkness,Afterimage,Agent I,The Undertow,Where the Current Divides,Flint,2120,1120,4382,2315,84501,3,87.007,239.828197,ld/flint.nib.gz,ld/flint.png
+07,Light begets Darkness,Afterimage,Agent I,The First Black Wing,Roost,Onyx,2220,1080,4589,2233,105083,3,100.622,210.493906,ld/onyx.nib.gz,ld/onyx.png
+08,Light begets Darkness,Afterimage,Agent I,The Longest Shadow,Each Hill Has Its Own Dawn,Opal,2380,1120,4920,2315,70819,3,59.314,174.43547,ld/opal.nib.gz,ld/opal.png
+09,Darkness begets Darkness,The Transit,Agent II,The Depth Below,Sounding,Ivory,2120,1120,4382,2315,93129,2,77.446,246.369248,dd/ivory.nib.gz,dd/ivory.png
+10,Darkness begets Darkness,The Transit,Agent II,Black Tide,Where the Current Divides,Flint,2120,1120,4382,2315,92100,3,90.676,263.71008,dd/flint.nib.gz,dd/flint.png
+11,Darkness begets Darkness,The Transit,Agent II,The Flock Returns,Roost,Onyx,2220,1080,4589,2233,101258,2,88.136,346.85732,dd/onyx.nib.gz,dd/onyx.png
+12,Darkness begets Darkness,The Transit,Agent II,The Ninth Evening,Each Hill Has Its Own Dawn,Opal,2380,1120,4920,2315,88872,5,75.696,255.534808,dd/opal.nib.gz,dd/opal.png
+13,Darkness begets Light,The Seam of Night,Agent III,A Plumb Line of Fire,Sounding,Ivory,2120,1120,4382,2315,114255,3,89.687,319.412459,dl/ivory.nib.gz,dl/ivory.png
+14,Darkness begets Light,The Seam of Night,Agent III,The Eye of the Tide,Where the Current Divides,Flint,2120,1120,4382,2315,100378,3,78.553,254.346493,dl/flint.nib.gz,dl/flint.png
+15,Darkness begets Light,The Seam of Night,Agent III,Sparks with Wings,Roost,Onyx,2220,1080,4589,2233,115570,3,97.32,276.641845,dl/onyx.nib.gz,dl/onyx.png
+16,Darkness begets Light,The Seam of Night,Agent III,A Furnace Under Snow,Each Hill Has Its Own Dawn,Opal,2380,1120,4920,2315,94374,3,72.279,273.737115,dl/opal.nib.gz,dl/opal.png
