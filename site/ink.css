@@ -153,6 +153,7 @@ dialog[open]{display:flex;flex-direction:column}
 #about details p{margin-top:10px}
 #about .links{gap:16px;margin-top:26px}
 @media(max-width:1050px){
+  .mast nav{gap:1.75vw;font-size:14px}
   :root{--gutter:4vw}
   .actions{gap:16px;font-size:14px}
   .button{padding:14px 16px;gap:12px}

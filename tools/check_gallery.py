@@ -27,7 +27,11 @@ class Links(HTMLParser):
     def handle_starttag(self, tag, attrs):
         for k, v in attrs:
             if k in ('href','src') and not v.startswith('#'):
-                local(ROOT, v)
+                path, _, query = v.partition('?')
+                file = local(ROOT, path)
+                if path in ('site/ink.css','site/ink.js','site/data.js','examples/four-by-four/plates.js'):
+                    version = hashlib.sha256(file.read_bytes()).hexdigest()[:12]
+                    require(query == 'v='+version, f'Update {path}?v={version} in index.html')
 
 
 def check_remixes(plates):

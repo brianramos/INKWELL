@@ -26,6 +26,8 @@ GitHub documents [the branch and publishing folder settings](https://docs.github
 
 ## Maintain the site
 
+The stylesheet and three scripts in the root HTML use the first 12 hexadecimal digits of each file’s SHA-256 digest as a URL version. After editing a file, update its `?v=` value in `index.html`. The gallery check reports the expected value. This keeps returning visitors from loading a previous collection browser with new markup.
+
 The original editions live in [examples/begets](../examples/begets/) and [examples/catchlight](../examples/catchlight/). Each has a separate catalogue and print instructions. [site/data.js](../site/data.js) is a static copy of the metadata needed by the viewer, so that a local browser can read it without fetching JSON. It also stores six measurements of the same cold-press sheet. The original PNGs, tables, scores and PDFs remain in their edition directories.
 
 For a new preview export, build the shared library, install the Python requirements and provide ImageMagick 7 with WebP support. From the repository root run

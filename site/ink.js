@@ -119,13 +119,18 @@ function route(){
   if(Object.prototype.hasOwnProperty.call(editions,id)){
     chooseEdition(id);
     $('#gallery').scrollIntoView();
-  } else if(!collection) chooseEdition('begets');
+  } else if(!collection || !id) chooseEdition('begets');
 }
-for (const name in editions) $('#'+name).onclick=e=>{
-  e.preventDefault();
-  if(location.hash!=='#'+name) history.pushState(null,'','#'+name);
-  route();
-};
+// Native fragment links also work before the deferred scripts have loaded.
+// Re-selecting the current collection does not fire hashchange.
+for (const tab of document.querySelectorAll('.switch a, #nav a[href="#four-by-four"]')){
+  tab.addEventListener('click',e=>{
+    if(tab.hash===location.hash && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey){
+      e.preventDefault();
+      route();
+    }
+  });
+}
 window.addEventListener('hashchange',route);
 route();
 
